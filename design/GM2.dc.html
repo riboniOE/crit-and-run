@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crit &amp; Run GM 2: Enemies and loot</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Space Grotesk';font-weight:700;src:url(/_blob/54180eed1ff2625c2f65dca99cd05159) format('truetype')}
+@font-face{font-family:'Inter';font-weight:400;src:url(/_blob/0d928dccd44abccece95d030b2102b42) format('truetype')}
+@font-face{font-family:'Inter';font-weight:700;src:url(/_blob/d340fe7e4cd2e417078efca99fbe7d72) format('truetype')}
+body{margin:0;background:#fff}
+.qq{font-family:'Inter',sans-serif;color:#01132D;font-size:10.5px;line-height:1.36}
+.qq h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:.03em;text-transform:uppercase;color:#01132D;margin:0 0 4px;padding-bottom:2px;border-bottom:2px solid #007AFA}
+.qq p{margin:0}
+.qq ul{margin:0;padding-left:13px}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{text-align:left;vertical-align:top;padding:2px 5px;border-bottom:1px solid #C9D6EA}
+.t thead th{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:10.5px;text-transform:uppercase;letter-spacing:.03em;background:#01132D;color:#fff;border-bottom:none}
+.t tbody th{font-weight:700;background:#E8F1FF;white-space:nowrap}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+.lv td{border-left:1px solid #C9D6EA}
+.qq h2.n{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.qq h2 .nt{font-family:'Inter',sans-serif;font-weight:400;font-size:10px;text-transform:none;letter-spacing:0;color:#50678A}
+.qq b{font-weight:700}
+.t td b{font-weight:700}
+.cb{display:inline-block;width:8px;height:8px;border:1.3px solid #01132D;border-radius:2px;vertical-align:-1px;margin-right:3px;background:#fff}
+.sk td,.sk th{padding-top:1px;padding-bottom:1px}
+</style>
+</helmet>
+<div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
+
+<header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
+<h1 style="margin: 0; line-height: 0"><img src="/_blob/bd100a4a4526b379d234fc382a834a60" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1>
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1">GM 2 · ENEMIES &amp; LOOT</p>
+</header>
+
+<section>
+<h2>Enemy templates</h2>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 16%">Enemy</th><th scope="col" style="width: 14%">Minion</th><th scope="col" style="width: 14%">Weak</th><th scope="col" style="width: 14%">Standard</th><th scope="col" style="width: 14%">Tough</th><th scope="col" style="width: 14%">Elite</th><th scope="col" style="width: 14%">Boss</th></tr></thead>
+<tbody>
+<tr><th scope="row">HP</th><td>3</td><td>6</td><td>10</td><td>14</td><td>20</td><td>30+</td></tr>
+<tr><th scope="row">Defense</th><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14+</td></tr>
+<tr><th scope="row">Damage</th><td>1d4</td><td>1d4 + 1</td><td>1d6</td><td>1d6 + 1</td><td>1d8 + 2</td><td>1d8 + 3</td></tr>
+<tr><th scope="row">Attack</th><td>+2</td><td>+3</td><td>+4</td><td>+5</td><td>+6</td><td>+7</td></tr>
+<tr><th scope="row">Armor</th><td>0</td><td>0</td><td>0</td><td>−1</td><td>−1</td><td>−2</td></tr>
+<tr><th scope="row">AP</th><td>3</td><td>3</td><td>5</td><td>5</td><td>5</td><td>6</td></tr>
+<tr><th scope="row">Threat</th><td>1</td><td>2</td><td>3</td><td>5</td><td>8</td><td>12+</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Minions go down fast.</li>
+<li>Standard enemies survive at least one solid hit.</li>
+<li>Tough and Elite enemies anchor a fight.</li>
+<li>Bosses need special abilities, phases or terrain on their side.</li>
+<li><b>Enemy attack:</b> 1d20 + Attack vs the hero's Defense.</li>
+<li><b>Initiative:</b> 1d20 per enemy group, +2 for Elites and Bosses. Ties: heroes first.</li>
+</ul>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 16px; align-items: center">
+<p style="background: #01132D; color: #ffffff; padding: 9px 11px; border-radius: 3px; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; line-height: 1.1">Normal fight =<br>3 Threat per hero</p>
+<div>
+<p><b>Example, 4 heroes:</b> 12 Threat, such as 2 Standard (6) + 6 Minions (6).</p>
+<p style="margin-top: 3px">Raise or lower the total for player experience, available healing, terrain and the mission's goal.</p>
+</div>
+</section>
+
+<section>
+<h2 class="n"><span>Weapon rarity</span><span class="nt">Optional</span></h2>
+<p style="margin-bottom: 4px">Rarity only applies to weapons. A weapon stays Light, Medium or Heavy and has one rarity. Most one-shot characters use Common weapons, so special ones feel memorable.</p>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 36%">Special benefit</th><th scope="col" style="width: 64%">Effect</th></tr></thead>
+<tbody>
+<tr><th scope="row">Accurate</th><td>Once per combat, 1 Aim AP counts as 2 (within the Aim limit)</td></tr>
+<tr><th scope="row">Brutal</th><td>Once per combat, +1 damage on a hit</td></tr>
+<tr><th scope="row">Piercing</th><td>Ignore 1 armor</td></tr>
+<tr><th scope="row">Reliable</th><td>Once per session, a crit fail becomes a normal miss</td></tr>
+<tr><th scope="row">Swift</th><td>Once per turn, draw or switch to it for 0 AP</td></tr>
+</tbody>
+</table>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 40%">Legendary · once per session</th><th scope="col" style="width: 60%">Effect</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mythic Critical</th><td>A crit rolls body parts even without Aim</td></tr>
+<tr><th scope="row">Overcharged</th><td>Double the weapon die before adding the attribute</td></tr>
+<tr><th scope="row">Perfect Strike</th><td>After rolling, treat the d20 as a natural 20</td></tr>
+<tr><th scope="row">Zone Breaker</th><td>Attack every enemy in one zone you can target</td></tr>
+<tr><th scope="row">Guardian</th><td>Cut damage to you or an Adjacent ally by 1d8</td></tr>
+</tbody>
+</table>
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 26%">Rarity</th><th scope="col" style="width: 40%">Benefits</th><th scope="col" style="width: 34%">Hero level</th></tr></thead>
+<tbody>
+<tr><th scope="row">Common</th><td>None</td><td>1–5</td></tr>
+<tr><th scope="row">Special</th><td>1 Special</td><td>3–5</td></tr>
+<tr><th scope="row">Legendary</th><td>1 Special + 1 Legendary</td><td>5</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p style="margin-top: 5px">No benefit drops an AP cost below 1. Legendary weapons are unique and named, like <i>Northwind</i>, a Legendary ice bow.</p>
+</section>
+
+
+<section>
+<h2>Money &amp; starting gear</h2>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p><b>Starting kit (suggested):</b> each new hero picks 2 weapons, 1 armor, a shield, 5 utility items and 2 consumables (page 2). Rare gear needs your OK.</p>
+<p>The carry limits on the player sheet still apply: 2 weapons, 1 armor, 1 shield, 5 utility items (7 with a backpack), 3 consumables.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p><b>Money (optional):</b> name the currency for your setting, such as gold crowns, dollars or credits. Track it only when buying, bribing or rewards matter.</p>
+<p>Keep prices simple: a consumable costs about a day's pay; a weapon or armor costs about a week's.</p>
+</div>
+</div>
+</section>
+
+<footer style="margin-top: auto; border-top: 1.5px solid #01132D; padding-top: 5px; font-size: 11.5px">
+<p><b>Optional add-ons for later:</b> Stress (mental pressure), Reputation (fame and trust) and Mission Clocks (timers and rising threats for one-shots).</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

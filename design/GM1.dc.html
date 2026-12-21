@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crit &amp; Run GM 1: Run the game</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Space Grotesk';font-weight:700;src:url(/_blob/54180eed1ff2625c2f65dca99cd05159) format('truetype')}
+@font-face{font-family:'Inter';font-weight:400;src:url(/_blob/0d928dccd44abccece95d030b2102b42) format('truetype')}
+@font-face{font-family:'Inter';font-weight:700;src:url(/_blob/d340fe7e4cd2e417078efca99fbe7d72) format('truetype')}
+body{margin:0;background:#fff}
+.qq{font-family:'Inter',sans-serif;color:#01132D;font-size:10.5px;line-height:1.36}
+.qq h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:.03em;text-transform:uppercase;color:#01132D;margin:0 0 4px;padding-bottom:2px;border-bottom:2px solid #007AFA}
+.qq p{margin:0}
+.qq ul{margin:0;padding-left:13px}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{text-align:left;vertical-align:top;padding:2px 5px;border-bottom:1px solid #C9D6EA}
+.t thead th{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:10.5px;text-transform:uppercase;letter-spacing:.03em;background:#01132D;color:#fff;border-bottom:none}
+.t tbody th{font-weight:700;background:#E8F1FF;white-space:nowrap}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:none}
+.lv td{border-left:1px solid #C9D6EA}
+.qq h2.n{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.qq h2 .nt{font-family:'Inter',sans-serif;font-weight:400;font-size:10px;text-transform:none;letter-spacing:0;color:#50678A}
+.qq b{font-weight:700}
+.t td b{font-weight:700}
+.cb{display:inline-block;width:8px;height:8px;border:1.3px solid #01132D;border-radius:2px;vertical-align:-1px;margin-right:3px;background:#fff}
+.sk td,.sk th{padding-top:1px;padding-bottom:1px}
+</style>
+</helmet>
+<div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
+
+<header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
+<h1 style="margin: 0; line-height: 0"><img src="/_blob/bd100a4a4526b379d234fc382a834a60" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1>
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1">GM 1 · RUN THE GAME</p>
+</header>
+
+<section style="background: #01132D; color: #ffffff; padding: 8px 12px; border-radius: 3px; display: flex; gap: 14px; align-items: center">
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; line-height: 1; flex: 0 0 auto; color: #FFB020">GM ONLY</p>
+<p>You set scenes, play the enemies and make the calls. When you're unsure, use the defaults on this page and keep the game moving. A quick ruling beats a long search.</p>
+</section>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
+<section>
+<h2>GM defaults</h2>
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 38%">Question</th><th scope="col" style="width: 62%">Default answer</th></tr></thead>
+<tbody>
+<tr><th scope="row">Difficulty?</th><td>10. Use 15 when it's hard, 5 easy, 20 nearly impossible.</td></tr>
+<tr><th scope="row">Morale vs enemies?</th><td>10 for common foes, 15 for elites and bosses, or their Defense.</td></tr>
+<tr><th scope="row">Analyze difficulty?</th><td>Set by how hidden or complex the information is.</td></tr>
+<tr><th scope="row">Roll or no roll?</th><td>No risk: Object Interaction, no roll. Risk or doubt: Use Skill.</td></tr>
+<tr><th scope="row">Which skill?</th><td>The player describes the approach and picks one. Veto only if it clearly doesn't fit.</td></tr>
+<tr><th scope="row">How long does it last?</th><td>Conditions and body part effects end after the target's next turn. Hidden and scene bonuses last longer (page 2).</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2>Which mode?</h2>
+<table class="t lv">
+<tbody>
+<tr><th scope="row" style="width: 34%">Role Play</th><td>Talking, investigating, exploring. Nothing is urgent, so no turns or AP.</td></tr>
+<tr><th scope="row">Dungeon Crawling</th><td>Position, time or danger matters, but no enemy is taking turns: sneaking past guards, traps, a flooding room.</td></tr>
+<tr><th scope="row">Combat</th><td>Enemies or hazards act against the heroes turn by turn. Everyone rolls Initiative (1d20 + Mind).</td></tr>
+</tbody>
+</table>
+<p style="margin-top: 5px">Switch the moment the situation changes. A guard spotting the heroes turns a crawl into combat.</p>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
+<section>
+<h2>Building zones</h2>
+<p>Split each scene into a few zones that matter: rooms, rooftops, cover, a console, across the street. Heroes can only move between zones with a clear path.</p>
+<ul style="margin-top: 4px">
+<li><b>Locked door:</b> needs Object Interaction or a roll first.</li>
+<li><b>Difficult terrain:</b> moving costs +1 AP.</li>
+<li><b>Climbing or swimming:</b> may need a Body roll.</li>
+<li><b>Smoke or darkness:</b> may need Awareness first.</li>
+<li>You may block a route or raise its cost when moving is hard.</li>
+<li><b>Leaving melee:</b> if it makes sense, the enemy gets one free melee attack. The hero can dodge it with Reflex + Dodge.</li>
+</ul>
+</section>
+
+<section>
+<h2>Object Interaction or Use Skill?</h2>
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 50%">Object Interaction · no roll</th><th scope="col" style="width: 50%">Use Skill · roll</th></tr></thead>
+<tbody>
+<tr><td>Open an unlocked door</td><td>Pick a locked door</td></tr>
+<tr><td>Press a button, pull a lever</td><td>Hack a console</td></tr>
+<tr><td>Grab or hand over an item</td><td>Disarm a trap</td></tr>
+<tr><td>Draw or store an object</td><td>Repair a damaged machine</td></tr>
+</tbody>
+</table>
+<p style="margin-top: 5px">If a Use Skill action would harm, disable or control an enemy, raise the difficulty or treat it as an attack.</p>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
+<section>
+<h2 class="n"><span>Critical failures</span><span class="nt">Natural 1</span></h2>
+<table class="t lv">
+<tbody>
+<tr><th scope="row" style="width: 30%">Melee</th><td>Loses balance or is left exposed</td></tr>
+<tr><th scope="row">Ranged</th><td>Out of ammo for the rest of the fight</td></tr>
+<tr><th scope="row">Movement</th><td>Trips or falls prone</td></tr>
+<tr><th scope="row">Social</th><td>Offends or confuses the target</td></tr>
+<tr><th scope="row">Technology</th><td>Causes a malfunction or trips an alarm</td></tr>
+</tbody>
+</table>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 style="margin-bottom: 0">Rulings that come up</h2>
+<p><b>Downed heroes:</b> most enemies ignore unconscious heroes unless they are cruel, desperate, monstrous or out to execute someone. If every hero is down, the mission fails.</p>
+<p><b>Body parts:</b> adjust the effect to the creature, scene or attack. In a campaign, you can make a serious one a lasting injury after the scene.</p>
+<p><b>Analyze:</b> always give a fact that matters in this fight, such as cracked armor, a weak spot or a hidden route.</p>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
+<section>
+<h2>Make fights about goals</h2>
+<p>Turns get repetitive when the only goal is to kill everything. Give each fight something else to do:</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 5px">
+<p style="background: #E8F1FF; padding: 5px 7px">Hold a door for 3 rounds</p>
+<p style="background: #E8F1FF; padding: 5px 7px">Rescue someone two zones away</p>
+<p style="background: #E8F1FF; padding: 5px 7px">Stop a ritual or a device</p>
+<p style="background: #E8F1FF; padding: 5px 7px">Escape a collapsing room</p>
+<p style="background: #E8F1FF; padding: 5px 7px">Protect a fragile NPC</p>
+<p style="background: #E8F1FF; padding: 5px 7px">Disable shields before enemies can be hurt</p>
+</div>
+</section>
+<section>
+<h2>Advancement</h2>
+<p>Characters level from 1 to 5. Level them up every 1–2 sessions: after a mission, a big story moment, an important enemy beaten or a team goal reached.</p>
+</section>
+</div>
+
+<footer style="margin-top: auto; border-top: 1.5px solid #01132D; padding-top: 5px; display: flex; justify-content: space-between; font-size: 11.5px">
+<p><b>The promise:</b> learn in 10 minutes, play a mission in 2–3 hours, tactical enough to matter, light enough for new players.</p>
+<p style="font-weight: 700; white-space: nowrap">Enemies &amp; loot →</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

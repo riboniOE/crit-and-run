@@ -1,0 +1,7 @@
+# GitHub hides these files in comparisons, so the rule changes in rules/ stand out
+design/*.html linguist-generated=true
+design/canvas.json linguist-generated=true
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ttf binary
