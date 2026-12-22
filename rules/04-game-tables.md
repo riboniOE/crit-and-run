@@ -4,7 +4,7 @@
 
 GM ONLY
 
-Look things up here during play: rulings for tricky moments, optional rules, weapon rarity, money and starting gear. Enemy templates and the bestiary are in the Enemies Handbook.
+Look things up here during play: rulings for tricky moments, optional rules, weapon rarity, money and starting gear. Enemies are in the Enemies Handbook; ready-made heroes and a first mission are in the Compendium Handbook.
 
 ## Rules for tricky moments
 
@@ -14,6 +14,7 @@ Look things up here during play: rulings for tricky moments, optional rules, wea
 |---|---|
 | **Surprise** | If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker gets +2 on its first attack. |
 | **Opposed rolls** | Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty. |
+| **Group rolls** | When the party sneaks or climbs together, everyone rolls. If at least half succeed, the whole group does. |
 | **Grappling** | 3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and gets −2 to attack anyone else. Breaking free: 2 AP and an opposed roll. |
 | **Cover** | +2 Defense against ranged attacks. Full cover: can't be targeted. |
 | **Traps & hazards** | Minor 1d4 · Serious 1d6 · Deadly 1d8 + 2. A good Reflex or Body roll halves it. |
@@ -47,7 +48,7 @@ Look things up here during play: rulings for tricky moments, optional rules, wea
 
 *Optional*
 
-Rarity only applies to weapons. A weapon stays Light, Medium or Heavy and has one rarity. Most one-shot characters use Common weapons, so special ones feel memorable.
+Only weapons have a rarity, and they stay Light, Medium or Heavy. Most heroes use Common weapons, so special ones feel memorable.
 
 | Special benefit | Effect |
 |---|---|
@@ -81,7 +82,7 @@ Each Legendary benefit works once per session.
 
 *Same In Every Setting*
 
-**Starting kit (suggested):** each new hero picks 2 weapons (or 1 Heavy), 1 armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. Rare gear needs your OK.
+**Starting kit (suggested):** each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. No Heavy armor yet.
 
 **Higher-level start:** tick abilities up to that level. **Level 3:** 1d20 + 50 G and 1 Greater consumable. **Level 5:** 1d20 + 150 G and 1 Special weapon.
 
@@ -89,7 +90,7 @@ Each Legendary benefit works once per session.
 
 **Money:** three coins in every setting, always worth the same: **Gold** 1 · **Silver** 0.5 · **Bronze** 0.1 (2 Silver or 10 Bronze = 1 Gold). Other settings rename the coins, never their values.
 
-Prices are on Your Hero. A mission pays about 25–50 G per hero. Used consumables never come back: heroes buy new ones at a market between missions.
+Prices are on Your Hero. A mission pays each hero about 50 G × their level. Used consumables never come back: heroes buy new ones at a market between missions.
 
 ## Example rolls outside combat
 

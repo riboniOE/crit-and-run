@@ -16,7 +16,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 
 | Lvl | Warrior · (frontline) | Rogue · (stealth & precision) | Mystic · (magic) | Leader · (support) | Specialist · (tech & utility) |
 |---|---|---|---|---|---|
-| **1** | ☐ **Shield Wall.** Allies in your zone: +1 Defense | ☐ **Backstab.** +1 damage when Hidden or the target fights an ally | ☐ **Fire Bolt.** 3 AP, Medium range magic attack: 1d6 + 1; Aim 2 | ☐ **Rally.** 2 AP, 1/turn: allies at Short range get +1 on their next roll | ☐ **Field Expert.** 1/scene: +2 on Technology, Medicine or Crafting |
+| **1** | ☐ **Shield Wall.** Allies in your zone: +1 Defense | ☐ **Backstab.** +1 damage when Hidden or the target fights an ally | ☐ **Fire Bolt.** 3 AP magic attack, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **Rally.** 2 AP, 1/turn: allies at Short range get +1 on their next roll | ☐ **Field Expert.** 1/scene: +2 on Technology, Medicine or Crafting |
 | **2** | ☐ **Brutal Strike.** 1/combat: +1d6 damage on a hit | ☐ **Shadow Step.** 1/combat: move without causing reactions | ☐ **Telepathy.** Speak mind to mind with allies at Short range | ☐ **Inspire.** 2 AP, 1/combat: an ally recovers 1 HP | ☐ **Quick Fix.** 2 AP: repair an object or heal 1d4 (1/target/scene) |
 | **3** | ☐ **Counter Attack.** *reaction* A melee attack misses you: strike back | ☐ **Quick Hands.** Object Interaction costs 1 AP | ☐ **Healing Wave.** 2 AP, 1/turn, combat: 2 HP to you or an ally | ☐ **Tactical Command.** 1 AP: an ally changes zones for free | ☐ **Deploy Gadget.** 2 AP, 1/combat: create a small useful device |
 | **4** | ☐ **Unstoppable Charge.** Change zones and attack for 4 AP total | ☐ **Evasion.** *reaction* 1/combat: avoid one attack completely | ☐ **Arcane Shield.** 2 AP, 1/combat: −2 damage per hit this combat | ☐ **Motivational Presence.** Allies at Short range ignore Stunned | ☐ **Exploit Weakness.** Analyze a target: allies get +1 vs it for a round |
@@ -101,17 +101,17 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 |---|---|---|---|---|
 | ☐ Dagger *Concealable* ☐ Club ☐ Handaxe ☐ Shortsword | 2 | 1d4 | 3 · 17–20 | Light |
 | ☐ Sword ☐ Axe ☐ Spear *Reach* ☐ Staff ☐ Mace | 3 | 1d6+1 | 2 · 18–20 | Medium |
-| ☐ Greataxe ☐ Greatsword ☐ Halberd *Reach* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
-| ☐ **Rapier** *· attack and damage with Reflex* | 2 | 1d6 | 2 · 18–20 | Medium |
+| ☐ Greataxe ☐ Greatsword ☐ Halberd *Reach* *All Two-Handed* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
+| ☐ **Rapier** *· attack and damage with Reflex* | 3 | 1d6 | 2 · 18–20 | Medium |
 | ☐ **Flail** *· ignores 1 armor* | 3 | 1d6+1 | 2 · 18–20 | Medium |
 
 | Ranged · Same costs · Bolas 1 G | AP | DMG | Aim · Crit | Type |
 |---|---|---|---|---|
 | ☐ Throwing knives ☐ Sling *Silent* ☐ Hand crossbow *Reload* | 2 | 1d4 | 3 · 17–20 | Light |
 | ☐ Bow ☐ Javelin ☐ Crossbow *Reload* ☐ Throwing axe | 3 | 1d6+1 | 2 · 18–20 | Medium |
-| ☐ Longbow ☐ Heavy crossbow *Reload* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
+| ☐ Longbow ☐ Heavy crossbow *Reload* *All Two-Handed* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
 | ☐ **Bolas** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 · 17–20 | Light |
-| **Range:** Light & thrown Short · Medium Medium · Heavy Long · Heavy: Two-Handed · Crossbows ignore 1 armor · 1d2: d6, 1–3 = 1, 4–6 = 2 · **Aim:** +1 crit range per AP, max Aim. |  |  |  |  |
+| **Range:** Light & thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor · 1d2: odd 1, even 2 · **Aim:** max AP · **Light:** attribute to damage once a turn |  |  |  |  |
 
 | Armor | Type | Effect | Cost |
 |---|---|---|---|

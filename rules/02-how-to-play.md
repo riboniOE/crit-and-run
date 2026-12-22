@@ -16,7 +16,7 @@ The core RULES 1d20 + Attribute + Skill ≥ Difficulty · 5 Easy · 10 Standard 
 
 ## Create a hero
 
-*You Need d4, d6, d8, d20 · 3–5 Players + A GM*
+*You Need d4, d6, d8, d20 · 3–5 Players + A GM · Ready-Made Heroes In The Compendium*
 
 ### 1 · Name
 
@@ -24,7 +24,7 @@ Pick a good one.
 
 ### 2 · Attributes
 
-Start at 0. Add +2 (max +5).
+Start at 0. +2 to one or +1 to two.
 
 ### 3 · Skills
 
@@ -36,7 +36,7 @@ Pick 2 to be Trained.
 
 ### 5 · Gear
 
-2 weapons, armor, shield, 5 utility, ● + ●● consumable, 1d20 + 5 G
+2 weapons, L/M armor, shield, 5 utility, ● + ●● consumable, 1d20 + 5 G
 
 ### 6 · Defense & HP
 
@@ -68,24 +68,25 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Adjacent** same zone, melee reach · **Short** 1 zone · **Medium** 2 zones · **Long** 3+ zones
 
-- Changing zones: 1 AP to the edge, 1 AP to enter.
+- Changing zones: 1 AP to leave, 1 to enter.
 - **Difficult terrain:** moving costs +1 AP.
-- Melee reaches anyone in your zone. Ranged needs line of sight and range.
-- **Reactions** (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. If it hits, a free Dodge (Reflex + Dodge) ≥ its roll cancels it. Pushes never provoke.
+- Ranged needs line of sight and range.
+- **Reactions** (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. Pushes never provoke.
+- **Dodge:** 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit. It uses your reaction; against a reaction it's free.
 
 ## Attacks & damage
 
-*Hit = Roll ≥ Defense*
+*Hit = Roll ≥ Defense · Weapon Stats & Aim Limits On Your Hero*
 
 **Melee:** 1d20 + Body + Melee Attack Damage: weapon + Body · **Ranged:** 1d20 + Reflex + Ranged Attack Damage: weapon + Reflex
 
-Weapon stats and Aim limits are on Your Hero.
+**Light weapons** add the attribute to damage only on your first hit each turn.
 
-**Armor** cuts the damage you take; a hit always deals at least 1.
+**Armor** cuts the damage you take. All reduction caps at −3; a hit deals at least 1.
 
-**Armor limits:** Light none · Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, and changing zones costs +1 AP · Shield uses one hand: no Two-Handed weapons or bows · All damage reduction caps at −3.
+**Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, and changing zones costs +1 AP · Shield uses one hand: no Two-Handed weapons or bows (crossbows are fine).
 
-**Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** melee, you fall prone · ranged, the weapon jams: 2 AP to clear · magic, a side effect (GM's call).
+**Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call).
 
 **Magic:** 1d20 + Mind + Knowledge vs Defense · damage as the ability says.
 
@@ -95,13 +96,13 @@ Weapon stats and Aim limits are on Your Hero.
 
 *At 0 HP*
 
-**At 0 HP** you're unconscious and stable. A hit or any damage over time (Burning) while down kills you. Healing wakes you with that much HP.
+**At 0 HP** you're unconscious and stable. A hit while down kills you. So does Burning (any damage over time), at the end of the next round. Healing wakes you with that much HP.
 
-**Burning** 1 damage at the end of each round · **Frozen** moving +1 AP · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand up.
+**Burning** 1 damage at the end of each round, starting next round, until put out · **Frozen** moving +1 AP · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand.
 
-They end after your next turn; 2 AP + a roll removes one.
+The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally.
 
-**Hidden** can't be targeted. Stealth roll (2 AP) needs cover or darkness and no enemy in your zone; ends when you attack, make noise or are found.
+**Hidden** can't be targeted. Stealth roll (2 AP) needs cover or darkness and no enemy in your zone. Attacking, noise or being found ends it.
 
 ## Analyze
 
@@ -113,7 +114,7 @@ Roll 1d20 + Mind + Awareness. On a success, learn one useful fact and pick one:
 - Next hit ignores 1 armor
 - Reveal a weakness, danger or route
 
-Each target benefits from one Analyze per round.
+One Analyze per target per round.
 
 ## Morale Action
 
@@ -121,18 +122,18 @@ Each target benefits from one Analyze per round.
 
 Roll 1d20 + Social + Leadership or Persuasion. On a success, pick one:
 
-- An ally gets +AP spent on their next roll
-- An enemy gets −AP spent on their next roll
+- Ally: +1 per AP spent, next roll
+- Enemy: −1 per AP spent, next roll
 
-Each character benefits from one Morale Action per round.
+Each character benefits from one Morale Action per round. The same ability from two heroes doesn't stack.
 
 ## Body parts
 
-*Roll 1d6 On An Aimed Crit*
+*Aimed Crit: 1d6 · Lasts 1 Turn*
 
 |   |   |
 |---|---|
-| **1 Head** | Stunned: −2 AP next turn (all effects last 1 turn) |
+| **1 Head** | Stunned: −2 AP next turn |
 | **2 Arm** | −2 on actions with that arm |
 | **3 Other arm** | Drops a held item |
 | **4 Leg** | Moving costs +1 AP |
@@ -155,7 +156,7 @@ Potions and healing abilities add to this.
 
 *2 AP To Use*
 
-Includes drawing it. Works on you or an Adjacent ally, or is thrown at Short range with line of sight. Against an enemy, roll the best skill vs their Defense or your difficulty.
+Includes drawing it. Works on you or an Adjacent ally, or is thrown at Short range with line of sight. Against an enemy, roll the best skill vs their Defense or the GM's difficulty. **Bombs** have Burst (one roll).
 
 **Improvised items** (oil, a broken pipe, an overloaded device): 2 AP, difficulty 10, 1d4 damage or a small condition.
 
@@ -171,5 +172,5 @@ Includes drawing it. Works on you or an Adjacent ally, or is thrown at Short ran
 | **Long Range** | Can hit far enemies |
 | **Concealable** | Easy to hide |
 | **Silent** | Quiet or nearly silent |
-| **Burst** | Hits several targets in one zone |
+| **Burst** | Hits the whole zone, allies too |
 | **Scoped** | Good for long-distance aiming |

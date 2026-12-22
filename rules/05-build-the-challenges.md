@@ -18,12 +18,12 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 | **Attack** | +2 | +3 | +4 | +5 | +6 | +7 |
 | **Armor** | 0 | 0 | 0 | −1 | −1 | −2 |
 | **AP** | 3 | 3 | 5 | 5 | 5 | 6 |
-| **Threat** | 1 | 2 | 3 | 5 | 8 | 12+ |
+| **Threat** | 1 | 2 | 3 | 5 | 8 | 20+ |
 
 - **Minions** go down fast.
 - **Weak and Standard** enemies can often take a hit.
 - **Tough and Elite** enemies anchor a fight.
-- **Bosses** need special abilities, phases or terrain on their side (Boss traits, below).
+- **Bosses** are for levels 4–5 and need Boss traits, phases or terrain on their side (below).
 
 **Flavor · roll 1d6: 1** Hungry · **2** Greedy · **3** Scared · **4** Loyal to a master · **5** Proud · **6** Bored and curious
 
@@ -35,15 +35,21 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 |---|---|
 | **AP and weapons** | Same AP costs as heroes; saved AP pays for reactions. Give each enemy a weapon: Light attacks cost 2 AP, Medium and Heavy 3. Damage comes from the template. |
 | **Attack** | 1d20 + Attack vs the hero's Defense, for weapons and spells. |
-| **Dodge** | 1d20 + (Defense − 10). |
+| **Dodge** | 1d20 + (Defense − 10), free, but only against reactions: it keeps fights fast. |
 | **At 0 HP** | Ordinary enemies are out: dead, fled or down. |
 | **Initiative** | 1d20 per enemy group, +2 for Elites and Bosses. Ties: heroes first. |
 | **Conditions** | A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either. |
 | **Tricky moments** | Rules on Game Tables apply to enemies too: they can be surprised, they grapple and break free with 1d20 + Attack, and they can use Overwatch if your table plays with it. |
 
-### Threat per hero Easy 2 · Normal 3 · Hard 4
+### Threat per hero
 
-**Example, 4 heroes:** 12 Threat, such as 2 Standard (6) + 6 Minions (6).
+| Hero level | 1–2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| **Easy** | 2 | 3 | 4 | 5 |
+| **Normal** | 3 | 4 | 5 | 6 |
+| **Hard** | 4 | 5 | 6 | 7 |
+
+**Example, 4 heroes at level 1:** Normal is 12 Threat, such as 2 Standard (6) + 6 Minions (6).
 
 Prefer fewer, tougher enemies: long enemy turns slow the table. Adjust for player experience, healing, terrain and the mission's goal.
 
@@ -61,9 +67,9 @@ Mix fast and slow enemies: four Light biters attack twice as often as four Heavy
 | **Relentless** | One extra reaction each round |
 | **Thick hide** | −1 damage taken (counts toward the −3 cap) |
 
-**Never alone:** a Boss fight includes support enemies. For four heroes, 1 Boss + 2 Weak or 4 Minions is 16 Threat: Hard.
+**Never alone:** a Boss needs support. For four heroes, 1 Boss + 2 Weak or 4 Minions is 24 Threat: Hard at level 4, Normal at level 5.
 
-A lone Boss plays like an Easy fight: the heroes gang up on it.
+**Levels 1–3:** an Elite is the boss, with 8 Threat of support (12 at level 3).
 
 ## Make your own enemy
 
@@ -79,7 +85,7 @@ A lone Boss plays like an Easy fight: the heroes gang up on it.
 
 ## Random encounters
 
-*Roll 1d12 · 4 Heroes, Normal (12 Threat)*
+*Roll 1d12 · 4 Heroes, Levels 1–2, Normal (12 Threat)*
 
 | d12 | Encounter | Enemies (Bestiary) |
 |---|---|---|
@@ -96,16 +102,14 @@ A lone Boss plays like an Easy fight: the heroes gang up on it.
 | **11** | **Haunted mill** | Wraith + 4 Skeletons |
 | **12** | **Harpy roost** | 2 Harpies + Boar + 3 Giant bats |
 
-**Scale it:** for an Easy fight, remove about a third of the enemies; for a Hard fight, add a third. For each hero fewer, remove 3 Threat; for each extra hero, add 3.
+**Scale it:** Easy: remove about a third of the enemies. Hard: add a third. Each hero fewer or extra: remove or add 3 Threat. Level 3, 4 or 5: add 4, 8 or 12 Threat.
 
 **Give it a goal** from Run The Game, so the fight is about more than damage.
 
-### Boss fights · Hard (16 Threat)
+### Boss fights · Hard, 4 heroes
 
-Bandit King + 2 Bandits
+**Levels 1–2 (16 Threat):** Knight + 4 Bandits · Minotaur + 4 Wolves · Troll + 8 Goblins
 
-Necromancer + 4 Skeletons
+**Level 4 (24):** Bandit King + 2 Bandits · Necromancer + 4 Skeletons · Swamp hag + 4 Giant rats
 
-Young dragon + 4 Giant bats
-
-Swamp hag + 4 Giant rats
+**Level 5 (28):** Young dragon + 4 Giant bats

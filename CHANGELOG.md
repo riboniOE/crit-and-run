@@ -2,6 +2,25 @@
 
 Item numbers point to the project's backlog.
 
+## v1.4 · 22 December 2026
+
+- New **Compendium Handbook**: five Starter Heroes, five Veteran Heroes, a first mission and a playtest sheet (items 5, 13, 53).
+
+**First balance check with a fight simulator**
+
+- Bosses cost 20 Threat or more and are for levels 4–5. Before that, an Elite is the boss (item 82).
+- Threat grows with the heroes' level (item 86).
+- Ghosts and Wraiths take half damage from normal weapons, so a party without magic can win (item 85).
+- Burning always gives allies a turn to help (item 83).
+- New heroes start with Light or Medium armor, not Plate (item 84).
+- Fire Bolt adds Mind to its damage (item 87).
+- Light weapons add the attribute to damage once per turn, and the rapier costs 3 AP (items 88, 97).
+- A mission pays each hero about 50 G × their level (item 89).
+- Bombs hit everyone in the zone (item 91).
+- Dodge also works against normal attacks, and then it uses your reaction (item 92).
+- New rule for group rolls (item 95).
+- Clearer wording in four places (items 90, 93, 94, 96).
+
 ## v1.3 · 22 December 2026
 
 This includes v1.1 and v1.2, which weren't saved on their own (items 1 to 81).
