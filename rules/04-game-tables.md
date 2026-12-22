@@ -1,29 +1,47 @@
-# GM 2 · ENEMIES & LOOT
+# Game Master's Handbook · Game Tables
 
-## Enemy templates
+*Core*
 
-| Enemy | Minion | Weak | Standard | Tough | Elite | Boss |
-|---|---|---|---|---|---|---|
-| **HP** | 3 | 6 | 10 | 14 | 20 | 30+ |
-| **Defense** | 10 | 10 | 11 | 12 | 13 | 14+ |
-| **Damage** | 1d4 | 1d4 + 1 | 1d6 | 1d6 + 1 | 1d8 + 2 | 1d8 + 3 |
-| **Attack** | +2 | +3 | +4 | +5 | +6 | +7 |
-| **Armor** | 0 | 0 | 0 | −1 | −1 | −2 |
-| **AP** | 3 | 3 | 5 | 5 | 5 | 6 |
-| **Threat** | 1 | 2 | 3 | 5 | 8 | 12+ |
+GM ONLY
 
-- Minions go down fast.
-- Standard enemies survive at least one solid hit.
-- Tough and Elite enemies anchor a fight.
-- Bosses need special abilities, phases or terrain on their side.
-- **Enemy attack:** 1d20 + Attack vs the hero's Defense.
-- **Initiative:** 1d20 per enemy group, +2 for Elites and Bosses. Ties: heroes first.
+Look things up here during play: rulings for tricky moments, optional rules, weapon rarity, money and starting gear. Enemy templates and the bestiary are in the Enemies Handbook.
 
-### Normal fight = 3 Threat per hero
+## Rules for tricky moments
 
-**Example, 4 heroes:** 12 Threat, such as 2 Standard (6) + 6 Minions (6).
+*Tell Players When It Comes Up*
 
-Raise or lower the total for player experience, available healing, terrain and the mission's goal.
+| Situation | Rule |
+|---|---|
+| **Surprise** | If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker gets +2 on its first attack. |
+| **Opposed rolls** | Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty. |
+| **Grappling** | 3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and gets −2 to attack anyone else. Breaking free: 2 AP and an opposed roll. |
+| **Cover** | +2 Defense against ranged attacks. Full cover: can't be targeted. |
+| **Traps & hazards** | Minor 1d4 · Serious 1d6 · Deadly 1d8 + 2. A good Reflex or Body roll halves it. |
+
+## Optional rules
+
+*Agree Before Play*
+
+| Rule | How it works |
+|---|---|
+| **Group AP pool** | The party shares a pool of up to 6 AP. At the end of your turn, put in any unspent AP. Any hero can take from it whenever they could spend AP. One reaction per round still applies, and AP you put in no longer pays for your own reactions. Empties when combat ends. |
+| **Overwatch** | Spend 2 AP to name a trigger, like “the first enemy through the door”. When it happens, make a normal attack paid from your saved AP. It counts as your reaction. |
+| **Called shots** | +1 AP and −4 to hit. On a hit, choose the body part, no crit needed. |
+| **Lasting injuries** | Dropping to 0 HP leaves an injury from the Body parts table until between missions, or until the next level-up in a campaign. |
+
+### Group AP pool · max 6 · ○○○○○○ · tokens or ticks
+
+### Dramatic settings · pick one
+
+**Nightmare:** Sanity 5. Lose 1 to horror or a fallen ally; at 0, flee the scene.
+
+**Super Hero:** 3 lives, full heal at 0 HP.
+
+**Pulp:** Hero Moment twice per session.
+
+**Grim:** no short rests; potions heal half.
+
+**Comedy:** at 0 HP you're flattened: pop up next round at 1 HP. A natural 1 is a cartoon mishap: Stunned, no damage.
 
 ## Weapon rarity
 
@@ -37,32 +55,54 @@ Rarity only applies to weapons. A weapon stays Light, Medium or Heavy and has on
 | **Brutal** | Once per combat, +1 damage on a hit |
 | **Piercing** | Ignore 1 armor |
 | **Reliable** | Once per session, a crit fail becomes a normal miss |
-| **Swift** | Once per turn, draw or switch to it for 0 AP |
+| **Swift** | Once per turn, draw or switch to it for 1 AP |
 
-| Legendary · once per session | Effect |
+| Rarity | Benefits | Hero level | Cost |
+|---|---|---|---|
+| **Common** | None | 1–5 | Weapon price |
+| **Special** | 1 Special | 3–5 | +500 G |
+| **Legendary** | 1 Special + 1 Legendary | 5 | +5000 G, rarely sold |
+
+No benefit drops an AP cost below 1. Legendary weapons are unique and named, like Northwind, a Legendary ice bow.
+
+| Legendary | Effect |
 |---|---|
 | **Mythic Critical** | A crit rolls body parts even without Aim |
 | **Overcharged** | Double the weapon die before adding the attribute |
 | **Perfect Strike** | After rolling, treat the d20 as a natural 20 |
 | **Zone Breaker** | Attack every enemy in one zone you can target |
 | **Guardian** | Cut damage to you or an Adjacent ally by 1d8 |
+| **Lifedrinker** | Heal the damage you deal |
+| **Ghost Step** | Change zones, no reactions |
 
-| Rarity | Benefits | Hero level |
-|---|---|---|
-| **Common** | None | 1–5 |
-| **Special** | 1 Special | 3–5 |
-| **Legendary** | 1 Special + 1 Legendary | 5 |
-
-No benefit drops an AP cost below 1. Legendary weapons are unique and named, like Northwind, a Legendary ice bow.
+Each Legendary benefit works once per session.
 
 ## Money & starting gear
 
-**Starting kit (suggested):** each new hero picks 2 weapons, 1 armor, a shield, 5 utility items and 2 consumables (page 2). Rare gear needs your OK.
+*Same In Every Setting*
 
-The carry limits on the player sheet still apply: 2 weapons, 1 armor, 1 shield, 5 utility items (7 with a backpack), 3 consumables.
+**Starting kit (suggested):** each new hero picks 2 weapons (or 1 Heavy), 1 armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. Rare gear needs your OK.
 
-**Money (optional):** name the currency for your setting, such as gold crowns, dollars or credits. Track it only when buying, bribing or rewards matter.
+**Higher-level start:** tick abilities up to that level. **Level 3:** 1d20 + 50 G and 1 Greater consumable. **Level 5:** 1d20 + 150 G and 1 Special weapon.
 
-Keep prices simple: a consumable costs about a day's pay; a weapon or armor costs about a week's.
+**Crazy starts** (optional): each hero rolls 1d6. **1** Heirloom: a weapon, Special at level 3 · **2** Debt: +50 G, a collector comes later · **3** Pet: +2 on one roll per scene · **4** Wanted: a bounty on you · **5** Secret map: one hidden route · **6** Lucky coin: 1 reroll per session.
 
-**Optional add-ons for later:** Stress (mental pressure), Reputation (fame and trust) and Mission Clocks (timers and rising threats for one-shots).
+**Money:** three coins in every setting, always worth the same: **Gold** 1 · **Silver** 0.5 · **Bronze** 0.1 (2 Silver or 10 Bronze = 1 Gold). Other settings rename the coins, never their values.
+
+Prices are on Your Hero. A mission pays about 25–50 G per hero. Used consumables never come back: heroes buy new ones at a market between missions.
+
+## Example rolls outside combat
+
+*Attribute + Skill vs Difficulty*
+
+**Climb a rough wall:** Body + Athletics *vs 10*
+
+**Pick a lock (with Lockpicks):** Reflex + Sleight of Hand *vs 15*
+
+**Spot an ambush:** Mind + Awareness *vs 15*
+
+**Recall an old legend:** Mind + Knowledge *vs 10*
+
+**Talk a wary guard down:** Social + Persuasion *vs 15*
+
+**Lie to a suspicious noble:** Social + Deception *vs their Insight*

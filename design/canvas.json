@@ -5,7 +5,7 @@
     "GM1.dc.html": {
       "h": 1123,
       "paper": "a4",
-      "title": "GM 1 · Run the game",
+      "title": "Game Master's Handbook · Run The Game",
       "w": 794,
       "x": 0,
       "y": 1243
@@ -13,7 +13,7 @@
     "GM2.dc.html": {
       "h": 1123,
       "paper": "a4",
-      "title": "GM 2 · Enemies & loot",
+      "title": "Game Master's Handbook · Game Tables",
       "w": 794,
       "x": 874,
       "y": 1243
@@ -21,7 +21,7 @@
     "Main.dc.html": {
       "h": 1123,
       "paper": "a4",
-      "title": "Player 1 · Your Hero",
+      "title": "Hero's Handbook · Your Hero",
       "w": 794,
       "x": 0,
       "y": 0
@@ -29,14 +29,30 @@
     "Page2.dc.html": {
       "h": 1123,
       "paper": "a4",
-      "title": "Player 2 · How to Play",
+      "title": "Hero's Handbook · How To Play",
       "w": 794,
       "x": 874,
       "y": 0
+    },
+    "Monsters1.dc.html": {
+      "h": 1123,
+      "paper": "a4",
+      "title": "Enemies Handbook · Build The Challenges",
+      "w": 794,
+      "x": 0,
+      "y": 2486
+    },
+    "Monsters2.dc.html": {
+      "h": 1123,
+      "paper": "a4",
+      "title": "Enemies Handbook · Bestiary",
+      "w": 794,
+      "x": 874,
+      "y": 2486
     }
   },
   "createdOnFiles": {
-    "at": "2026-12-20T02:30:00Z",
+    "at": "2026-12-21T14:24:00Z",
     "v": 1
   },
   "designSystems": [],
@@ -48,8 +64,10 @@
     "Main.dc.html",
     "Page2.dc.html",
     "GM1.dc.html",
-    "GM2.dc.html"
+    "GM2.dc.html",
+    "Monsters1.dc.html",
+    "Monsters2.dc.html"
   ],
   "pages": [],
-  "title": "Crit & Run - Design"
+  "title": "Crit & Run - Design v1.1"
 }

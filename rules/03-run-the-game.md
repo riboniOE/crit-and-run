@@ -1,4 +1,6 @@
-# GM 1 · RUN THE GAME
+# Game Master's Handbook · Run The Game
+
+*Core*
 
 GM ONLY
 
@@ -12,8 +14,9 @@ You set scenes, play the enemies and make the calls. When you're unsure, use the
 | **Morale vs enemies?** | 10 for common foes, 15 for elites and bosses, or their Defense. |
 | **Analyze difficulty?** | Set by how hidden or complex the information is. |
 | **Roll or no roll?** | No risk: Object Interaction, no roll. Risk or doubt: Use Skill. |
+| **What if it fails?** | Name the risk before the roll. A fail costs time, makes noise, breaks a tool, or succeeds with a complication. Retry only with a new approach. |
 | **Which skill?** | The player describes the approach and picks one. Veto only if it clearly doesn't fit. |
-| **How long does it last?** | Conditions and body part effects end after the target's next turn. Hidden and scene bonuses last longer (page 2). |
+| **How long does it last?** | Conditions and body part effects end after the target's next turn. Hidden and scene bonuses last longer (How To Play). |
 
 ## Which mode?
 
@@ -21,9 +24,11 @@ You set scenes, play the enemies and make the calls. When you're unsure, use the
 |---|---|
 | **Role Play** | Talking, investigating, exploring. Nothing is urgent, so no turns or AP. |
 | **Dungeon Crawling** | Position, time or danger matters, but no enemy is taking turns: sneaking past guards, traps, a flooding room. |
-| **Combat** | Enemies or hazards act against the heroes turn by turn. Everyone rolls Initiative (1d20 + Mind). |
+| **Combat** | Enemies or hazards act against the heroes turn by turn. Everyone rolls Initiative. |
 
 Switch the moment the situation changes. A guard spotting the heroes turns a crawl into combat.
+
+**Hero Moment** works in every mode. Say yes if it's fun and fits the scene.
 
 ## Building zones
 
@@ -34,7 +39,11 @@ Split each scene into a few zones that matter: rooms, rooftops, cover, a console
 - **Climbing or swimming:** may need a Body roll.
 - **Smoke or darkness:** may need Awareness first.
 - You may block a route or raise its cost when moving is hard.
-- **Leaving melee:** if it makes sense, the enemy gets one free melee attack. The hero can dodge it with Reflex + Dodge.
+- **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Moving after a melee attack lets that enemy attack; changing zones lets each enemy in the zone attack. If it hits, a free Dodge (Reflex + Dodge) equal to or above the roll cancels it.
+
+Example: a tavern brawl seen from the hero (H). Ranges count zones away, not squares.
+
+**Bar** cover · H E · Adjacent · same zone · → · **Tables** difficult · E E · Short · 1 zone · → · **Stairs** climb · Medium · 2 zones · → · **Balcony** · E · Long · 3+ zones
 
 ## Object Interaction or Use Skill?
 
@@ -53,28 +62,41 @@ If a Use Skill action would harm, disable or control an enemy, raise the difficu
 
 |   |   |
 |---|---|
-| **Melee** | Loses balance or is left exposed |
-| **Ranged** | Out of ammo for the rest of the fight |
+| **Melee** | Falls prone: 1 AP to stand up |
+| **Ranged** | Jams or tangles: 2 AP to clear |
+| **Magic** | An unintended side effect |
 | **Movement** | Trips or falls prone |
 | **Social** | Offends or confuses the target |
 | **Technology** | Causes a malfunction or trips an alarm |
 
-## Rulings that come up
-
-**Downed heroes:** most enemies ignore unconscious heroes unless they are cruel, desperate, monstrous or out to execute someone. If every hero is down, the mission fails.
-
-**Body parts:** adjust the effect to the creature, scene or attack. In a campaign, you can make a serious one a lasting injury after the scene.
-
-**Analyze:** always give a fact that matters in this fight, such as cracked armor, a weak spot or a hidden route.
-
 ## Make fights about goals
+
+*Not Just “Kill Them All”*
 
 Turns get repetitive when the only goal is to kill everything. Give each fight something else to do:
 
 Hold a door for 3 rounds · Rescue someone two zones away · Stop a ritual or a device · Escape a collapsing room · Protect a fragile NPC · Disable shields before enemies can be hurt
 
+## Rulings that come up
+
+**Downed heroes:** most enemies ignore unconscious heroes unless they are cruel, desperate, monstrous or out to execute someone. If every hero is down, the mission fails.
+
+**Body parts:** adjust the effect to the creature, scene or attack.
+
+**Analyze:** always give a fact that matters in this fight, such as cracked armor, a weak spot or a hidden route.
+
 ## Advancement
+
+*Levels 1–5*
 
 Characters level from 1 to 5. Level them up every 1–2 sessions: after a mission, a big story moment, an important enemy beaten or a team goal reached.
 
-**The promise:** learn in 10 minutes, play a mission in 2–3 hours, tactical enough to matter, light enough for new players. · Enemies & loot →
+**Between missions:** heroes keep level, abilities and gear; used consumables are gone. On a level-up a player may swap one earlier ability for another in the same row and category. Attribute Growth can repeat, up to +5.
+
+## Words we use
+
+*For Players Too*
+
+**Action Points (AP):** what a hero spends on actions. 5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one. **Turn:** one hero's or enemy group's go. **Round:** everyone has had one turn. **Scene:** one place or situation, until the GM moves on. **Combat:** from Initiative until the fight ends. **Mission:** one adventure with a goal. **Session:** one evening of play.
+
+**The promise:** learn in 10 minutes, play a mission in 2–3 hours, tactical enough to matter, light enough for new players. · Game Tables →

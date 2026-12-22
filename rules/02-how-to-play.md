@@ -1,38 +1,61 @@
-# HOW TO PLAY
+# Hero's Handbook · How To Play
+
+*Core*
+
+The core RULES 1d20 + Attribute + Skill ≥ Difficulty · 5 Easy · 10 Standard · 15 Hard · 20 Extreme
+
+**Role Play:** Free scenes, no turns.
+
+**Dungeon Crawling:** AP turns like combat, no enemy acting.
+
+**Combat:** Initiative 1d20 + Mind, highest first, heroes win ties.
+
+**Hero Moment:** 1/session: +3 on a bold or creative move the GM OKs.
+
+**Words:** Turn: your go · Round: all went · Scene: one situation
 
 ## Create a hero
 
-*Fill In Page 1 In This Order*
+*You Need d4, d6, d8, d20 · 3–5 Players + A GM*
 
-1 · **Name** your hero.
+### 1 · Name
 
-2 · **Attributes** Start at 0. Add +2 points (max +5).
+Pick a good one.
 
-3 · **Skills:** Pick 2 to be Trained.
+### 2 · Attributes
 
-4 · **Level 1:** Tick 1 class ability and 1 universal ability.
+Start at 0. Add +2 (max +5).
 
-5 · **Gear:** 2 weapons, 1 armor, shield, 5 utility items, 2 consumables.
+### 3 · Skills
 
-6 · **HP** = 10 + Body **Defense** = 10 + Reflex (+1 with a shield).
+Pick 2 to be Trained.
 
-The core roll 1d20 + Attribute + Skill ≥ Difficulty · 5 Easy · 10 Standard · 15 Hard · 20 Extreme
+### 4 · Level 1
 
-**ROLE PLAY** free scenes, no turns · **DUNGEON CRAWLING** 5 AP turns, no enemy acting · **COMBAT** 5 AP turns, Initiative 1d20 + Mind, highest goes first (ties: heroes first)
+1 class + 1 universal ability.
+
+### 5 · Gear
+
+2 weapons, armor, shield, 5 utility, ● + ●● consumable, 1d20 + 5 G
+
+### 6 · Defense & HP
+
+**Defense** 10 + Reflex  
+**HP** 10 + Body
 
 ## Actions
 
-*Spend 5 AP Per Turn · Unused AP Is Lost*
+*5 AP Per Round · Refill On Your Turn · Spare AP Pays For Reactions*
 
 | Action | AP | Used in | What it does |
 |---|---|---|---|
-| **Move** | 1 / 2 | Both | 1 inside zone · 2 to the next zone |
+| **Move** | 0 / 2 | Both | Free in your zone · 2 to the next one |
 | **Object Interaction** | 2 | Both | Simple, no roll: open, grab, press |
 | **Use Skill** | 2 | Both | Risky, needs a roll: hack, climb, treat |
 | **Use Consumable** | 2 | Both | On you or an Adjacent ally |
 | **Damage Object** | 3 | Crawl | Break or destroy something |
-| **Attack (L / M / H)** | 2 / 3 / 3 | Combat | Roll against Defense |
-| **Aim** | 1 each | Combat | +1 crit range for this turn's attack |
+| **Attack (L / M / H)** | 2 / 3 / 3 | Combat | Roll vs Defense · as often as AP allows |
+| **Aim** | 1 each | Combat | +1 crit range for your next attack |
 | **Analyze** | 2 | Combat | Study a target or problem (below) |
 | **Morale Action** | 1–3 | Combat | Help an ally or pressure a foe (below) |
 | **Reload** | 2 | Combat | Reload a weapon that needs it |
@@ -45,10 +68,10 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Adjacent** same zone, melee reach · **Short** 1 zone · **Medium** 2 zones · **Long** 3+ zones
 
-- Changing zones: 1 AP to reach the edge, 1 AP to enter and position.
+- Changing zones: 1 AP to the edge, 1 AP to enter.
 - **Difficult terrain:** moving costs +1 AP.
-- Melee needs Adjacent. Ranged needs line of sight and range.
-- **Leaving melee:** the enemy may get a free attack; dodge it with Reflex + Dodge.
+- Melee reaches anyone in your zone. Ranged needs line of sight and range.
+- **Reactions** (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. If it hits, a free Dodge (Reflex + Dodge) ≥ its roll cancels it. Pushes never provoke.
 
 ## Attacks & damage
 
@@ -56,27 +79,29 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Melee:** 1d20 + Body + Melee Attack Damage: weapon + Body · **Ranged:** 1d20 + Reflex + Ranged Attack Damage: weapon + Reflex
 
-You hit if the roll equals or beats the target's Defense. Weapon stats and Aim limits are on page 1.
+Weapon stats and Aim limits are on Your Hero.
 
 **Armor** cuts the damage you take; a hit always deals at least 1.
 
-**Armor limits:** Light none · Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, and changing zones costs +1 AP · Shield uses one hand: no Two-Handed weapons or bows.
+**Armor limits:** Light none · Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, and changing zones costs +1 AP · Shield uses one hand: no Two-Handed weapons or bows · All damage reduction caps at −3.
 
-**Natural 20 or inside your Aim range:** automatic hit, double the Body or Reflex bonus to damage; if you Aimed, roll Body Parts. **Natural 1:** melee, you lose balance or are left exposed · ranged: out of ammo for this fight (ammo isn't counted otherwise).
+**Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** melee, you fall prone · ranged, the weapon jams: 2 AP to clear · magic, a side effect (GM's call).
 
 **Magic:** 1d20 + Mind + Knowledge vs Defense · damage as the ability says.
+
+**Example:** Aim 1 AP + sword 3 AP, roll 19: a crit. Damage 2d6 + 1 + Body, then Body parts.
 
 ## Down & conditions
 
 *At 0 HP*
 
-**At 0 HP** you're unconscious and stable. A hit while down kills you. Any healing wakes you up with that much HP.
+**At 0 HP** you're unconscious and stable. A hit or any damage over time (Burning) while down kills you. Healing wakes you with that much HP.
 
-**Burning** 1 damage per turn · **Frozen** moving +1 AP · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand up.
+**Burning** 1 damage at the end of each round · **Frozen** moving +1 AP · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand up.
 
 They end after your next turn; 2 AP + a roll removes one.
 
-**Hidden** can't be targeted. Stealth roll (2 AP) to hide; it lasts until you attack, make noise or are found.
+**Hidden** can't be targeted. Stealth roll (2 AP) needs cover or darkness and no enemy in your zone; ends when you attack, make noise or are found.
 
 ## Analyze
 
@@ -84,9 +109,8 @@ They end after your next turn; 2 AP + a roll removes one.
 
 Roll 1d20 + Mind + Awareness. On a success, learn one useful fact and pick one:
 
-- Next ally gets +1 against it
+- Next ally gets +2 against it
 - Next hit ignores 1 armor
-- Target −1 Defense vs the next attack
 - Reveal a weakness, danger or route
 
 Each target benefits from one Analyze per round.
@@ -95,7 +119,7 @@ Each target benefits from one Analyze per round.
 
 *1–3 AP*
 
-Roll 1d20 + Personality + Leadership or Persuasion. On a success, pick one:
+Roll 1d20 + Social + Leadership or Persuasion. On a success, pick one:
 
 - An ally gets +AP spent on their next roll
 - An enemy gets −AP spent on their next roll
@@ -104,7 +128,7 @@ Each character benefits from one Morale Action per round.
 
 ## Body parts
 
-*Roll 1d6 When You Aimed*
+*Roll 1d6 On An Aimed Crit*
 
 |   |   |
 |---|---|
@@ -119,31 +143,33 @@ Each character benefits from one Morale Action per round.
 
 *Short Rest · Full Heal*
 
-**Short rest:** a safe break of about 10 minutes between fights heals half your max HP (round down). Once between each pair of fights.
+**Short rest:** about 10 safe minutes heals half your max HP (round down), once between each pair of fights.
 
-**Between missions:** heal fully, and all conditions and injuries clear.
+**Between missions:** full heal, conditions and injuries clear; keep level, abilities and gear; rebuy used consumables.
 
-Healing items, Quick Fix, Healing Wave and Quick Recovery add to this.
+**First Aid** (2 AP): Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4.
+
+Potions and healing abilities add to this.
 
 ## Consumable rules
 
 *2 AP To Use*
 
-Using a consumable costs 2 AP, including drawing it. It works on the user or an Adjacent ally, or is thrown at Short range with line of sight. Against an enemy, roll the best skill vs their Defense or your difficulty.
+Includes drawing it. Works on you or an Adjacent ally, or is thrown at Short range with line of sight. Against an enemy, roll the best skill vs their Defense or your difficulty.
 
 **Improvised items** (oil, a broken pipe, an overloaded device): 2 AP, difficulty 10, 1d4 damage or a small condition.
 
-**Duration:** bonuses (tonics, drinks, Lockbreaker, Charm) apply to one roll this scene. Zone effects like smoke last until the scene ends.
+**Duration:** bonuses (tonics, drinks, Lockbreaker, Charm) last one roll this scene; zone effects last the scene.
 
 ## Weapon tags
 
 |   |   |
 |---|---|
-| **Reach** | Melee: hit a target in your zone without being Adjacent |
+| **Reach** | Reaction: attack an enemy that enters your zone |
 | **Two-Handed** | Needs both hands |
 | **Reload** | Reload after use (2 AP) |
 | **Long Range** | Can hit far enemies |
 | **Concealable** | Easy to hide |
 | **Silent** | Quiet or nearly silent |
-| **Burst** | Hits several nearby targets, if you allow it |
+| **Burst** | Hits several targets in one zone |
 | **Scoped** | Good for long-distance aiming |

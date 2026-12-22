@@ -1,26 +1,34 @@
-# YOUR HERO
+# Hero's Handbook · Your Hero
 
-Hero Name · · BODY · MIND · PERSONALITY · REFLEX · HP · DEFENSE
+*Medieval*
 
-## Hero abilities - tick one class ability per level, any class
+HERO NAME
 
-*Class Abilities You Activate Cost 2 AP, Unless Noted.*
+BODY · REFLEX · MIND · SOCIAL
+
+DEFENSE · HP now · max
+
+ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning · ☐ Frozen · ☐ Poisoned · ☐ Stunned · ☐ Prone · ☐ Hidden
+
+## Hero abilities - each level, tick one from that row, any class
+
+*No AP Cost = Passive · Reaction: 1 AP, 1/Round*
 
 | Lvl | Warrior · (frontline) | Rogue · (stealth & precision) | Mystic · (magic) | Leader · (support) | Specialist · (tech & utility) |
 |---|---|---|---|---|---|
-| **1** | ☐ **Shield Wall.** Adjacent allies get +1 Defense | ☐ **Backstab.** +1 damage when attacking from stealth or behind | ☐ **Fire Bolt.** Ranged magic attack: 1d6 + 1 damage, 3 AP | ☐ **Rally.** 2 AP, 1/turn: allies at Short range get +1 on their next roll | ☐ **Field Expert.** 1/scene, +2 on Tech, Med or Crafting |
-| **2** | ☐ **Brutal Strike.** 1/combat, +1 damage | ☐ **Shadow Step.** 1/combat, slip past enemies without reactions | ☐ **Telepathy.** Speak mind to mind with allies at Short range (Always on) | ☐ **Inspire.** 1/combat, an ally recovers 1 HP | ☐ **Quick Fix.** 2 AP: heal 1d4 HP or repair an object |
-| **3** | ☐ **Counter Attack.** When a melee attack misses you, strike back | ☐ **Quick Hands.** Object Interaction costs 1 AP | ☐ **Healing Wave.** 2 AP, 1/turn: restore 2 HP to you or an ally | ☐ **Tactical Command.** 1 AP: an ally moves inside their zone | ☐ **Deploy Gadget.** Once per combat, create a small useful device |
-| **4** | ☐ **Unstoppable Charge.** Change zones and attack for 4 AP total | ☐ **Evasion.** Once per combat, avoid one attack completely | ☐ **Arcane Shield.** Take 2 less damage from each hit until combat ends | ☐ **Motivational Presence.** Nearby allies ignore fear and panic | ☐ **Exploit Weakness.** Analyze a target, allies get +1 against it this turn |
-| **5** | ☐ **Last Stand.** At 0 HP, act for one final turn | ☐ **Master Assassin.** Your first hit each combat is a Critical Success | ☐ **Elemental Storm.** Once per session, attack all enemies at Short range | ☐ **Battlefield.** On your turn, give 1 of your AP to each ally in Short range | ☐ **Master Plan.** Once per session, reveal a plan: gain a major advantage |
+| **1** | ☐ **Shield Wall.** Allies in your zone: +1 Defense | ☐ **Backstab.** +1 damage when Hidden or the target fights an ally | ☐ **Fire Bolt.** 3 AP, Medium range magic attack: 1d6 + 1; Aim 2 | ☐ **Rally.** 2 AP, 1/turn: allies at Short range get +1 on their next roll | ☐ **Field Expert.** 1/scene: +2 on Technology, Medicine or Crafting |
+| **2** | ☐ **Brutal Strike.** 1/combat: +1d6 damage on a hit | ☐ **Shadow Step.** 1/combat: move without causing reactions | ☐ **Telepathy.** Speak mind to mind with allies at Short range | ☐ **Inspire.** 2 AP, 1/combat: an ally recovers 1 HP | ☐ **Quick Fix.** 2 AP: repair an object or heal 1d4 (1/target/scene) |
+| **3** | ☐ **Counter Attack.** *reaction* A melee attack misses you: strike back | ☐ **Quick Hands.** Object Interaction costs 1 AP | ☐ **Healing Wave.** 2 AP, 1/turn, combat: 2 HP to you or an ally | ☐ **Tactical Command.** 1 AP: an ally changes zones for free | ☐ **Deploy Gadget.** 2 AP, 1/combat: create a small useful device |
+| **4** | ☐ **Unstoppable Charge.** Change zones and attack for 4 AP total | ☐ **Evasion.** *reaction* 1/combat: avoid one attack completely | ☐ **Arcane Shield.** 2 AP, 1/combat: −2 damage per hit this combat | ☐ **Motivational Presence.** Allies at Short range ignore Stunned | ☐ **Exploit Weakness.** Analyze a target: allies get +1 vs it for a round |
+| **5** | ☐ **Last Stand.** 1/combat, automatic: at 0 HP, take one final turn | ☐ **Master Assassin.** Your first hit each combat crits | ☐ **Elemental Storm.** 3 AP, 1/session: one Fire Bolt on all foes in range | ☐ **Battlefield.** 1 AP per ally: allies at Short range get +1 AP next turn | ☐ **Master Plan.** 0 AP, 1/session: reveal a plan, gain a major advantage |
 
 | Lvl | Universal abilities · tick one per level |  |  |  |  |
 |---|---|---|---|---|---|
-| **1** | ☐ **Attribute Growth.** +1 to an attribute | ☐ **Skill Training.** Gain a Trained skill | ☐ **Health Boost.** +1 max HP | ☐ **Quick Recovery.** Heal 1 HP after combat | ☐ **Weapon Master.** +1 with one weapon type |
-| **2** | ☐ **Skill Training.** Gain a Trained skill | ☐ **Fast Move.** 1/turn: change zones for 1 AP | ☐ **Sharp Mind.** +2 on Awareness rolls | ☐ **Toughness.** 1/combat: −1 damage taken | ☐ **Prepared.** +1 utility item per mission |
-| **3** | ☐ **Attribute Growth.** +1 to an attribute | ☐ **Expert Skill.** A Trained skill becomes Expert | ☐ **AP Rush.** 1/combat: +2 AP for a turn | ☐ **Iron Will.** 1/session: ignore a mental effect | ☐ **Dual Specialty.** +1 with two equipment types |
-| **4** | ☐ **Health Boost.** +2 max HP | ☐ **Tactical Awareness.** +2 Initiative | ☐ **Fast Hands.** Object Interaction costs 1 AP | ☐ **Precision Strike.** 1/combat: +2 damage | ☐ **Resourceful.** 1/session: reroll a fail |
-| **5** | ☐ **Attribute Growth.** +1 to an attribute | ☐ **Master Skill.** An Expert skill becomes Master (+6) | ☐ **Iron Health.** 1/session: at 0 HP, heal to half | ☐ **General.** Allies at Short range get +1 on rolls | ☐ **Heroic Turn.** 1/session: take an extra turn |
+| **1** | ☐ **Attribute Growth.** +1 to an attribute | ☐ **Skill Training.** Gain a Trained skill | ☐ **Health Boost.** +3 max HP | ☐ **Quick Recovery.** Heal 1 HP after combat | ☐ **Weapon Master.** +1 to hit, one weapon type |
+| **2** | ☐ **Skill Training.** Gain a Trained skill | ☐ **Fast Move.** 1/turn: change zones for 1 AP | ☐ **Sharp Mind.** +2 on Awareness rolls | ☐ **Toughness.** 1/combat: −3 damage from one hit | ☐ **Prepared.** +1 utility item per mission |
+| **3** | ☐ **Attribute Growth.** +1 to an attribute | ☐ **Expert Skill.** A Trained skill becomes Expert | ☐ **AP Rush.** 1/combat: +2 AP for a turn | ☐ **Iron Will.** 1/session: ignore a condition | ☐ **Dual Specialty.** +1 to hit, two weapon types |
+| **4** | ☐ **Health Boost.** +5 max HP | ☐ **Tactical Awareness.** +2 Initiative | ☐ **Second Wind.** 1/combat, 0 AP: heal 1d4 | ☐ **Precision Strike.** 1/combat: +2 damage | ☐ **Resourceful.** 1/session: reroll a fail |
+| **5** | ☐ **Attribute Growth.** +1 to an attribute | ☐ **Master Skill.** An Expert skill becomes Master (+6) | ☐ **Iron Health.** 1/session: at 0 HP, heal to half | ☐ **General.** Allies at Short range get +1 on rolls | ☐ **Heroic Turn.** 1/session: an extra turn, AP refilled |
 
 ## Hero Skills
 
@@ -35,24 +43,6 @@ Hero Name · · BODY · MIND · PERSONALITY · REFLEX · HP · DEFENSE
 | Resistance | ☐ | ☐ | ☐ |
 | Riding | ☐ | ☐ | ☐ |
 
-| Mind | T | E | M |
-|---|---|---|---|
-| Awareness | ☐ | ☐ | ☐ |
-| Crafting | ☐ | ☐ | ☐ |
-| Knowledge | ☐ | ☐ | ☐ |
-| Medicine | ☐ | ☐ | ☐ |
-| Survival | ☐ | ☐ | ☐ |
-| Technology | ☐ | ☐ | ☐ |
-
-| Personality | T | E | M |
-|---|---|---|---|
-| Deception | ☐ | ☐ | ☐ |
-| Insight | ☐ | ☐ | ☐ |
-| Leadership | ☐ | ☐ | ☐ |
-| Performance | ☐ | ☐ | ☐ |
-| Persuasion | ☐ | ☐ | ☐ |
-| Streetwise | ☐ | ☐ | ☐ |
-
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
@@ -62,53 +52,75 @@ Hero Name · · BODY · MIND · PERSONALITY · REFLEX · HP · DEFENSE
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
 
+| Mind | T | E | M |
+|---|---|---|---|
+| Awareness | ☐ | ☐ | ☐ |
+| Crafting | ☐ | ☐ | ☐ |
+| Knowledge | ☐ | ☐ | ☐ |
+| Medicine | ☐ | ☐ | ☐ |
+| Survival | ☐ | ☐ | ☐ |
+| Technology | ☐ | ☐ | ☐ |
+
+| Social | T | E | M |
+|---|---|---|---|
+| Deception | ☐ | ☐ | ☐ |
+| Insight | ☐ | ☐ | ☐ |
+| Leadership | ☐ | ☐ | ☐ |
+| Performance | ☐ | ☐ | ☐ |
+| Persuasion | ☐ | ☐ | ☐ |
+| Streetwise | ☐ | ☐ | ☐ |
+
 ## Hero gear
 
 *You Can Carry 2 Weapons (Heavy fills both), 1 Armor, 1 Shield, 5 Utility Items (7 With A Backpack) and 3 Consumables*
 
-### Consumables · 2 AP to use
+### Consumables · 2 AP to use · ● Minor 25 G · ●● Regular 50 G · ●●● Greater 150 G · Money · Gold · Silver · Bronze
 
-- ☐ **Antidote** ends Poisoned
-- ☐ **Blessed Charm** reroll a failure
-- ☐ **Bull Tonic** +2 Body
-- ☐ **Cat's Draught** +2 Reflex
-- ☐ **Courage Drink** +2 Personality
-- ☐ **Fire Bomb** 1d6 + Burning
-- ☐ **Flash Bomb** target −1 AP
-- ☐ **Focus Tonic** +2 Mind
-- ☐ **Healing** 1d4 / 1d6 / 1d8 HP
-- ☐ **Ice Bomb** 1d4 + Frozen
-- ☐ **Lockbreaker** +2 break-in
-- ☐ **Poison Vial** next hit: Poisoned
-- ☐ **Repair Kit** 1d6 to machines
-- ☐ **Smelling Salts** revive, 1 HP
-- ☐ **Smoke Bomb** −2 ranged
-- ☐ **Stimulant** +1 AP
+- ☐ **Antidote.** ends Poisoned ●●
+- ☐ **Blessed Charm.** reroll a fail ●●●
+- ☐ **Bull Tonic.** +2 Body ●●
+- ☐ **Burn Salve.** ends Burning ●
+- ☐ **Cat's Draught.** +2 Reflex ●●
+- ☐ **Courage Drink.** +2 Social ●
+- ☐ **Fire Bomb.** 1d6 + Burning ●●●
+- ☐ **Flash Bomb.** target −1 AP ●●
+- ☐ **Focus Tonic.** +2 Mind ●●
+- ☐ **Greater Potion.** heal 1d8 ●●●
+- ☐ **Healing Potion.** heal 1d6 ●●
+- ☐ **Hot Broth.** ends Frozen ●
+- ☐ **Ice Bomb.** 1d4 + Frozen ●●
+- ☐ **Lockbreaker.** +2 break-in ●
+- ☐ **Minor Potion.** heal 1d4 ●
+- ☐ **Poison Vial.** Poisons on hit ●●
+- ☐ **Repair Kit.** 1d6 to machines ●●
+- ☐ **Smelling Salts.** end Stunned ●
+- ☐ **Smoke Bomb.** −2 ranged ●
+- ☐ **Stimulant.** +2 AP next turn ●●●
 
-| Melee | AP | DMG | Aim · Crit | Type |
+| Melee · Light 5 G · Medium 15 G · Heavy 50 G | AP | DMG | Aim · Crit | Type |
 |---|---|---|---|---|
 | ☐ Dagger *Concealable* ☐ Club ☐ Handaxe ☐ Shortsword | 2 | 1d4 | 3 · 17–20 | Light |
 | ☐ Sword ☐ Axe ☐ Spear *Reach* ☐ Staff ☐ Mace | 3 | 1d6+1 | 2 · 18–20 | Medium |
 | ☐ Greataxe ☐ Greatsword ☐ Halberd *Reach* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
-| ☐ **Rapier** *· no Body bonus to damage* | 2 | 1d6 | 2 · 18–20 | Medium |
-| ☐ **Flail** *· ignores the shield's +1 Defense* | 3 | 1d6+1 | 2 · 18–20 | Medium |
+| ☐ **Rapier** *· attack and damage with Reflex* | 2 | 1d6 | 2 · 18–20 | Medium |
+| ☐ **Flail** *· ignores 1 armor* | 3 | 1d6+1 | 2 · 18–20 | Medium |
 
-| Ranged | AP | DMG | Aim · Crit | Type |
+| Ranged · Same costs · Bolas 1 G | AP | DMG | Aim · Crit | Type |
 |---|---|---|---|---|
 | ☐ Throwing knives ☐ Sling *Silent* ☐ Hand crossbow *Reload* | 2 | 1d4 | 3 · 17–20 | Light |
 | ☐ Bow ☐ Javelin ☐ Crossbow *Reload* ☐ Throwing axe | 3 | 1d6+1 | 2 · 18–20 | Medium |
 | ☐ Longbow ☐ Heavy crossbow *Reload* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
 | ☐ **Bolas** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 · 17–20 | Light |
-| **Range:** Light & thrown Short · Medium Medium · Heavy Long · Heavy: Two-Handed · Tags explained on page 2 |  |  |  |  |
+| **Range:** Light & thrown Short · Medium Medium · Heavy Long · Heavy: Two-Handed · Crossbows ignore 1 armor · 1d2: d6, 1–3 = 1, 4–6 = 2 · **Aim:** +1 crit range per AP, max Aim. |  |  |  |  |
 
-| Armor | Type | Effect |
-|---|---|---|
-| ☐ **Leather** | Light | −1 damage taken |
-| ☐ **Chain mail** | Medium | −2 damage taken |
-| ☐ **Plate** | Heavy | −3 damage taken |
-| ☐ **Shield** | Any | +1 Defense |
+| Armor | Type | Effect | Cost |
+|---|---|---|---|
+| ☐ **Leather** | Light | −1 damage | 10 G |
+| ☐ **Chain mail** | Medium | −2 damage | 75 G |
+| ☐ **Plate** | Heavy | −3 damage | 1500 G |
+| ☐ **Shield** | Held | +1 Defense | 10 G |
 
-### Utility Item
+Utility Item · 5 Bronze each
 
 - ☐ Alchemy kit
 - ☐ Backpack

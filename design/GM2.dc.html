@@ -2,16 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Crit &amp; Run GM 2: Enemies and loot</title>
+<title>Crit &amp; Run Game Master's Handbook: Game Tables</title>
 <script src="./support.js"></script>
 </head>
 <body>
 <x-dc>
 <helmet>
 <style>
-@font-face{font-family:'Space Grotesk';font-weight:700;src:url(/_blob/54180eed1ff2625c2f65dca99cd05159) format('truetype')}
-@font-face{font-family:'Inter';font-weight:400;src:url(/_blob/0d928dccd44abccece95d030b2102b42) format('truetype')}
-@font-face{font-family:'Inter';font-weight:700;src:url(/_blob/d340fe7e4cd2e417078efca99fbe7d72) format('truetype')}
+@font-face{font-family:'Space Grotesk';font-weight:700;src:url(/_blob/fcc80497af6a0223fe794e59eb7fbb81) format('truetype')}
+@font-face{font-family:'Inter';font-weight:400;src:url(/_blob/df1d1879a9fbe8b9c61d50cc71a79bff) format('truetype')}
+@font-face{font-family:'Inter';font-weight:700;src:url(/_blob/c80828124716e796988e28a1a09d271d) format('truetype')}
 body{margin:0;background:#fff}
 .qq{font-family:'Inter',sans-serif;color:#01132D;font-size:10.5px;line-height:1.36}
 .qq h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:.03em;text-transform:uppercase;color:#01132D;margin:0 0 4px;padding-bottom:2px;border-bottom:2px solid #007AFA}
@@ -34,48 +34,63 @@ body{margin:0;background:#fff}
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<h1 style="margin: 0; line-height: 0"><img src="/_blob/bd100a4a4526b379d234fc382a834a60" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1>
-<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1">GM 2 · ENEMIES &amp; LOOT</p>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Game Master's Handbook ·</b>&nbsp;Game Tables</p>
 </header>
 
-<section>
-<h2>Enemy templates</h2>
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
+<section style="background: #01132D; color: #ffffff; padding: 8px 12px; border-radius: 3px; display: flex; gap: 14px; align-items: center">
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; line-height: 1; flex: 0 0 auto; color: #FFB020">GM ONLY</p>
+<p>Look things up here during play: rulings for tricky moments, optional rules, weapon rarity, money and starting gear. Enemy templates and the bestiary are in the Enemies Handbook.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 class="n"><span>Rules for tricky moments</span><span class="nt">Tell Players When It Comes Up</span></h2>
 <table class="t lv">
-<thead><tr><th scope="col" style="width: 16%">Enemy</th><th scope="col" style="width: 14%">Minion</th><th scope="col" style="width: 14%">Weak</th><th scope="col" style="width: 14%">Standard</th><th scope="col" style="width: 14%">Tough</th><th scope="col" style="width: 14%">Elite</th><th scope="col" style="width: 14%">Boss</th></tr></thead>
+<thead><tr><th scope="col" style="width: 18%">Situation</th><th scope="col" style="width: 82%">Rule</th></tr></thead>
 <tbody>
-<tr><th scope="row">HP</th><td>3</td><td>6</td><td>10</td><td>14</td><td>20</td><td>30+</td></tr>
-<tr><th scope="row">Defense</th><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14+</td></tr>
-<tr><th scope="row">Damage</th><td>1d4</td><td>1d4 + 1</td><td>1d6</td><td>1d6 + 1</td><td>1d8 + 2</td><td>1d8 + 3</td></tr>
-<tr><th scope="row">Attack</th><td>+2</td><td>+3</td><td>+4</td><td>+5</td><td>+6</td><td>+7</td></tr>
-<tr><th scope="row">Armor</th><td>0</td><td>0</td><td>0</td><td>−1</td><td>−1</td><td>−2</td></tr>
-<tr><th scope="row">AP</th><td>3</td><td>3</td><td>5</td><td>5</td><td>5</td><td>6</td></tr>
-<tr><th scope="row">Threat</th><td>1</td><td>2</td><td>3</td><td>5</td><td>8</td><td>12+</td></tr>
+<tr><th scope="row">Surprise</th><td>If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker gets +2 on its first attack.</td></tr>
+<tr><th scope="row">Opposed rolls</th><td>Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty.</td></tr>
+<tr><th scope="row">Grappling</th><td>3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and gets −2 to attack anyone else. Breaking free: 2 AP and an opposed roll.</td></tr>
+<tr><th scope="row">Cover</th><td>+2 Defense against ranged attacks. Full cover: can't be targeted.</td></tr>
+<tr><th scope="row">Traps &amp; hazards</th><td>Minor 1d4 · Serious 1d6 · Deadly 1d8 + 2. A good Reflex or Body roll halves it.</td></tr>
 </tbody>
 </table>
-<ul>
-<li>Minions go down fast.</li>
-<li>Standard enemies survive at least one solid hit.</li>
-<li>Tough and Elite enemies anchor a fight.</li>
-<li>Bosses need special abilities, phases or terrain on their side.</li>
-<li><b>Enemy attack:</b> 1d20 + Attack vs the hero's Defense.</li>
-<li><b>Initiative:</b> 1d20 per enemy group, +2 for Elites and Bosses. Ties: heroes first.</li>
-</ul>
-</div>
 </section>
 
-<section style="display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 16px; align-items: center">
-<p style="background: #01132D; color: #ffffff; padding: 9px 11px; border-radius: 3px; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; line-height: 1.1">Normal fight =<br>3 Threat per hero</p>
-<div>
-<p><b>Example, 4 heroes:</b> 12 Threat, such as 2 Standard (6) + 6 Minions (6).</p>
-<p style="margin-top: 3px">Raise or lower the total for player experience, available healing, terrain and the mission's goal.</p>
-</div>
-</section>
-
-<section>
-<h2 class="n"><span>Weapon rarity</span><span class="nt">Optional</span></h2>
-<p style="margin-bottom: 4px">Rarity only applies to weapons. A weapon stays Light, Medium or Heavy and has one rarity. Most one-shot characters use Common weapons, so special ones feel memorable.</p>
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 class="n"><span>Optional rules</span><span class="nt">Agree Before Play</span></h2>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 26%">Rule</th><th scope="col" style="width: 74%">How it works</th></tr></thead>
+<tbody>
+<tr><th scope="row">Group AP pool</th><td>The party shares a pool of up to 6 AP. At the end of your turn, put in any unspent AP. Any hero can take from it whenever they could spend AP. One reaction per round still applies, and AP you put in no longer pays for your own reactions. Empties when combat ends.</td></tr>
+<tr><th scope="row">Overwatch</th><td>Spend 2 AP to name a trigger, like “the first enemy through the door”. When it happens, make a normal attack paid from your saved AP. It counts as your reaction.</td></tr>
+<tr><th scope="row">Called shots</th><td>+1 AP and −4 to hit. On a hit, choose the body part, no crit needed.</td></tr>
+<tr><th scope="row">Lasting injuries</th><td>Dropping to 0 HP leaves an injury from the Body parts table until between missions, or until the next level-up in a campaign.</td></tr>
+</tbody>
+</table>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="background: #E8F1FF; padding: 6px 9px; border-radius: 3px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start">
+<p style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .03em">Group AP pool · max 6</p>
+<div style="display: flex; align-items: center; gap: 8px"><span style="display: inline-flex; gap: 4px"><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #01132D; border-radius: 50%; background: #ffffff"></span><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #01132D; border-radius: 50%; background: #ffffff"></span><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #01132D; border-radius: 50%; background: #ffffff"></span><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #01132D; border-radius: 50%; background: #ffffff"></span><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #01132D; border-radius: 50%; background: #ffffff"></span><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #01132D; border-radius: 50%; background: #ffffff"></span></span><span style="color: #50678A">tokens or ticks</span></div>
+</div>
+<div style="background: #01132D; color: #ffffff; padding: 6px 9px; border-radius: 3px; display: flex; flex-direction: column; gap: 3px">
+<p style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: #FFB020">Dramatic settings · pick one</p>
+<p><b>Nightmare:</b> Sanity 5. Lose 1 to horror or a fallen ally; at 0, flee the scene.</p>
+<p><b>Super Hero:</b> 3 lives, full heal at 0 HP.</p>
+<p><b>Pulp:</b> Hero Moment twice per session.</p>
+<p><b>Grim:</b> no short rests; potions heal half.</p>
+<p><b>Comedy:</b> at 0 HP you're flattened: pop up next round at 1 HP. A natural 1 is a cartoon mishap: Stunned, no damage.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 class="n"><span>Weapon rarity</span><span class="nt">Optional</span></h2>
+<p>Rarity only applies to weapons. A weapon stays Light, Medium or Heavy and has one rarity. Most one-shot characters use Common weapons, so special ones feel memorable.</p>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 6px">
 <table class="t lv">
 <thead><tr><th scope="col" style="width: 36%">Special benefit</th><th scope="col" style="width: 64%">Effect</th></tr></thead>
 <tbody>
@@ -83,51 +98,64 @@ body{margin:0;background:#fff}
 <tr><th scope="row">Brutal</th><td>Once per combat, +1 damage on a hit</td></tr>
 <tr><th scope="row">Piercing</th><td>Ignore 1 armor</td></tr>
 <tr><th scope="row">Reliable</th><td>Once per session, a crit fail becomes a normal miss</td></tr>
-<tr><th scope="row">Swift</th><td>Once per turn, draw or switch to it for 0 AP</td></tr>
+<tr><th scope="row">Swift</th><td>Once per turn, draw or switch to it for 1 AP</td></tr>
 </tbody>
 </table>
-<div style="display: flex; flex-direction: column; gap: 6px">
 <table class="t lv">
-<thead><tr><th scope="col" style="width: 40%">Legendary · once per session</th><th scope="col" style="width: 60%">Effect</th></tr></thead>
+<thead><tr><th scope="col" style="width: 20%">Rarity</th><th scope="col" style="width: 34%">Benefits</th><th scope="col" style="width: 18%">Hero level</th><th scope="col" style="width: 28%">Cost</th></tr></thead>
+<tbody>
+<tr><th scope="row">Common</th><td>None</td><td>1–5</td><td>Weapon price</td></tr>
+<tr><th scope="row">Special</th><td>1 Special</td><td>3–5</td><td>+500 G</td></tr>
+<tr><th scope="row">Legendary</th><td>1 Special + 1 Legendary</td><td>5</td><td>+5000 G, rarely sold</td></tr>
+</tbody>
+</table>
+<p>No benefit drops an AP cost below 1. Legendary weapons are unique and named, like <i>Northwind</i>, a Legendary ice bow.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<table class="t lv">
+<thead><tr><th scope="col" style="width: 40%">Legendary</th><th scope="col" style="width: 60%">Effect</th></tr></thead>
 <tbody>
 <tr><th scope="row">Mythic Critical</th><td>A crit rolls body parts even without Aim</td></tr>
 <tr><th scope="row">Overcharged</th><td>Double the weapon die before adding the attribute</td></tr>
 <tr><th scope="row">Perfect Strike</th><td>After rolling, treat the d20 as a natural 20</td></tr>
 <tr><th scope="row">Zone Breaker</th><td>Attack every enemy in one zone you can target</td></tr>
 <tr><th scope="row">Guardian</th><td>Cut damage to you or an Adjacent ally by 1d8</td></tr>
+<tr><th scope="row">Lifedrinker</th><td>Heal the damage you deal</td></tr>
+<tr><th scope="row">Ghost Step</th><td>Change zones, no reactions</td></tr>
 </tbody>
 </table>
-<table class="t lv">
-<thead><tr><th scope="col" style="width: 26%">Rarity</th><th scope="col" style="width: 40%">Benefits</th><th scope="col" style="width: 34%">Hero level</th></tr></thead>
-<tbody>
-<tr><th scope="row">Common</th><td>None</td><td>1–5</td></tr>
-<tr><th scope="row">Special</th><td>1 Special</td><td>3–5</td></tr>
-<tr><th scope="row">Legendary</th><td>1 Special + 1 Legendary</td><td>5</td></tr>
-</tbody>
-</table>
+<p style="font-size: 10px; color: #50678A">Each Legendary benefit works once per session.</p>
 </div>
 </div>
-<p style="margin-top: 5px">No benefit drops an AP cost below 1. Legendary weapons are unique and named, like <i>Northwind</i>, a Legendary ice bow.</p>
 </section>
 
-
-<section>
-<h2>Money &amp; starting gear</h2>
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 class="n"><span>Money &amp; starting gear</span><span class="nt">Same In Every Setting</span></h2>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
 <div style="display: flex; flex-direction: column; gap: 4px">
-<p><b>Starting kit (suggested):</b> each new hero picks 2 weapons, 1 armor, a shield, 5 utility items and 2 consumables (page 2). Rare gear needs your OK.</p>
-<p>The carry limits on the player sheet still apply: 2 weapons, 1 armor, 1 shield, 5 utility items (7 with a backpack), 3 consumables.</p>
+<p><b>Starting kit (suggested):</b> each new hero picks 2 weapons (or 1 Heavy), 1 armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. Rare gear needs your OK.</p>
+<p><b>Higher-level start:</b> tick abilities up to that level. <b>Level 3:</b> 1d20 + 50 G and 1 Greater consumable. <b>Level 5:</b> 1d20 + 150 G and 1 Special weapon.</p>
+<p><b>Crazy starts</b> (optional): each hero rolls 1d6. <b>1</b> Heirloom: a weapon, Special at level 3 · <b>2</b> Debt: +50 G, a collector comes later · <b>3</b> Pet: +2 on one roll per scene · <b>4</b> Wanted: a bounty on you · <b>5</b> Secret map: one hidden route · <b>6</b> Lucky coin: 1 reroll per session.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 4px">
-<p><b>Money (optional):</b> name the currency for your setting, such as gold crowns, dollars or credits. Track it only when buying, bribing or rewards matter.</p>
-<p>Keep prices simple: a consumable costs about a day's pay; a weapon or armor costs about a week's.</p>
+<p><b>Money:</b> three coins in every setting, always worth the same: <b>Gold</b> 1 · <b>Silver</b> 0.5 · <b>Bronze</b> 0.1 (2 Silver or 10 Bronze = 1 Gold). Other settings rename the coins, never their values.</p>
+<p>Prices are on Your Hero. A mission pays about 25–50 G per hero. Used consumables never come back: heroes buy new ones at a market between missions.</p>
 </div>
 </div>
 </section>
 
-<footer style="margin-top: auto; border-top: 1.5px solid #01132D; padding-top: 5px; font-size: 11.5px">
-<p><b>Optional add-ons for later:</b> Stress (mental pressure), Reputation (fame and trust) and Mission Clocks (timers and rising threats for one-shots).</p>
-</footer>
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 class="n"><span>Example rolls outside combat</span><span class="nt">Attribute + Skill vs Difficulty</span></h2>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3px 16px">
+<p><b>Climb a rough wall:</b> Body + Athletics <span style="color: #50678A">vs 10</span></p>
+<p><b>Pick a lock (with Lockpicks):</b> Reflex + Sleight of Hand <span style="color: #50678A">vs 15</span></p>
+<p><b>Spot an ambush:</b> Mind + Awareness <span style="color: #50678A">vs 15</span></p>
+<p><b>Recall an old legend:</b> Mind + Knowledge <span style="color: #50678A">vs 10</span></p>
+<p><b>Talk a wary guard down:</b> Social + Persuasion <span style="color: #50678A">vs 15</span></p>
+<p><b>Lie to a suspicious noble:</b> Social + Deception <span style="color: #50678A">vs their Insight</span></p>
+</div>
+</section>
+
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
