@@ -2,7 +2,7 @@
 
 *Medieval*
 
-GM ONLY · The medieval pack's enemies. Numbers come from each tier's template row; other settings swap this page.
+GM ONLY · The medieval pack's enemies. Numbers come from each tier's template row, Threat from the table below. Other settings swap this page.
 
 ## Bestiary
 
@@ -17,22 +17,22 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template r
 | **Giant spider** | Standard · 3 | Bite · Light | Hit: Poisoned. 1/combat, web: a target can't change zones next turn |
 | **Boar** | Standard · 3 | Tusks · Medium | Charge: changing zones and attacking costs 1 AP less |
 | **Giant snake** | Standard · 3 | Bite · Light | A hit also grapples the target |
-| **Cave bear** | Tough · 5 | Claws · Heavy | Its first hit each round also pushes the target to the next zone |
+| **Cave bear** | Tough · 5 | Claws · Heavy | Its first hit each round can push the target to the next zone |
 | **People** |  |  |  |
 | **Bandit** | Weak · 2 | Club · Medium | Flees at half HP unless the leader is standing |
 | **Cultist** | Weak · 2 | Dagger · Light | 1/combat: Fire Bolt, 1d6 + 1 (rolls 1d20 + Attack) |
-| **Town guard** | Standard · 3 | Spear · Medium, Reach | Shield: +1 Defense. 1/combat, 2 AP: shouts, 2 Minion guards arrive next round |
+| **Town guard** | Standard · 3 | Spear · Medium, Reach | Shield: +1 Defense. 1/combat for the whole group, 2 AP: a shout, and 2 Minion guards arrive next round |
 | **Archer** | Standard · 3 | Bow · Medium | Keeps to Medium range. 1/combat: 2 Aim for free |
 | **Hedge mage** | Standard · 3 | Staff · Medium | 1/combat: ice blast, 1d4 + Frozen to one zone (rolls 1d20 + Attack) |
 | **Mercenary** | Tough · 5 | Halberd · Heavy, Reach | Formation: allies in its zone get +1 Defense |
-| **Assassin** | Elite · 8 | Dagger · Light | Starts Hidden. Its first hit each combat crits |
+| **Assassin** | Tough · 8 | Dagger · Light | Starts Hidden. Its first hit each combat crits |
 | **Knight** | Elite · 8 | Sword · Medium | Plate: Armor −3. Counter Attack as a reaction |
 | **Undead** |  |  |  |
 | **Skeleton** | Minion · 1 | Sword · Medium | Ignores Poisoned and Stunned |
 | **Zombie** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
 | **Ghoul** | Standard · 3 | Claws · Light | Hit: the target gets −1 AP next turn |
 | **Ghost** | Standard · 3 | Touch · Light | Normal weapons deal half damage; magic and blessed ones deal full. A Holy symbol blesses a weapon for the scene (2 AP). Ending its haunting banishes it. Moves through walls |
-| **Wraith** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals the damage it deals |
+| **Wraith** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
 | **Monsters** |  |  |  |
 | **Goblin** | Minion · 1 | Dagger · Light | Moves without causing reactions |
 | **Goblin shaman** | Weak · 2 | Staff · Medium | 1/combat, 2 AP: an ally heals 1d6 |
@@ -54,10 +54,10 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template r
 | d8 | Twist | Effect |
 |---|---|---|
 | **1** | **Armored** | Armor 1 better (counts toward the −3 cap) |
-| **2** | **Quick** | +1 AP |
+| **2** | **Quick** | 1/combat: +2 AP for a turn |
 | **3** | **Venomous** | Its hits cause Poisoned |
 | **4** | **Fiery** | Its hits cause Burning; fire doesn't hurt it |
-| **5** | **Huge** | +50% HP; its hits push the target one zone |
+| **5** | **Huge** | +50% HP; its hits can push the target one zone |
 | **6** | **Sneaky** | Starts Hidden |
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |

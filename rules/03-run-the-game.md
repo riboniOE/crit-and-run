@@ -35,11 +35,11 @@ Switch the moment the situation changes. A guard spotting the heroes turns a cra
 Split each scene into a few zones that matter: rooms, rooftops, cover, a console, across the street. Heroes can only move between zones with a clear path.
 
 - **Locked door:** needs Object Interaction or a roll first.
-- **Difficult terrain:** moving costs +1 AP.
+- **Difficult terrain:** +1 AP to change zones.
 - **Climbing or swimming:** may need a Body roll.
 - **Smoke or darkness:** may need Awareness first.
 - You may block a route or raise its cost when moving is hard.
-- **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Moving after a melee attack lets that enemy attack; changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll cancels a hit: free against a reaction, but against a normal attack it uses the hero's own reaction.
+- **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Moving after a melee attack lets that enemy attack; changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll cancels a hit, even a crit: free against a reaction, but against a normal attack it uses the hero's own reaction.
 
 Example: a tavern brawl seen from the hero (H). Ranges count zones away, not squares.
 

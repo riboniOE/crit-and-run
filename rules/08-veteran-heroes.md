@@ -58,7 +58,7 @@ Already counted: Health Boost, Attribute Growth
 
 **Healing Wave:** 2 AP, 1/turn, combat: 2 HP to you or an ally
 
-☐ **Toughness:** 1/combat: −3 damage from one hit
+☐ **Toughness:** 1/combat: halve the damage from one hit
 
 ☐ Smelling Salts *end Stunned* · ☐ Healing Potion *heal 1d6* · ☐ Greater Potion *heal 1d8* · **60 G**
 
@@ -118,7 +118,7 @@ Special weapon, Piercing: the greatsword ignores 1 armor
 
 ☐ **Last Stand:** 1/combat, automatic: at 0 HP, take one final turn
 
-☐ **Toughness:** 1/combat: −3 damage from one hit
+☐ **Toughness:** 1/combat: halve the damage from one hit
 
 Already counted: Health Boost ×2, Attribute Growth ×2
 

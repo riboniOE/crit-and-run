@@ -2,6 +2,20 @@
 
 Item numbers point to the project's backlog.
 
+## v1.4.2 · 22 December 2026
+
+- Town guards call for help once per group (item 100).
+- The Assassin uses Tough numbers and still costs 8 Threat (item 101).
+- Four random encounters are easier, and "Scale it" matches the Threat table (items 101, 102, 104).
+- The Wraith heals half the damage it deals (item 103).
+- The Quick twist works once per combat (item 105).
+- Toughness halves the damage of one hit (item 106).
+- Inspire heals 1d4, and Quick Recovery heals 2 HP (item 107).
+- Enemies with a push can choose not to use it (item 108).
+- Halves round down, and three more small answers (item 109).
+- New tip: spread enemy attacks (item 110).
+- All four books also come in one PDF.
+
 ## v1.4.1 · 22 December 2026
 
 - The hand crossbow and the rapier now deal 1d6 + 1 (items 98, 99).

@@ -37,7 +37,7 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 | **Attack** | 1d20 + Attack vs the hero's Defense, for weapons and spells. |
 | **Dodge** | 1d20 + (Defense − 10), free, but only against reactions: it keeps fights fast. |
 | **At 0 HP** | Ordinary enemies are out: dead, fled or down. |
-| **Initiative** | 1d20 per enemy group, +2 for Elites and Bosses. Ties: heroes first. |
+| **Initiative** | 1d20 per enemy group, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them. |
 | **Conditions** | A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either. |
 | **Tricky moments** | Rules on Game Tables apply to enemies too: they can be surprised, they grapple and break free with 1d20 + Attack, and they can use Overwatch if your table plays with it. |
 
@@ -55,6 +55,8 @@ Prefer fewer, tougher enemies: long enemy turns slow the table. Adjust for playe
 
 Mix fast and slow enemies: four Light biters attack twice as often as four Heavy brutes at the same Threat.
 
+Spread enemy attacks: if they all pick on one hero, the fight is one step harder.
+
 ## Boss traits
 
 *Pick 2*
@@ -63,7 +65,7 @@ Mix fast and slow enemies: four Light biters attack twice as often as four Heavy
 |---|---|
 | **Second phase** | Once, the first time it drops to half HP: heal 1d6, change tactics, extra turn (AP refilled) at the end of the round |
 | **Lair action** | At the end of each round, the scene strikes: a falling beam, fire, rising water (1d4 to one zone) |
-| **Summon** | 1/combat: 2 Minions join the fight |
+| **Summon** | 1/combat: 2 Minions arrive next round |
 | **Relentless** | One extra reaction each round |
 | **Thick hide** | −1 damage taken (counts toward the −3 cap) |
 
@@ -85,24 +87,24 @@ Mix fast and slow enemies: four Light biters attack twice as often as four Heavy
 
 ## Random encounters
 
-*Roll 1d12 · 4 Heroes, Levels 1–2, Normal (12 Threat)*
+*Roll 1d12 · 4 Heroes, Levels 1–2, Normal (About 12 Threat)*
 
 | d12 | Encounter | Enemies (Bestiary) |
 |---|---|---|
 | **1** | **Road ambush** | 3 Bandits + 2 Archers |
 | **2** | **Wolf pack** | 4 Wolves + 4 Giant bats |
-| **3** | **Crypt** | 6 Skeletons + Ghost + Ghoul |
+| **3** | **Crypt** | 4 Skeletons + Ghost + Ghoul |
 | **4** | **Goblin camp** | 7 Goblins + Goblin shaman + Orc warrior |
 | **5** | **Cult ritual** | 3 Cultists + Hedge mage + 3 Skeletons |
-| **6** | **Spider nest** | 2 Giant spiders + 6 Giant rats |
+| **6** | **Spider nest** | 2 Giant spiders + 4 Giant rats |
 | **7** | **Sellswords** | Mercenary + Archer + 2 Bandits |
 | **8** | **Brute and band** | Ogre + Goblin shaman + 5 Goblins |
 | **9** | **Knife in the dark** | Assassin + 2 Bandits |
 | **10** | **The labyrinth** | Minotaur + 4 Giant bats |
-| **11** | **Haunted mill** | Wraith + 4 Skeletons |
+| **11** | **Haunted mill** | Wraith + 2 Skeletons |
 | **12** | **Harpy roost** | 2 Harpies + Boar + 3 Giant bats |
 
-**Scale it:** Easy: remove about a third of the enemies. Hard: add a third. Each hero fewer or extra: remove or add 3 Threat. Level 3, 4 or 5: add 4, 8 or 12 Threat.
+**Scale it:** Easy or Hard: remove or add 1 Threat per hero. Level 3, 4 or 5: add 1, 2 or 3 Threat per hero. More or fewer heroes: add or remove their share.
 
 **Give it a goal** from Run The Game, so the fight is about more than damage.
 

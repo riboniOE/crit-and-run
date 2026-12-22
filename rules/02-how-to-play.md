@@ -69,10 +69,10 @@ A zone is a key area: a room, a rooftop, cover.
 **Adjacent** same zone, melee reach · **Short** 1 zone · **Medium** 2 zones · **Long** 3+ zones
 
 - Changing zones: 1 AP to leave, 1 to enter.
-- **Difficult terrain:** moving costs +1 AP.
+- **Difficult terrain:** +1 AP to change zones.
 - Ranged needs line of sight and range.
 - **Reactions** (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. Pushes never provoke.
-- **Dodge:** 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit. It uses your reaction; against a reaction it's free.
+- **Dodge:** 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit, even a crit. It uses your reaction; against a reaction it's free.
 
 ## Attacks & damage
 
@@ -82,9 +82,9 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Light weapons** add the attribute to damage only on your first hit each turn.
 
-**Armor** cuts the damage you take. All reduction caps at −3; a hit deals at least 1.
+**Armor** cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down.
 
-**Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, and changing zones costs +1 AP · Shield uses one hand: no Two-Handed weapons or bows (crossbows are fine).
+**Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine).
 
 **Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call).
 
@@ -98,7 +98,7 @@ A zone is a key area: a room, a rooftop, cover.
 
 **At 0 HP** you're unconscious and stable. A hit while down kills you. So does Burning (any damage over time), at the end of the next round. Healing wakes you with that much HP.
 
-**Burning** 1 damage at the end of each round, starting next round, until put out · **Frozen** moving +1 AP · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand.
+**Burning** 1 damage at the end of each round, starting next round, until put out · **Frozen** +1 AP to change zones · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand.
 
 The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally.
 
@@ -136,7 +136,7 @@ Each character benefits from one Morale Action per round. The same ability from 
 | **1 Head** | Stunned: −2 AP next turn |
 | **2 Arm** | −2 on actions with that arm |
 | **3 Other arm** | Drops a held item |
-| **4 Leg** | Moving costs +1 AP |
+| **4 Leg** | +1 AP to change zones |
 | **5 Other leg** | Prone; can't change zones |
 | **6 Torso** | +1 damage now, −2 on Body rolls |
 
