@@ -13,7 +13,7 @@ struct Creature{
   int hp,ap,zone;bool down,out,prone,jammed,hadTurn,reactionReady,potion;int stunned,armBad,lessAp,slow,stuck,weak;int lightHits;int kind;bool usedSpecial,unseen;int helpArrives;
 };
 struct Tally{long fights=0,wins=0,dropFights=0,rounds=0;double hpLeft=0;};
-static bool wraithHalf=false,oneShout=false;static int roundNow=0;
+static bool wraithHalf=false,oneShout=false,foesAim=true;static int roundNow=0;
 static void clearAfterTurn(Creature&c){c.stunned=c.armBad=c.lessAp=c.slow=c.stuck=c.weak=0;}
 static int damageAfterArmor(int raw,int armor){return std::max(1,raw-std::min(3,armor));}
 static void applyDamage(Creature&t,int n,bool&dropped){
@@ -68,7 +68,7 @@ static void turn(Creature&c,bool&dropped){
     if(c.jammed){if(c.ap<2)break;c.ap-=2;c.jammed=false;}
     if(c.prone&&c.ap>=1&&(c.ap-1)/c.w.ap==c.ap/c.w.ap){c.ap--;c.prone=false;}
     if(c.ap<c.w.ap)break;
-    int aim=0;if(c.isHero){int n=c.ap/c.w.ap;aim=std::min(c.w.maxAim,c.ap-n*c.w.ap);}
+    int aim=0;if(c.isHero||foesAim){int n=c.ap/c.w.ap;aim=std::min(c.w.maxAim,c.ap-n*c.w.ap);}
     c.ap-=aim+c.w.ap;attack(c,*t,aim,false,dropped);if(c.out||c.down)return;}
   clearAfterTurn(c);}
 static Tally play(const std::vector<Creature>&setup,int n){Tally T;
@@ -84,9 +84,9 @@ static Tally play(const std::vector<Creature>&setup,int n){Tally T;
     T.fights++;T.rounds+=r;if(!sideAlive(false))T.wins++;if(dropped)T.dropFights++;double h=0,m=0;for(auto&c:all)if(c.isHero){h+=c.out?0:c.hp;m+=c.maxHp;}T.hpLeft+=h/m;}
   return T;}
 static Creature hero(int level,int body,int skill,Weapon w,int armor,bool shield){Creature c{};c.isHero=true;c.maxHp=c.hp=15+body+5*(level-1)+5+(level>=4?10:0);c.defense=10+(shield?1:0);c.armor=armor;c.toHit=body+skill;c.attribute=body;c.w=w;c.apPerRound=5;c.potion=true;return c;}
-static Creature foe(int hp,int def,int hit,int sides,int plus,int armor,int wap,int ap){Creature c{};c.maxHp=c.hp=hp;c.defense=def;c.toHit=hit;c.armor=armor;c.w={wap,sides,plus,0,0,wap==2,false};c.apPerRound=ap;c.zone=1;return c;}
-int main(){int N=40000;Weapon sword{3,6,1,2,0,false,false},axe{3,8,2,1,0,false,false};
+static Creature foe(int hp,int def,int hit,int sides,int plus,int armor,int wap,int ap,int maxAim){Creature c{};c.maxHp=c.hp=hp;c.defense=def;c.toHit=hit;c.armor=armor;c.w={wap,sides,plus,maxAim,0,wap==2,false};c.apPerRound=ap;c.zone=1;return c;}
+int main(int argc,char**argv){int N=40000;if(argc>1&&std::string(argv[1])=="noaim")foesAim=false;Weapon sword{3,6,1,2,0,false,false},axe{3,8,2,1,0,false,false};
   for(int L:{1,3,5}){int b=L==1?2:L==3?3:4,m=L==1?2:L==3?4:5;auto H=std::vector<Creature>(4,hero(L,b,2,sword,2,true)),G=std::vector<Creature>(4,hero(L,b,2,axe,2,false));
     auto run=[&](const char*n,std::vector<Creature> P,Creature f,int k){for(int i=0;i<k;i++)P.push_back(f);Tally t=play(P,N);printf("L%d %-26s win %5.1f drops %5.1f HP %4.1f rounds %5.2f\n",L,n,100.0*t.wins/t.fights,100.0*t.dropFights/t.fights,100*t.hpLeft/t.fights,(double)t.rounds/t.fights);};
-    int k=L==1?4:L==3?5:8;Creature st=foe(10*m,11,4,6,0,0,3,5),lt=foe(10*m,11,4,6,0,0,2,5),el=foe(20*m,13,6,8,2,1,3,5);
+    int k=L==1?4:L==3?5:8;Creature st=foe(10*m,11,4,6,0,0,3,5,2),lt=foe(10*m,11,4,6,0,0,2,5,3),el=foe(20*m,13,6,8,2,1,3,5,1);
     run("swords vs Standards (Med)",H,st,k);run("swords vs Standards (Light)",H,lt,k-1);run("axes vs Standards (Med)",G,st,k);run("swords vs Elites (Heavy)",H,el,L==1?2:3);}}

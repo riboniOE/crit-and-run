@@ -35,8 +35,8 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 
 |   |   |
 |---|---|
-| **AP and weapons** | Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Saved AP pays for reactions. |
-| **Attack** | 1d20 + Attack vs the hero's Defense, for weapons and spells. Enemies Aim only if their entry says so. |
+| **AP and weapons** | Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Spare AP pays for Aim now or reactions later. |
+| **Attack** | 1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1. |
 | **Dodge** | 1d20 + (Defense − 10), free, but only against reactions. |
 | **At 0 HP** | Ordinary enemies are out: dead, fled or down. |
 | **Initiative** | One 1d20 per kind of enemy, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them. |

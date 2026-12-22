@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the PDFs in pdf/ from the pages in design/, plus a preview picture. It stops if a page no longer fits on A4.
+"""Makes the PDFs in pdf/ from the pages in design/, plus a preview picture. It stops if a page no longer fits on A4, or if text is cut off in a box.
 Usage: python3 tools/build_pdf.py [output folder]"""
 import os,re,shutil,sys,tempfile
 from playwright.sync_api import sync_playwright
@@ -34,6 +34,8 @@ def main(out):
                 pg.goto('file://'+h); pg.evaluate('document.fonts.ready.then(()=>1)'); pg.wait_for_timeout(700)
                 high,last=pg.evaluate("(()=>{const q=document.querySelector('.qq');return [q.scrollHeight,Math.max(...[...q.querySelectorAll('*')].map(e=>e.getBoundingClientRect().bottom))]})()")
                 assert high<=1123 and last<=1108,f'{name} is too long: the last line ends at {last:.0f} px, the limit is 1108'
+                cut=pg.evaluate("[...document.querySelectorAll('.qq *')].filter(e=>/hidden|clip/.test(getComputedStyle(e).overflowY)&&e.clientHeight>0&&e.scrollHeight>e.clientHeight+1).map(e=>e.innerText.slice(0,40).replace(/\\s+/g,' '))")
+                assert not cut,f'{name}: text is cut off at the bottom of the box "{cut[0]}..."'
                 pg.pdf(path=f'{tmp}/{name}.pdf',width='794px',height='1123px',print_background=True,margin=dict(top='0',right='0',bottom='0',left='0'),page_ranges='1')
                 pg.screenshot(path=f'{tmp}/{name}.png'); shots.append(f'{tmp}/{name}.png')
                 book.append(f'{tmp}/{name}.pdf'); everything.append(f'{tmp}/{name}.pdf',import_outline=False)

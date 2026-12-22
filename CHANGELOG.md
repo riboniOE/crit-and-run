@@ -2,6 +2,13 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.3 · 22 December 2026
+
+- Enemies can Aim again, with the AP they have to spare. The page says how much for each kind of weapon (item 131, instead of item 120).
+- Quick Fix reaches Adjacent allies, and Tactical Command reaches Short range (item 130).
+- You can carry 5 utility items, or 6 and a Backpack (item 130).
+- Bonuses from different abilities add up, like Weapon Master and Dual Specialty (item 130).
+
 ## v1.5.2 · 22 December 2026
 
 - Healing Wave only reaches allies in the healer's own zone. It also works outside combat now (item 129).

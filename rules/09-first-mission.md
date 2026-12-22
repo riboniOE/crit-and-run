@@ -55,7 +55,7 @@ Fountain heroes, cart · → · Gift table Grosh, Orc, goblins · → · Balcony
 
 **Cake is a weapon:** throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.
 
-**How they fight:** Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony.
+**How they fight:** Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony. Spare AP pays for Aim: +1 crit range each.
 
 **They want gifts, not blood.** When only goblins are left, they give up. If a hero asks Grosh why, he tells them. Offer him a tier (2 AP, Adjacent), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.
 
@@ -67,9 +67,9 @@ Fountain heroes, cart · → · Gift table Grosh, Orc, goblins · → · Balcony
 
 | Enemy | HP | Def | Atk | Dmg | AP | Weapon and special |
 |---|---|---|---|---|---|---|
-| **Grosh, Orc** | 20 | 11 | +4 | 1d6 | 5 | Greataxe, 3 AP. Below half HP: +1d4 damage |
-| **Archer** | 20 | 11 | +4 | 1d6 | 5 | Bow, 3 AP, Medium range. 1/combat: 2 Aim for free |
-| **Goblin** | 6 | 10 | +2 | 1d4 | 3 | Dagger, 2 AP. Moves without causing reactions |
+| **Grosh, Orc** | 20 | 11 | +4 | 1d6 | 5 | Greataxe, 3 AP, Aim 1. Below half HP: +1d4 damage |
+| **Archer** | 20 | 11 | +4 | 1d6 | 5 | Bow, 3 AP, Medium range, Aim 2. 1/combat: Aim for free |
+| **Goblin** | 6 | 10 | +2 | 1d4 | 3 | Dagger, 2 AP, Aim 1. Moves without causing reactions |
 
 **HP now** · Grosh · 20 · Orc · 20 · Archer · 20 · Goblins · 6
 

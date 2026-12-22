@@ -35,7 +35,7 @@
       {"id": "weapons", "label": "Weapons", "section": "gear", "type": "items", "options": "items.weapons", "slots": 2, "note": "A Heavy weapon fills both slots."},
       {"id": "armorWorn", "label": "Armor", "section": "gear", "type": "item", "options": "items.armor", "count": 1},
       {"id": "shield", "label": "Shield", "section": "gear", "type": "checkbox", "note": "Not with a weapon that has withShield: false."},
-      {"id": "utility", "label": "Utility items", "section": "gear", "type": "items", "options": "items.utility", "slots": 5, "note": "7 with a Backpack."},
+      {"id": "utility", "label": "Utility items", "section": "gear", "type": "items", "options": "items.utility", "slots": 5, "note": "Or 6 + a Backpack."},
       {"id": "consumables", "label": "Consumables", "section": "gear", "type": "items", "options": "items.consumables", "slots": 3, "live": true},
       {"id": "gold", "label": "Gold", "section": "gear", "type": "number", "min": 0, "default": 0, "live": true},
       {"id": "silver", "label": "Silver", "section": "gear", "type": "number", "min": 0, "default": 0, "live": true},

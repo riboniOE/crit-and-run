@@ -130,7 +130,7 @@ Roll 1d20 + Social + Leadership or Persuasion. On a success, pick one:
 - Ally: +1 per AP spent, next roll
 - Enemy: −1 per AP spent, next roll
 
-Each character benefits from one Morale Action per round. The same ability from two heroes doesn't stack.
+Each character benefits from one Morale Action per round. Different abilities add up; the same one from two heroes doesn't.
 
 ## Body parts
 

@@ -1,4 +1,4 @@
-// Crit & Run fight simulator, for the v1.5.2 rules. Every number comes from the printed pages.
+// Crit & Run fight simulator, for the v1.5.3 rules. Every number comes from the printed pages.
 #include <functional>
 #include <cmath>
 #include <cstdio>
@@ -247,7 +247,7 @@ static void doTurnFoe(U&u){
     if(u.ap<u.wap)break;
     if(u.prone){int n0=u.ap/u.wap,n1=(u.ap-1)/u.wap;if(n1==n0){u.ap--;u.prone=false;}}
     int aim=0;if(u.sp==ARCHER&&!u.used1){u.used1=true;aim=2;}
-    if(O.foeAim){int n=u.ap/u.wap;aim=max(aim,min(u.aim,u.ap-n*u.wap));u.ap-=min(u.aim,u.ap-n*u.wap);}
+    if(O.foeAim&&aim==0){int n=u.ap/u.wap;aim=min(u.aim,u.ap-n*u.wap);u.ap-=aim;}
     u.ap-=u.wap;strike(u,*t,aim,false);if(!u.in)return;u.used2=false;
   }
   condEnd(u);

@@ -73,7 +73,7 @@
   ],
   "utility": [
     {"id": "alchemyKit", "name": "Alchemy kit", "cost": 0.5},
-    {"id": "backpack", "name": "Backpack", "cost": 0.5, "carry": {"utility": 7}, "note": "The page doesn't say if the Backpack itself counts as one of the 7."},
+    {"id": "backpack", "name": "Backpack", "cost": 0.5, "carry": {"utility": 7}, "note": "The 7 counts the Backpack itself."},
     {"id": "grapnel", "name": "Grapnel", "cost": 0.5},
     {"id": "healersKit", "name": "Healer's kit", "cost": 0.5},
     {"id": "holySymbol", "name": "Holy symbol", "cost": 0.5},

@@ -8,14 +8,15 @@
     {"id": "boss", "name": "Boss", "hpByHeroLevel": {"3": 120, "4": 120, "5": 150}, "defense": 14, "damage": "1d8", "damageBonus": 3, "attack": 7, "armor": 2, "ap": 6, "threat": 20, "initiative": 2, "minimums": ["hpByHeroLevel", "defense", "threat"]}
   ],
   "rules": [
-    {"id": "apAndWeapons", "name": "AP and weapons", "text": "Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Saved AP pays for reactions."},
-    {"id": "attack", "name": "Attack", "text": "1d20 + Attack vs the hero's Defense, for weapons and spells. Enemies Aim only if their entry says so."},
+    {"id": "apAndWeapons", "name": "AP and weapons", "text": "Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Spare AP pays for Aim now or reactions later."},
+    {"id": "attack", "name": "Attack", "text": "1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1."},
     {"id": "dodge", "name": "Dodge", "text": "1d20 + (Defense − 10), free, but only against reactions."},
     {"id": "at0Hp", "name": "At 0 HP", "text": "Ordinary enemies are out: dead, fled or down."},
     {"id": "initiative", "name": "Initiative", "text": "One 1d20 per kind of enemy, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them."},
     {"id": "conditions", "name": "Conditions", "text": "A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either."},
     {"id": "trickyMoments", "name": "Tricky moments", "text": "The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack."}
   ],
+  "aim": {"apEach": 1, "maxByWeaponType": {"light": 3, "medium": 2, "heavy": 1}, "text": "Max Aim per attack: Light 3, Medium 2, Heavy 1."},
   "threatPerHero": [
     {"heroLevel": 1, "easy": 2, "normal": 3, "hard": 4, "rounds": 5},
     {"heroLevel": 2, "easy": 3, "normal": 4, "hard": 5, "rounds": 6},
@@ -41,7 +42,7 @@
     {"id": "bandit", "name": "Bandit", "group": "people", "tier": "weak", "threat": 2, "weapon": "Club", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "Flees at half HP unless the leader is standing"},
     {"id": "cultist", "name": "Cultist", "group": "people", "tier": "weak", "threat": 2, "weapon": "Dagger", "weaponType": "light", "attackAp": 2, "tags": [], "text": "1/combat: Fire Bolt, 1d6 + 1 (rolls 1d20 + Attack)"},
     {"id": "townGuard", "name": "Town guard", "group": "people", "tier": "standard", "threat": 3, "weapon": "Spear", "weaponType": "medium", "attackAp": 3, "tags": ["reach"], "text": "Shield: +1 Defense. 1/combat for the whole group, 2 AP: a shout, and 2 Minion guards arrive next round", "modifiers": [{"stat": "defense", "add": 1}], "summons": {"enemy": "townGuard", "tier": "minion", "count": 2, "arrives": "next round", "ap": 2, "limit": {"uses": 1, "per": "combat", "shared": "kind"}}},
-    {"id": "archer", "name": "Archer", "group": "people", "tier": "standard", "threat": 3, "weapon": "Bow", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "Keeps to Medium range. 1/combat: 2 Aim for free"},
+    {"id": "archer", "name": "Archer", "group": "people", "tier": "standard", "threat": 3, "weapon": "Bow", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "Keeps to Medium range. 1/combat: 2 Aim for free", "freeAim": {"aim": 2, "limit": {"uses": 1, "per": "combat"}}},
     {"id": "hedgeMage", "name": "Hedge mage", "group": "people", "tier": "standard", "threat": 3, "weapon": "Staff", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "1/combat: ice blast, 1d4 + Frozen to one zone (rolls 1d20 + Attack)"},
     {"id": "mercenary", "name": "Mercenary", "group": "people", "tier": "tough", "threat": 5, "weapon": "Halberd", "weaponType": "heavy", "attackAp": 3, "tags": ["reach"], "text": "Formation: allies in its zone get +1 Defense"},
     {"id": "assassin", "name": "Assassin", "group": "people", "tier": "tough", "threat": 8, "weapon": "Dagger", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Starts Hidden. Its first hit each combat crits", "startsHidden": true},

@@ -49,7 +49,7 @@ def page(title,head,body,flag='Medieval'):
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.2</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.3</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
 <p style="{SG}; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Compendium Handbook ·</b>&nbsp;{title}</p>
 </header>
 
@@ -77,7 +77,7 @@ sg=lambda n: f'+{n}' if n>0 else ('0' if n==0 else f'−{-n}')
 # ability text: same words as Your Hero, numbers filled in. box=True: limited use, gets a tick box
 AB={'Shield Wall':'allies in your zone get +1 Defense','Backstab':'+1 damage when Hidden or an ally is in the target\'s zone','Fire Bolt':'your magic attack, in the table','Rally':'2 AP, 1/turn: allies at Short range get +1 on their next roll',
  'Field Expert':'1/scene: +2 on Technology, Medicine or Crafting','Brutal Strike':'1/combat: +1d6 damage on a hit','Shadow Step':'1/combat: move without causing reactions','Telepathy':'speak mind to mind with allies at Short range',
- 'Quick Fix':'2 AP: repair an object or heal 1d4 (1/target/scene)','Counter Attack':'reaction: a melee attack misses you, strike back','Healing Wave':'2 AP, Adjacent: 2 HP to you or an ally, 1/round per party','Tactical Command':'1 AP: an ally changes zones for free',
+ 'Quick Fix':'2 AP, Adjacent: repair or heal 1d4 (1/target/scene)','Counter Attack':'reaction: a melee attack misses you, strike back','Healing Wave':'2 AP, Adjacent: 2 HP to you or an ally, 1/round per party','Tactical Command':'1 AP, Short range: an ally changes zones for free',
  'Unstoppable Charge':'change zones and attack for 4 AP total','Last Stand':'1/combat, automatic: at 0 HP, take one final turn','Arcane Shield':'2 AP, 1/combat: −2 damage per hit this combat','Elemental Storm':'3 AP, 1/session: one Fire Bolt on all foes in range',
  'Fast Move':'1/turn: change zones for 1 AP','Toughness':'1/combat: halve the damage from one hit','Sharp Mind':'+2 on Awareness rolls'}
 LIMIT={'Field Expert','Brutal Strike','Shadow Step','Last Stand','Arcane Shield','Elemental Storm','Toughness'}
@@ -216,7 +216,7 @@ def mission():
 <div style="display: flex; gap: 4px">{ZB("Fountain","heroes, cart",True)}{ARR}{ZB("Gift table","Grosh, Orc, goblins",False,1.7)}{ARR}{ZB("Balcony","archer")}</div>
 <p><b>Surprise:</b> if the Baroness isn't honking, the party can sneak up. Everyone rolls Reflex + Stealth vs 10; if at least half succeed, the thieves skip their first turn.</p>
 <p><b>Cake is a weapon:</b> throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.</p>
-<p><b>How they fight:</b> Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony.</p>
+<p><b>How they fight:</b> Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony. Spare AP pays for Aim: +1 crit range each.</p>
 <p><b>They want gifts, not blood.</b> When only goblins are left, they give up. If a hero asks Grosh why, he tells them. Offer him a tier (2 AP, Adjacent), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
@@ -231,9 +231,9 @@ def mission():
 <table class="t lv sk">
 <thead><tr><th scope="col" style="width: 20%">Enemy</th><th scope="col" style="width: 9%">HP</th><th scope="col" style="width: 9%">Def</th><th scope="col" style="width: 9%">Atk</th><th scope="col" style="width: 10%">Dmg</th><th scope="col" style="width: 8%">AP</th><th scope="col" style="width: 35%">Weapon and special</th></tr></thead>
 <tbody>
-<tr><th scope="row">Grosh, Orc</th><td>20</td><td>11</td><td>+4</td><td>1d6</td><td>5</td><td>Greataxe, 3 AP. Below half HP: +1d4 damage</td></tr>
-<tr><th scope="row">Archer</th><td>20</td><td>11</td><td>+4</td><td>1d6</td><td>5</td><td>Bow, 3 AP, Medium range. 1/combat: 2 Aim for free</td></tr>
-<tr><th scope="row">Goblin</th><td>6</td><td>10</td><td>+2</td><td>1d4</td><td>3</td><td>Dagger, 2 AP. Moves without causing reactions</td></tr>
+<tr><th scope="row">Grosh, Orc</th><td>20</td><td>11</td><td>+4</td><td>1d6</td><td>5</td><td>Greataxe, 3 AP, Aim 1. Below half HP: +1d4 damage</td></tr>
+<tr><th scope="row">Archer</th><td>20</td><td>11</td><td>+4</td><td>1d6</td><td>5</td><td>Bow, 3 AP, Medium range, Aim 2. 1/combat: Aim for free</td></tr>
+<tr><th scope="row">Goblin</th><td>6</td><td>10</td><td>+2</td><td>1d4</td><td>3</td><td>Dagger, 2 AP, Aim 1. Moves without causing reactions</td></tr>
 </tbody>
 </table>
 </div>
@@ -296,7 +296,7 @@ def playtest():
 {tr("Minutes for scenes 1, 2 and 3","","2–3 hours at most")}
 {tr("Cake tiers left",f'<span style="display: inline-flex; gap: 4px">{BIG*5}</span>',"3 to 5")}
 {tr("Rounds in the fight","","4 Easy · 6 Normal")}
-{tr("Heroes who dropped to 0 HP","","0, rarely 1")}
+{tr("Heroes who dropped to 0 HP","","0, sometimes 1")}
 {tr("Potions and First Aid used","","0 to 3")}
 {tr("Longest wait for a turn","","")}
 {tr("Rules you had to look up","","",46)}

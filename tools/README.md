@@ -4,7 +4,7 @@ You only need this folder to change the game. Players and GMs can ignore it.
 
 | File | What it does |
 |---|---|
-| `build_pdf.py` | Makes the five PDFs and the preview picture from the pages in `design`. It stops if a page no longer fits on A4. |
+| `build_pdf.py` | Makes the five PDFs and the preview picture from the pages in `design`. It stops if a page no longer fits on A4 or if text is cut off in a box. |
 | `rules_text.py` | Updates the text copy in `rules` from the pages in `design`. |
 | `check_data.py` | Checks that the files in `data` say the same as the pages, and calculates the ten ready-made heroes from them. |
 | `heroes.py` | The ten ready-made heroes. It calculates every number from the rules and stops if a hero breaks one. |

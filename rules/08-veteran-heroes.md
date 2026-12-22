@@ -54,7 +54,7 @@ Already counted: Health Boost, Attribute Growth
 
 **Shield Wall:** allies in your zone get +1 Defense
 
-**Quick Fix:** 2 AP: repair an object or heal 1d4 (1/target/scene)
+**Quick Fix:** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene)
 
 **Healing Wave:** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party
 
@@ -84,7 +84,7 @@ Already counted: Weapon Master, Sharp Mind (Awareness +2), Attribute Growth
 
 ☐ **Brutal Strike:** 1/combat: +1d6 damage on a hit
 
-**Tactical Command:** 1 AP: an ally changes zones for free
+**Tactical Command:** 1 AP, Short range: an ally changes zones for free
 
 ☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · ☐ Fire Bomb *zone: 3d6 + Burning* · **60 G**
 

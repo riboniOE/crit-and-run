@@ -34,7 +34,7 @@ Road Brunna, Nix, Mira · → · Bridge Orc · Short · → · Far bank Archer �
 | **Minutes for scenes 1, 2 and 3** |  | 2–3 hours at most |
 | **Cake tiers left** | ☐☐☐☐☐ | 3 to 5 |
 | **Rounds in the fight** |  | 4 Easy · 6 Normal |
-| **Heroes who dropped to 0 HP** |  | 0, rarely 1 |
+| **Heroes who dropped to 0 HP** |  | 0, sometimes 1 |
 | **Potions and First Aid used** |  | 0 to 3 |
 | **Longest wait for a turn** |  |  |
 | **Rules you had to look up** |  |  |

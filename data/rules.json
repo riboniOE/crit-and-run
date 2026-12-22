@@ -25,6 +25,7 @@
     {"id": "mission", "resets": "when a new mission starts"},
     {"id": "session", "resets": "when a new session starts"}
   ],
+  "bonuses": {"text": "Different abilities add up; the same one from two heroes doesn't."},
   "actions": [
     {"id": "move", "name": "Move", "modes": ["dungeonCrawling", "combat"], "text": "Free in your zone · 2 to the next one", "ap": {"sameZone": 0, "changeZone": 2}},
     {"id": "objectInteraction", "name": "Object Interaction", "modes": ["dungeonCrawling", "combat"], "text": "Simple, no roll: open, grab, press", "ap": 2, "roll": false},
@@ -124,7 +125,7 @@
       {"effect": {"allyNextRoll": "+1 per AP"}, "text": "Ally: +1 per AP spent, next roll"},
       {"effect": {"enemyNextRoll": "−1 per AP"}, "text": "Enemy: −1 per AP spent, next roll"}
     ],
-    "text": "Each character benefits from one Morale Action per round. The same ability from two heroes doesn't stack."
+    "text": "Each character benefits from one Morale Action per round. Different abilities add up; the same one from two heroes doesn't."
   },
   "rest": {
     "short": {"heal": "half max HP, round down", "limit": "once between each pair of fights", "text": "about 10 safe minutes heals half your max HP (round down), once between each pair of fights."},
