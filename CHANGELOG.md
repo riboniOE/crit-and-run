@@ -2,6 +2,10 @@
 
 Item numbers point to the project's backlog.
 
+## v1.4.1 · 22 December 2026
+
+- The hand crossbow and the rapier now deal 1d6 + 1 (items 98, 99).
+
 ## v1.4 · 22 December 2026
 
 - New **Compendium Handbook**: five Starter Heroes, five Veteran Heroes, a first mission and a playtest sheet (items 5, 13, 53).

@@ -83,7 +83,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Cat's Draught.** +2 Reflex ●●
 - ☐ **Courage Drink.** +2 Social ●
 - ☐ **Fire Bomb.** 1d6 + Burning ●●●
-- ☐ **Flash Bomb.** target −1 AP ●●
+- ☐ **Flash Bomb.** −1 AP next turn ●●
 - ☐ **Focus Tonic.** +2 Mind ●●
 - ☐ **Greater Potion.** heal 1d8 ●●●
 - ☐ **Healing Potion.** heal 1d6 ●●
@@ -102,12 +102,12 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | ☐ Dagger *Concealable* ☐ Club ☐ Handaxe ☐ Shortsword | 2 | 1d4 | 3 · 17–20 | Light |
 | ☐ Sword ☐ Axe ☐ Spear *Reach* ☐ Staff ☐ Mace | 3 | 1d6+1 | 2 · 18–20 | Medium |
 | ☐ Greataxe ☐ Greatsword ☐ Halberd *Reach* *All Two-Handed* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
-| ☐ **Rapier** *· attack and damage with Reflex* | 3 | 1d6 | 2 · 18–20 | Medium |
-| ☐ **Flail** *· ignores 1 armor* | 3 | 1d6+1 | 2 · 18–20 | Medium |
+| ☐ Rapier *attack and damage with Reflex* ☐ Flail *ignores 1 armor* | 3 | 1d6+1 | 2 · 18–20 | Medium |
 
 | Ranged · Same costs · Bolas 1 G | AP | DMG | Aim · Crit | Type |
 |---|---|---|---|---|
-| ☐ Throwing knives ☐ Sling *Silent* ☐ Hand crossbow *Reload* | 2 | 1d4 | 3 · 17–20 | Light |
+| ☐ Throwing knives ☐ Sling *Silent* | 2 | 1d4 | 3 · 17–20 | Light |
+| ☐ Hand crossbow *Reload* | 2 | 1d6+1 | 3 · 17–20 | Light |
 | ☐ Bow ☐ Javelin ☐ Crossbow *Reload* ☐ Throwing axe | 3 | 1d6+1 | 2 · 18–20 | Medium |
 | ☐ Longbow ☐ Heavy crossbow *Reload* *All Two-Handed* | 3 | 1d8+2 | 1 · 19–20 | Heavy |
 | ☐ **Bolas** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 · 17–20 | Light |

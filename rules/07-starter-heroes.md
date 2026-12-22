@@ -41,7 +41,7 @@ Body 0 · Reflex +2 · Mind 0 · Social 0 · Defense 13 · Armor −1 · Dodge +
 | Attack | AP | To hit | Damage | Range | Aim · Crit |
 |---|---|---|---|---|---|
 | **Throwing knives** | 2 | **1d20 + 4** | 1d4 + 2 *then 1d4* | Short | 3 · 17–20 |
-| **Rapier** | 3 | **1d20 + 2** | 1d6 + 2 | Adjacent | 2 · 18–20 |
+| **Rapier** | 3 | **1d20 + 2** | 1d6 + 3 | Adjacent | 2 · 18–20 |
 
 Knives: only your first hit each turn adds the +2
 
@@ -60,7 +60,7 @@ Already counted: Health Boost
 
 Leather armor, shield, lockpicks, rope, grapnel, lantern, spyglass · **15 G**
 
-☐ Minor Potion *heal 1d4* · ☐ Flash Bomb *zone: −1 AP*
+☐ Minor Potion *heal 1d4* · ☐ Flash Bomb *zone: −1 AP, 1 turn*
 
 **Your turn, 5 AP:** Two knives (4), keep 1 AP to Dodge · Hide (2) + Aim (1) + knife (2): from hiding, +2 to hit and +1 damage
 

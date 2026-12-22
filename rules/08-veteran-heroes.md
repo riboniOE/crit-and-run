@@ -12,7 +12,7 @@ Body 0 · Reflex +3 · Mind 0 · Social 0 · Defense 14 · Armor −1 · Dodge +
 
 | Attack | AP | To hit | Damage | Range | Aim · Crit |
 |---|---|---|---|---|---|
-| **Rapier** | 3 | **1d20 + 5** | 1d6 + 3 | Adjacent | 2 · 18–20 |
+| **Rapier** | 3 | **1d20 + 5** | 1d6 + 4 | Adjacent | 2 · 18–20 |
 | **Throwing knives** | 2 | **1d20 + 3** | 1d4 + 3 *then 1d4* | Short | 3 · 17–20 |
 
 **Trained:** Melee Attack *above* · Dodge *above*
