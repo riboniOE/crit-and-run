@@ -1,4 +1,4 @@
-// Crit & Run fight simulator, for the v1.5.3 rules. Every number comes from the printed pages.
+// Crit & Run fight simulator, for the v1.5.4 rules. Every number comes from the printed pages.
 #include <functional>
 #include <cmath>
 #include <cstdio>

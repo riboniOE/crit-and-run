@@ -49,7 +49,7 @@ def page(title,head,body,flag='Medieval'):
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.3</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.4</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
 <p style="{SG}; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Compendium Handbook ·</b>&nbsp;{title}</p>
 </header>
 
@@ -267,7 +267,7 @@ AP5=lambda n: '<span style="display: inline-flex; gap: 2px; white-space: nowrap"
 LINE='<div style="border-bottom: 1px solid #50678A; height: 17px"></div>'
 LINE2=''.join('<div style="border-bottom: 1px solid #C9D6EA; flex: 1 1 0; min-height: 16px"></div>' for _ in range(7))
 def playtest():
-    steps=[('Mira','17',5,'Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls <b>18</b>: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = <b>9</b>. The archer has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, an arm, so Disadvantage with its bow next turn.'),
+    steps=[('Mira','17',5,'Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls <b>18</b>: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = <b>9</b>. The archer has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, the right arm, so Disadvantage with its bow next turn.'),
      ('Nix','14',4,'Throws two knives at the orc (2 AP each, Short range). 9 + 4 = <b>13</b> vs Defense 11: hit, 1d4 + 2 = <b>5</b>. Then 12 + 4 = <b>16</b>: hit again, but a Light weapon adds the +2 only once a turn: 1d4 = <b>3</b>. The orc has 12 HP left. Nix keeps 1 AP.'),
      ('Orc','11',5,'Changes zones to the road (2 AP) and swings at Nix (3 AP). 12 + 4 = <b>16</b> vs 14 (Defense 13, +1 from Shield Wall): a hit. Nix spends the saved AP to Dodge: 15 + 2 = <b>17</b>, and 17 ≥ 16 cancels it. The axe hits a road sign.'),
      ('Archer','8',3,'Uses its 2 free Aim and shoots Brunna (3 AP). The hurt arm means Disadvantage: it rolls 19 and 14 and keeps the 14, so no crit. 14 + 4 = <b>18</b> vs 11: hit. 1d6 = 5, minus 2 for chain mail: <b>3</b> damage, 19 HP left. She can\'t Dodge before her first turn.'),

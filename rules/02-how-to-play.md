@@ -139,10 +139,10 @@ Each character benefits from one Morale Action per round. Different abilities ad
 |   |   |
 |---|---|
 | **1 Head** | Stunned: −2 AP next turn |
-| **2 Arm** | Disadvantage with that arm |
-| **3 Other arm** | Drops a held item |
-| **4 Leg** | +1 AP to change zones |
-| **5 Other leg** | Prone; can't change zones |
+| **2 Right arm** | Disadvantage with that arm |
+| **3 Left arm** | Drops a held item |
+| **4 Right leg** | +1 AP to change zones |
+| **5 Left leg** | Prone; can't change zones |
 | **6 Torso** | +1 damage now, −2 on Body rolls |
 
 ## Rest & healing

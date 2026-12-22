@@ -2,6 +2,10 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.4 · 22 December 2026
+
+- Body parts say left and right for arms and legs (item 133). The effects stay the same.
+
 ## v1.5.3 · 22 December 2026
 
 - Enemies can Aim again, with the AP they have to spare. The page says how much for each kind of weapon (item 131, instead of item 120).

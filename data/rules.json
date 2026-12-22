@@ -99,10 +99,10 @@
     "lasts": "1 turn",
     "table": [
       {"roll": 1, "name": "Head", "text": "Stunned: −2 AP next turn", "effect": {"conditions": ["stunned"]}},
-      {"roll": 2, "name": "Arm", "text": "Disadvantage with that arm", "effect": {"attacksWithArm": "disadvantage"}},
-      {"roll": 3, "name": "Other arm", "text": "Drops a held item", "effect": {"drops": "a held item"}},
-      {"roll": 4, "name": "Leg", "text": "+1 AP to change zones", "effect": {"changeZoneApExtra": 1}},
-      {"roll": 5, "name": "Other leg", "text": "Prone; can't change zones", "effect": {"conditions": ["prone"], "cannotChangeZones": true}},
+      {"roll": 2, "name": "Right arm", "text": "Disadvantage with that arm", "effect": {"attacksWithArm": "disadvantage"}},
+      {"roll": 3, "name": "Left arm", "text": "Drops a held item", "effect": {"drops": "a held item"}},
+      {"roll": 4, "name": "Right leg", "text": "+1 AP to change zones", "effect": {"changeZoneApExtra": 1}},
+      {"roll": 5, "name": "Left leg", "text": "Prone; can't change zones", "effect": {"conditions": ["prone"], "cannotChangeZones": true}},
       {"roll": 6, "name": "Torso", "text": "+1 damage now, −2 on Body rolls", "effect": {"extraDamage": 1, "attributeRolls": {"body": -2}}}
     ]
   },
