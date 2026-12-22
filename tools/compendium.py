@@ -49,7 +49,7 @@ def page(title,head,body,flag='Medieval'):
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.4</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.5</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
 <p style="{SG}; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Compendium Handbook ·</b>&nbsp;{title}</p>
 </header>
 
@@ -75,20 +75,20 @@ def band(label,text):
 '''
 sg=lambda n: f'+{n}' if n>0 else ('0' if n==0 else f'−{-n}')
 # ability text: same words as Your Hero, numbers filled in. box=True: limited use, gets a tick box
-AB={'Shield Wall':'allies in your zone get +1 Defense','Backstab':'+1 damage when Hidden or an ally is in the target\'s zone','Fire Bolt':'your magic attack, in the table','Rally':'2 AP, 1/turn: allies at Short range get +1 on their next roll',
+AB={'Shield Wall':'allies in your zone get +1 Defense','Backstab':'+1 damage when Hidden or an ally is in the target\'s zone','Fire Bolt':'your magic attack, in the table','Rally':'2 AP, 1/turn: allies at Short range get +2 on their next roll',
  'Field Expert':'1/scene: +2 on Technology, Medicine or Crafting','Brutal Strike':'1/combat: +1d6 damage on a hit','Shadow Step':'1/combat: move without causing reactions','Telepathy':'speak mind to mind with allies at Short range',
  'Quick Fix':'2 AP, Adjacent: repair or heal 1d4 (1/target/scene)','Counter Attack':'reaction: a melee attack misses you, strike back','Healing Wave':'2 AP, Adjacent: 2 HP to you or an ally, 1/round per party','Tactical Command':'1 AP, Short range: an ally changes zones for free',
  'Unstoppable Charge':'change zones and attack for 4 AP total','Last Stand':'1/combat, automatic: at 0 HP, take one final turn','Arcane Shield':'2 AP, 1/combat: −2 damage per hit this combat','Elemental Storm':'3 AP, 1/session: one Fire Bolt on all foes in range',
  'Fast Move':'1/turn: change zones for 1 AP','Toughness':'1/combat: halve the damage from one hit','Sharp Mind':'+2 on Awareness rolls'}
 LIMIT={'Field Expert','Brutal Strike','Shadow Step','Last Stand','Arcane Shield','Elemental Storm','Toughness'}
 COUNTED={'Health Boost':None,'Attribute Growth':None,'Skill Training':None,'Weapon Master':None}
-CT={'Minor Potion':'heal 1d6','Healing Potion':'heal 2d6','Greater Potion':'heal 3d6','Flash Bomb':'zone: −1 AP, 1 turn','Ice Bomb':'zone: 2d4 + Frozen','Fire Bomb':'zone: 3d6 + Burning','Focus Tonic':'+2 Mind, one roll','Courage Drink':'+2 Social, one roll','Smoke Bomb':'gives a zone cover','Smelling Salts':'end Stunned','Stimulant':'+2 AP next turn'}
+CT={'Minor Potion':'heal 1d6','Healing Potion':'heal 2d6','Greater Potion':'heal 3d6','Flash Bomb':'zone: −2 AP, 1 turn','Ice Bomb':'zone: 2d4 + Frozen','Fire Bomb':'zone: 3d6 + Burning','Focus Tonic':'+2 Mind, one roll','Courage Drink':'+2 Social, one roll','Smoke Bomb':'gives a zone cover','Smelling Salts':'wake an ally at 5 HP','Stimulant':'+2 AP next turn'}
 HINT={'Force':'break, lift, hold','Athletics':'climb, jump, swim','Stealth':'hide, sneak','Knowledge':'magic, legends','Awareness':'spot, Analyze','Leadership':'orders, Morale','Technology':'machines','Medicine':'First Aid','Survival':'tracks, weather'}
-TURN={'Brunna':'Change zones (2) + sword (3) · Aim twice (2) + sword (3) · Aim (1) + sword (3), keep 1 AP to Dodge',
+TURN={'Brunna':'Aim (1) + sword (3), keep 1 AP to Dodge · Aim twice (2) + sword (3) · Change zones (2) + sword (3)',
  'Nix':'Two knives (4), keep 1 AP to Dodge · Hide (2) + Aim (1) + knife (2): from hiding, Advantage and +1 damage',
  'Mira':'Aim twice (2) + Fire Bolt (3) · Analyze (2) + Fire Bolt (3) · First Aid (2) + Fire Bolt (3)',
- 'Tomas':'Rally (2) + spear (3) · Rally (2) + Morale Action (3): on a success, an ally gets +3 on their next roll',
- 'Gerda':'Crossbow (3) + Reload (2) · Ice Bomb (2) + crossbow (3) · Crossbow (3) + First Aid (2), next turn Reload (2) + crossbow (3)',
+ 'Tomas':'Rally (2) + spear (3) · Rally (2) + Morale Action (3): on a success, one ally gets +5 on their next roll',
+ 'Gerda':'Aim (1) + crossbow (3) + Reload (1) · Ice Bomb (2) + crossbow (3) · First Aid (2) + crossbow (3), next turn Reload (1) first',
  'Silvain':'Fast Move (1) + rapier (3), keep 1 AP: Dodge a hit, or Counter Attack a miss · Two knives (4): only your first hit adds the +3',
  'Marn':'Flail (3) + Healing Wave (2) · Flail (3) + Quick Fix (2)',
  'Wren':'Aim (1) + longbow (3) + Tactical Command (1): shoot, and send an ally to the next zone',
@@ -99,9 +99,10 @@ def box(l,v,w,kind=0):
     return f'<div style="flex: 0 0 {w}px; border: 1.3px solid {bd}; background: {bg}; border-radius: 3px; text-align: center; padding: 1px 0 0"><p style="font-size: 8.5px; line-height: 1.15; color: #50678A">{l}</p><p style="{SG}; font-weight: 700; font-size: 14px; line-height: 1.15">{v}</p></div>'
 def hpbox(hp):
     return f'<div style="flex: 0 0 88px; border: 1.3px solid #007AFA; background: #E8F1FF; border-radius: 3px; text-align: center; padding: 1px 0 0; display: grid; grid-template-columns: 1fr 1fr"><div><p style="font-size: 8.5px; line-height: 1.15; color: #50678A">HP now</p></div><div style="border-left: 1.3px solid #007AFA; margin: -1px 0 0; padding-top: 1px"><p style="font-size: 8.5px; line-height: 1.15; color: #50678A">max</p><p style="{SG}; font-weight: 700; font-size: 14px; line-height: 1.15">{hp}</p></div></div>'
-GOOD='<p style="margin-top: auto"><b>To hit:</b> reach the enemy\'s Defense<br><b>Anything else:</b> 1d20 + attribute</p>'
+GOOD='<p style="margin-top: auto"><b>To hit:</b> reach the enemy\'s Defense<br><b>Crit:</b> roll all damage dice twice<br><b>Anything else:</b> 1d20 + attribute</p>'
 DOT='<span style="display: inline-block; width: 11px; height: 11px; border: 1.3px solid #01132D; border-radius: 50%; background: #ffffff"></span>'
 CBX='<span class="cb"></span>'
+USE='<span class="nt" style="float: right; font-family: Inter, sans-serif; font-weight: 400; font-size: 8.5px; text-transform: none; letter-spacing: 0">'+CBX+'items: 2 AP to use</span>'
 SM=lambda t: f'<span style="font-size: 8.5px; color: #50678A">{t}</span>'
 def attacks(b):
     r=''
@@ -110,9 +111,9 @@ def attacks(b):
         dmg=a['die']+(f" + {a['bonus']}" if a['bonus'] else '')
         hit='1d20'+(f" + {a['hit']}" if a['hit'] else '')
         tg=WTAG.get((b['h']['name'].split()[0],a['n'])); tg=' '+SM(tg) if tg else ''
-        r+=f'<tr><td><b>{E(a["n"])}</b>{tg}</td><td>{a["ap"]}</td><td><b>{hit}</b></td><td>{dmg}</td><td>{a["rng"]}</td><td>{a["aim"]} · {a["crit"]}</td></tr>'
-    return f'<table class="ht"><thead><tr><th scope="col">Attack</th><th scope="col">AP</th><th scope="col">To hit</th><th scope="col">Damage</th><th scope="col">Range</th><th scope="col">Max Aim · Crit</th></tr></thead><tbody>{r}</tbody></table>'
-WNOTE={'Gerda':'Crossbow: Reload (2 AP) after each shot; ignores 1 armor','Tomas':'Spear, Reach: as a reaction, attack an enemy that enters your zone','Nix':'Knives: only your first hit each turn adds the +2','Hild':'Special weapon, Piercing: the greatsword ignores 1 armor'}
+        r+=f'<tr><td><b>{E(a["n"])}</b>{tg}</td><td>{a["ap"]}</td><td><b>{hit}</b></td><td>{dmg}</td><td>{a["rng"]}</td><td>{a["aim"]}</td></tr>'
+    return f'<table class="ht"><thead><tr><th scope="col">Attack</th><th scope="col">AP</th><th scope="col">To hit</th><th scope="col">Damage</th><th scope="col">Range</th><th scope="col">Max Aim</th></tr></thead><tbody>{r}</tbody></table>'
+WNOTE={'Gerda':'Crossbow: Reload (1 AP) after each shot; ignores 1 armor','Tomas':'Spear, Reach: as a reaction, attack an enemy that enters your zone','Nix':'Knives: only your first hit each turn adds the +2','Hild':'Special weapon, Piercing: the greatsword ignores 1 armor'}
 WTAG={('Marn','Flail'):'ignores 1 armor',('Alaric','Staff'):'ignores 1 armor'}
 def trained(b):
     A,S,h=b['A'],b['S'],b['h']; from heroes import OF
@@ -143,8 +144,8 @@ def gear(b):
     return g,c
 def card(b):
     h=b['h']; A=b['A']; first=h['name'].split()[0]; L=h['lvl']
-    strip=f'''<div style="background: #01132D; color: #ffffff; padding: 3px 8px; display: flex; align-items: center; gap: 8px"><span style="{SG}; font-weight: 700; font-size: 10px; background: #FFB020; color: #01132D; border-radius: 3px; padding: 0 5px; white-space: nowrap">LEVEL {L}</span><span style="{SG}; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .03em; white-space: nowrap">{E(h["name"])}</span><span style="{SG}; font-weight: 700; font-size: 11px; color: #7FB8FF; white-space: nowrap">{E(h["cls"])} <span style="font-family: 'Inter', sans-serif; font-weight: 400; font-size: 10px">{E(h["role"])}</span></span><span style="margin-left: auto; font-size: 10px; color: #C9D6EA; text-align: right">{E(h["tag"])}</span></div>'''
-    stats=f'''<div style="display: flex; align-items: stretch; gap: 5px">{box("Body",sg(A["Body"]),42)}{box("Reflex",sg(A["Reflex"]),42)}{box("Mind",sg(A["Mind"]),42)}{box("Social",sg(A["Social"]),42)}<span style="flex: 0 0 3px"></span>{box("Defense",b["df"],48,1)}{box("Armor",f"−{b['arm']}",42,1)}{box("Dodge",sg(b["dodge"]),42,1)}{hpbox(b["hp"])}<span style="flex: 0 0 3px"></span>{box("Initiative",sg(b["init"]),48)}{box("First Aid",sg(b["aid"]),48)}<div style="margin-left: auto; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 1px"><div style="display: flex; align-items: center; gap: 4px"><span style="{SG}; font-weight: 700; font-size: 10.5px">AP</span><span style="display: inline-flex; gap: 3px">{DOT*5}</span></div>{'<p style="font-size: 8.5px; line-height: 1.15; color: #50678A; white-space: nowrap">other rolls: 1d20 + attribute</p>' if L>1 else ''}</div></div>'''
+    strip=f'''<div style="background: #01132D; color: #ffffff; padding: 3px 8px; display: flex; align-items: center; gap: 8px"><span style="{SG}; font-weight: 700; font-size: 10px; background: #FFB020; color: #01132D; border-radius: 3px; padding: 0 5px; white-space: nowrap">LEVEL {L}</span><span style="{SG}; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .03em; white-space: nowrap">{E(h["name"])}</span><span style="{SG}; font-weight: 700; font-size: 11px; color: #7FB8FF; white-space: nowrap">{E(h["cls"])} <span style="font-family: 'Inter', sans-serif; font-weight: 400; font-size: 10px">{E(h["role"])}{" · "+", ".join(h["uab"]) if L==1 else ""}</span></span><span style="margin-left: auto; font-size: 10px; color: #C9D6EA; text-align: right">{E(h["tag"])}</span></div>'''
+    stats=f'''<div style="display: flex; align-items: stretch; gap: 5px">{box("Body",sg(A["Body"]),42)}{box("Reflex",sg(A["Reflex"]),42)}{box("Mind",sg(A["Mind"]),42)}{box("Social",sg(A["Social"]),42)}<span style="flex: 0 0 3px"></span>{box("Defense",b["df"],48,1)}{box("Armor",f"−{b['arm']}",42,1)}{box("Dodge",sg(b["dodge"]),42,1)}{hpbox(b["hp"])}<span style="flex: 0 0 3px"></span>{box("Initiative",sg(b["init"]),45 if L==1 else 48)}{box("First Aid",sg(b["aid"]),45 if L==1 else 48)}<div style="margin-left: auto; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 1px"><div style="display: flex; align-items: center; gap: 4px"><span style="{SG}; font-weight: 700; font-size: 10.5px">AP</span><span style="display: inline-flex; gap: 3px">{DOT*5}</span></div>{'<p style="font-size: 8.5px; line-height: 1.15; color: #50678A; white-space: nowrap">other rolls: 1d20 + attribute</p>' if L>1 else '<p style="font-size: 9.5px; line-height: 1.2; white-space: nowrap">'+CBX+'<b>Hero Moment:</b> Advantage</p>'}</div></div>'''
     ab,already=abil(b); g,c=gear(b)
     lab=lambda t: f'<p style="{SG}; font-weight: 700; font-size: 9.5px; text-transform: uppercase; letter-spacing: .03em; color: #50678A; border-bottom: 1.5px solid #007AFA">{t}</p>'
     note=f'<p style="color: #50678A">{WNOTE[first]}</p>' if first in WNOTE else ''
@@ -152,11 +153,11 @@ def card(b):
     col=lambda *x: '<div style="display: flex; flex-direction: column; gap: 3px; font-size: 10px">'+''.join(x)+'</div>'
     if L==1:
         d20=lambda n: '1d20'+(f' + {n}' if n else '')
-        also=f'<p><b>First Aid</b> (2 AP): {d20(b["aid"])} vs 10 heals 1d4, or wakes an ally at 1 HP<br><b>Dodge</b> (1 saved AP): {d20(b["dodge"])} ≥ the attack\'s roll cancels a hit</p>'
+        also=f'<p><b>First Aid</b> (2 AP): {d20(b["aid"])} vs 10 heals 1d4, or wakes an ally at 1 HP<br><b>Dodge</b> (1 saved AP): {d20(b["dodge"])} ≥ the attack\'s roll, or a 20, cancels a hit<br><b>Aim</b> (1 AP each): crit on 19–20{", with 2 Aim on 18–20" if first!="Nix" else ", 2 Aim 18–20, 3 Aim 17–20"}</p>'
         body=f'''<div style="display: grid; grid-template-columns: minmax(0, 336fr) minmax(0, 166fr) minmax(0, 172fr); gap: 12px">
 {col(attacks(b),note,trained(b),also)}
-{col(lab("Abilities"),*[f"<p>{x}</p>" for x in ab],already,GOOD)}
-{col(lab("Gear"),g,c)}
+{col(lab("Abilities"),*[f"<p>{x}</p>" for x in ab],GOOD)}
+{col(lab("Gear "+USE),g,c)}
 </div>'''
     else:
         abl='<div style="columns: 2; column-gap: 10px">'+''.join(f'<p style="break-inside: avoid; margin-bottom: 2px">{x}</p>' for x in ab)+'</div>'
@@ -167,7 +168,7 @@ def card(b):
 </div>'''
     return f'''<section style="border: 1.5px solid #01132D; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; flex: 1 0 auto">
 {strip}
-<div style="padding: 4px 8px 3px; display: flex; flex-direction: column; gap: 4px; flex: 1 0 auto">
+<div style="padding: {"3px 8px 2px" if L==1 else "4px 8px 3px"}; display: flex; flex-direction: column; gap: {3 if L==1 else 4}px; flex: 1 0 auto">
 {stats}
 {body}
 </div>
@@ -206,18 +207,18 @@ def mission():
 '''
     s2=READ('“The gate swings open. Snip! A goblin has cut the brake rope. The cart creaks, leans forward, and leaves without you.”')+f'''
 <p>The heroes start one zone behind the cart. Each round they get 5 AP and act in any order. At the end of each round, <b>the cart rolls one zone</b>.</p>
-<p><b>To stop it:</b> as many successes as there are heroes, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and ride along for free. Once it stops, you roll it safely to the square.</p>
+<p><b>To stop it:</b> as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.</p>
 <p style="display: flex; align-items: center; gap: 7px"><b>Cake tiers</b><span style="display: inline-flex; gap: 4px">{BIG*5}</span><span>Every failed roll costs one. Roll 1d4:</span></p>
 <p><b>1</b> it lands on the mayor · <b>2</b> a dog has never been happier · <b>3</b> the brake lever comes off · <b>4</b> the Baroness attacks a wheel</p>
-<p style="color: #50678A"><b>Example turn:</b> Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 5 + 4 = 9 vs 10: a fail. The mayor is wearing a tier.</p>'''
-    s3=READ('“Every guest is staring at the cake. Nobody is looking at the gift table, where the waiters are filling sacks. One of the waiters is an orc.”')+f'''
+<p style="color: #50678A"><b>Example turn:</b> Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 3 + 4 = 7 vs 10: a fail. The mayor is wearing a tier.</p>'''
+    s3=READ('“Every guest is staring at the cake. Nobody is looking at the gift table, where the waiters are filling sacks. The biggest waiter is an orc. He keeps looking at the cake, not at the gifts.”')+f'''
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 5px">
-<div style="display: flex; gap: 4px">{ZB("Fountain","heroes, cart",True)}{ARR}{ZB("Gift table","Grosh, Orc, goblins",False,1.7)}{ARR}{ZB("Balcony","archer")}</div>
+<div style="display: flex; gap: 4px">{ZB("Fountain","heroes, cart (cover)",True,1.6)}{ARR}{ZB("Gift table","Grosh, Orc, goblins",False,1.6)}{ARR}{ZB("Balcony","archer",False,.8)}</div>
 <p><b>Surprise:</b> if the Baroness isn't honking, the party can sneak up. Everyone rolls Reflex + Stealth vs 10; if at least half succeed, the thieves skip their first turn.</p>
 <p><b>Cake is a weapon:</b> throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.</p>
-<p><b>How they fight:</b> Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony. Spare AP pays for Aim: +1 crit range each.</p>
-<p><b>They want gifts, not blood.</b> When only goblins are left, they give up. If a hero asks Grosh why, he tells them. Offer him a tier (2 AP, Adjacent), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.</p>
+<p><b>How they fight:</b> all attack the closest hero, but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each.</p>
+<p><b>They want gifts, not blood.</b> Goblins on their own give up. The last thief gives up at half HP. If a hero asks Grosh why, he tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <table class="t lv sk">
@@ -241,7 +242,7 @@ def mission():
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 10px; border-top: 1px solid #C9D6EA; padding-top: 5px"><b>HP now</b>{HPW("Grosh",20)}{HPW("Orc",20)}{HPW("Archer",20)}{HPW("Goblins",6,6,25)}</div>'''
     end='''<section style="display: flex; flex-direction: column; gap: 5px">
 '''+H2('How did it go?','Count The Tiers')+'''
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 5px 16px; align-items: start">
 <table class="t lv sk">
 <tbody>
 <tr><th scope="row" style="width: 22%">5 tiers</th><td>A standing ovation. Each hero gets a slice to keep: it works like a Minor Potion.</td></tr>
@@ -253,9 +254,9 @@ def mission():
 <div style="background: #01132D; color: #ffffff; padding: 6px 9px; border-radius: 3px; display: flex; flex-direction: column; gap: 3px">
 <p style="'''+SG+'''; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: #FFB020">Reward</p>
 <p>50 G for each hero if the cake or the gifts made it.</p>
-<p>If Grosh got his cake, he owes the heroes a favor.</p>
+<p>If Grosh took the deal, he owes the heroes a favor.</p>
 </div>
-<p style="grid-column: 1 / -1; background: #E8F1FF; border-radius: 3px; padding: 5px 10px"><b>With Veteran Heroes:</b> roll vs 15 instead of 10, and use the enemy HP for their level. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 13 for the two level 5 heroes.</p>
+<p style="grid-column: 1 / -1; background: #E8F1FF; border-radius: 3px; padding: 5px 10px"><b>With Veteran Heroes:</b> roll vs 15 instead of 10, use the enemy HP for their level, and nobody gives up. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.</p>
 </div>
 </section>'''
     head=band('GM ONLY','Level 1 · 3–5 heroes · three short scenes, one for each mode. Give every player a Starter Hero, keep How To Play on the table, and read the blue boxes aloud.')
@@ -267,7 +268,7 @@ AP5=lambda n: '<span style="display: inline-flex; gap: 2px; white-space: nowrap"
 LINE='<div style="border-bottom: 1px solid #50678A; height: 17px"></div>'
 LINE2=''.join('<div style="border-bottom: 1px solid #C9D6EA; flex: 1 1 0; min-height: 16px"></div>' for _ in range(7))
 def playtest():
-    steps=[('Mira','17',5,'Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls <b>18</b>: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = <b>9</b>. The archer has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, the right arm, so Disadvantage with its bow next turn.'),
+    steps=[('Mira','17',5,'Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls <b>18</b>: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = <b>9</b>. The archer has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, right arm, so Disadvantage with its bow next turn.'),
      ('Nix','14',4,'Throws two knives at the orc (2 AP each, Short range). 9 + 4 = <b>13</b> vs Defense 11: hit, 1d4 + 2 = <b>5</b>. Then 12 + 4 = <b>16</b>: hit again, but a Light weapon adds the +2 only once a turn: 1d4 = <b>3</b>. The orc has 12 HP left. Nix keeps 1 AP.'),
      ('Orc','11',5,'Changes zones to the road (2 AP) and swings at Nix (3 AP). 12 + 4 = <b>16</b> vs 14 (Defense 13, +1 from Shield Wall): a hit. Nix spends the saved AP to Dodge: 15 + 2 = <b>17</b>, and 17 ≥ 16 cancels it. The axe hits a road sign.'),
      ('Archer','8',3,'Uses its 2 free Aim and shoots Brunna (3 AP). The hurt arm means Disadvantage: it rolls 19 and 14 and keeps the 14, so no crit. 14 + 4 = <b>18</b> vs 11: hit. 1d6 = 5, minus 2 for chain mail: <b>3</b> damage, 19 HP left. She can\'t Dodge before her first turn.'),
@@ -295,7 +296,7 @@ def playtest():
 {tr("Minutes until the first hero acts","","10 or less")}
 {tr("Minutes for scenes 1, 2 and 3","","2–3 hours at most")}
 {tr("Cake tiers left",f'<span style="display: inline-flex; gap: 4px">{BIG*5}</span>',"3 to 5")}
-{tr("Rounds in the fight","","4 Easy · 6 Normal")}
+{tr("Rounds in the fight","","4 Easy · 5 Normal")}
 {tr("Heroes who dropped to 0 HP","","0, sometimes 1")}
 {tr("Potions and First Aid used","","0 to 3")}
 {tr("Longest wait for a turn","","")}
@@ -318,7 +319,7 @@ def playtest():
     head=band('TRY IT','Read the round below together, play First Mission with the Starter Heroes, and fill in the sheet as you go. A rule that slows you down is exactly what this page is for.')
     return page('First Playtest',head,ex+'\n'+sheet)
 if __name__=='__main__':
-    open(f'{OUT}/Compendium1.dc.html','w').write(heroes_page('Starter Heroes','PICK &amp; PLAY','Pick a hero, rename them if you like, and play. The numbers are already added up; for anything not listed, roll 1d20 + the attribute. Tick a box when it\'s used up. Cut out one card per player.',{1}))
+    open(f'{OUT}/Compendium1.dc.html','w').write(heroes_page('Starter Heroes','PICK &amp; PLAY','Pick a hero, cut out the card and play. The numbers are already added up. Tick a box when it\'s used up.',{1}))
     open(f'{OUT}/Compendium2.dc.html','w').write(heroes_page('Veteran Heroes','LEVEL 3 &amp; 5','For bigger missions or late arrivals. Tick a box when it\'s used up, and clear the 1/combat ones after every 5 rounds. Mixed levels are fine: add up each hero\'s Threat and use the enemy HP that fits most heroes.',{3,5}))
     open(f'{OUT}/Compendium3.dc.html','w').write(mission())
     open(f'{OUT}/Compendium4.dc.html','w').write(playtest())

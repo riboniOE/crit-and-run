@@ -11,7 +11,7 @@ To test with more than one model, change the three SETTINGS lines, so each one p
 | 3 | Silvain, Marn, Wren | Veteran Heroes (last line of page 9) | number 41 |
 
 ```
-You are going to playtest a tabletop RPG called Crit & Run (v1.5.4). The attached PDF is the whole game, 10 pages:
+You are going to playtest a tabletop RPG called Crit & Run (v1.5.5). The attached PDF is the whole game, 10 pages:
 1 Your Hero · 2 How To Play · 3 Run The Game · 4 Game Tables · 5 Build The Challenges · 6 Bestiary · 7 Starter Heroes · 8 Veteran Heroes · 9 First Mission · 10 First Playtest
 Read every page before you start. If the text looks scrambled, look at the pages as images.
 
@@ -59,6 +59,8 @@ DECIDED ON PURPOSE, DON'T REPORT THESE
 - Levels 2 and 3 use the same Threat per hero.
 - First Aid has no limit. Burning, or a hit while you're down, can kill. All damage reduction caps at −3.
 - At each level, a hero can pick an ability from any class.
+- Heavy weapons hit a little harder: they cost more, fill both weapon slots and leave no hand for a shield.
+- The cake deal can end the last fight of First Mission early.
 - Dungeon Crawling uses turns and AP. Enemies only Dodge reactions.
 - The Scoped and Long Range tags have no weapon yet. They are for future settings.
 - There are no rules for replacing a dead hero, helping with a skill roll, enemy morale checks, chases, stress, clocks or reputation.

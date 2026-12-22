@@ -64,7 +64,7 @@ static void turn(Creature&c,bool&dropped){
   for(int guard=0;guard<10;guard++){
     if(!sideAlive(!c.isHero))break;
     Creature*t=target(c);
-    if(!t){int z=towards(c);if(z==c.zone||c.stuck)break;int cost=2+(c.slow?1:0);if(c.ap<cost)break;c.ap-=cost;leaveZone(c,c.zone+(z>c.zone?1:-1),dropped);if(c.out||c.down)return;continue;}
+    if(!t){int z=towards(c);if(z==c.zone||c.stuck)break;int cost=2+(c.slow?1:0)+(c.prone?1:0);if(c.ap<cost)break;c.ap-=cost;c.prone=false;leaveZone(c,c.zone+(z>c.zone?1:-1),dropped);if(c.out||c.down)return;continue;}
     if(c.jammed){if(c.ap<2)break;c.ap-=2;c.jammed=false;}
     if(c.prone&&c.ap>=1&&(c.ap-1)/c.w.ap==c.ap/c.w.ap){c.ap--;c.prone=false;}
     if(c.ap<c.w.ap)break;
@@ -85,7 +85,7 @@ static Tally play(const std::vector<Creature>&setup,int n){Tally T;
   return T;}
 static Creature hero(int level,int body,int skill,Weapon w,int armor,bool shield){Creature c{};c.isHero=true;c.maxHp=c.hp=15+body+5*(level-1)+5+(level>=4?10:0);c.defense=10+(shield?1:0);c.armor=armor;c.toHit=body+skill;c.attribute=body;c.w=w;c.apPerRound=5;c.potion=true;return c;}
 static Creature foe(int hp,int def,int hit,int sides,int plus,int armor,int wap,int ap,int maxAim){Creature c{};c.maxHp=c.hp=hp;c.defense=def;c.toHit=hit;c.armor=armor;c.w={wap,sides,plus,maxAim,0,wap==2,false};c.apPerRound=ap;c.zone=1;return c;}
-int main(int argc,char**argv){int N=40000;if(argc>1&&std::string(argv[1])=="noaim")foesAim=false;Weapon sword{3,6,1,2,0,false,false},axe{3,8,2,1,0,false,false};
+int main(int argc,char**argv){int N=40000;if(argc>1&&std::string(argv[1])=="noaim")foesAim=false;Weapon sword{3,6,1,2,0,false,false},axe{3,8,1,1,0,false,false};
   for(int L:{1,3,5}){int b=L==1?2:L==3?3:4,m=L==1?2:L==3?4:5;auto H=std::vector<Creature>(4,hero(L,b,2,sword,2,true)),G=std::vector<Creature>(4,hero(L,b,2,axe,2,false));
     auto run=[&](const char*n,std::vector<Creature> P,Creature f,int k){for(int i=0;i<k;i++)P.push_back(f);Tally t=play(P,N);printf("L%d %-26s win %5.1f drops %5.1f HP %4.1f rounds %5.2f\n",L,n,100.0*t.wins/t.fights,100.0*t.dropFights/t.fights,100*t.hpLeft/t.fights,(double)t.rounds/t.fights);};
     int k=L==1?4:L==3?5:8;Creature st=foe(10*m,11,4,6,0,0,3,5,2),lt=foe(10*m,11,4,6,0,0,2,5,3),el=foe(20*m,13,6,8,2,1,3,5,1);

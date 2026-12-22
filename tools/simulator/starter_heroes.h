@@ -1,5 +1,5 @@
 // The ten heroes of the Compendium Handbook
-static Wpn RAP3={"rapier",3,6,1,2,0,true,false,false,false,false,false};static Wpn GSP={"greatsword+",3,8,2,1,0,false,true,false,true,false,false};static Wpn HANDX={"hand xbow",2,6,1,3,1,true,true,true,false,false,true};
+static Wpn RAP3={"rapier",3,6,1,2,0,true,false,false,false,false,false};static Wpn GSP={"greatsword+",3,8,1,1,0,false,true,false,true,false,false};static Wpn HANDX={"hand xbow",2,6,0,3,1,true,true,true,false,false,true};
 static vector<Hero> comp(){vector<Hero> v;Hero h;
 h=mk("Brunna Oakhand",2,0,0,0,2,0,SWORD,2,true,3);h.med=0;h.insight=0;h.fbMind=true;h.dodgeSk=0;h.firstAider=true;h.potions=1;h.minor=1;
 h.shieldWall=true;

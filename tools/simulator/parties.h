@@ -50,11 +50,11 @@ static void apply15(int L){v142();O.adv=1;O.wmDmg=1;O.maxR=150;O.L=L;
   double m=KV.count("mul")?kv("mul",1):L<=2?kv("m1",2):L<=4?(L==3?kv("m3",4):kv("m4",4)):kv("m5",5);rowSet(m);
   O.potN=(int)kv("potN",2);O.potD=(int)kv("potD",6);O.minN=(int)kv("minN",1);O.minD=(int)kv("minD",6);O.potAt=(int)kv("potAt",6);O.bombN=(int)kv("bombN",2);
   O.qfN=(int)kv("qfN",1);O.inspN=(int)kv("inspN",1);O.swN=(int)kv("swN",1);O.qr=(int)kv("qr",4);O.hw=(int)kv("hw",2);O.aidN=(int)kv("aidN",1);O.brN=(int)kv("brN",1);O.prec=(int)kv("prec",2);
-  O.aidSpare=(int)kv("aid",0);O.foeTarget=(int)kv("focus",0);O.shamN=(int)kv("shamN",2);O.phN=(int)kv("phN",3);O.lairEvery=(int)kv("lair",2);O.adv=(int)kv("adv",1);O.wmDmg=(int)kv("wmd",1);O.noPotion=kv("nopot",0)>0;O.hwOnce=kv("hwo",1)>0;O.hwR=(int)kv("hwr",0);O.cmdR=(int)kv("cmdr",1);O.foeAim=kv("foeaim",1)>0;}
-static int addT(int L){return kv("oldcol",0)>0?max(0,L-2):L==1?0:L<=3?1:L-2;}
+  O.aidSpare=(int)kv("aid",0);O.foeTarget=(int)kv("focus",0);O.shamN=(int)kv("shamN",2);O.phN=(int)kv("phN",3);O.lairEvery=(int)kv("lair",2);O.adv=(int)kv("adv",1);O.wmDmg=(int)kv("wmd",1);O.noPotion=kv("nopot",0)>0;O.hwOnce=kv("hwo",1)>0;O.hwR=(int)kv("hwr",0);O.cmdR=(int)kv("cmdr",1);O.foeAim=kv("foeaim",1)>0;
+  O.standFirst=O.dodge20=O.flashStun=O.allDice=true;O.reloadAP=(int)kv("rl",1);O.swD=(int)kv("swD",8);O.rallyN=(int)kv("rally",2);}
+static int addT(int L){return L==1?0:L<=3?1:L-2;}
 static int run(int c,char**v){int N=20000;string w=c>1?v[1]:"tab";for(int i=2;i<c;i++){string s=v[i];size_t e=s.find('=');if(e!=string::npos)KV[s.substr(0,e)]=s.substr(e+1);}
   N=(int)kv("N",20000);
-  if(w=="old"){v142();O.maxR=100;for(int L=1;L<=5;L++){int add=max(0,L-2);printf("\n== LEVEL %d, v1.4.2\n",L);for(int q:{2,3,4})ln(q==2?"Easy":q==3?"Normal":"Hard",three(L,[&](vector<Hero>&H){return bud(H,4*(q+add),N);}));}}
   if(w=="tab"){int lo=(int)kv("L",1),hi=KV.count("L")?lo:5;for(int L=lo;L<=hi;L++){int add=addT(L);apply15(L);printf("\n== LEVEL %d  enemy HP %d/%d/%d/%d/%d/%d\n",L,O.row[0],O.row[1],O.row[2],O.row[3],O.row[4],O.row[5]);for(int q:{2,3,4})ln(q==2?"Easy":q==3?"Normal":"Hard",three(L,[&](vector<Hero>&H){return bud(H,4*(q+add),N);}));}}
 #include "commands.h"
   return 0;}

@@ -52,6 +52,7 @@ function blocks(e){
     if(flex(e)&&k.length>1){const d=k.slice(1).map(x=>nice(x.textContent)).filter(Boolean).join(' · ');return ['## '+cap(nice(k[0].textContent))+(d?'\n\n*'+d+'*':'')];}
     const x=cap(nice(e.textContent));return x?['## '+x]:[];}
   if(t==='UL'||t==='OL') return [[...e.children].map((li,i)=>(t==='OL'?(i+1)+'. ':'- ')+nice(inl(li))).join('\n')];
+  {const n=t==='P'?e.querySelector(':scope>.nt'):null; if(n&&SGf(e)){const c=e.cloneNode(true);c.querySelector('.nt').remove();return ['### '+cap(nice(c.textContent))+'\n\n*'+nice(inl(n)).replace(/\*/g,'')+'*'];}}  // small title with a note
   if(title(e)){const x=flex(e)?nice(inl(e)):nice(inl(e)); return ['### '+x.replace(/\*/g,'').split(BR).join(' ')];}
   if(st(e).display.includes('grid')&&!heavy(e)){const n=st(e).gridTemplateColumns.split(' ').length,k=[...e.children]; if(n>=4&&k.length>=2*n&&k.length%n===0&&k.every(c=>nice(c.textContent).length<=30)){
     const o=[];for(let i=0;i<k.length;i+=n)o.push('| '+k.slice(i,i+n).map((c,j)=>{const x=nice(c.textContent);return i&&!j?'**'+x+'**':x;}).join(' | ')+' |'); o.splice(1,0,'|'+Array(n).fill('---').join('|')+'|'); return [o.join('\n')];}}

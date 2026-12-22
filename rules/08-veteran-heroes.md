@@ -10,10 +10,10 @@ For bigger missions or late arrivals. Tick a box when it's used up, and clear th
 
 Body 0 · Reflex +3 · Mind 0 · Social 0 · Defense 14 · Armor −1 · Dodge +5 · HP now · max 30 · Initiative 0 · First Aid 0 · AP · ○○○○○ · other rolls: 1d20 + attribute
 
-| Attack | AP | To hit | Damage | Range | Max Aim · Crit |
+| Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
-| **Rapier** | 3 | **1d20 + 5** | 1d6 + 4 | Adjacent | 2 · 18–20 |
-| **Throwing knives** | 2 | **1d20 + 3** | 1d4 + 3 | Short | 3 · 17–20 |
+| **Rapier** | 3 | **1d20 + 5** | 1d6 + 4 | Adjacent | 2 |
+| **Throwing knives** | 2 | **1d20 + 3** | 1d4 + 3 | Short | 3 |
 
 **Trained:** Melee Attack *above* · Dodge *above*
 
@@ -31,7 +31,7 @@ Already counted: Health Boost, Attribute Growth
 
 **Fast Move:** 1/turn: change zones for 1 AP
 
-☐ Smoke Bomb *gives a zone cover* · ☐ Healing Potion *heal 2d6* · ☐ Stimulant *+2 AP next turn* · **60 G**
+☐ Smoke Bomb *gives a zone cover* · ☐ Healing Potion *heal 2d6* · ☐ Stimulant *+2 AP next turn* · **65 G**
 
 **Your turn, 5 AP:** Fast Move (1) + rapier (3), keep 1 AP: Dodge a hit, or Counter Attack a miss · Two knives (4): only your first hit adds the +3
 
@@ -39,10 +39,10 @@ Already counted: Health Boost, Attribute Growth
 
 Body +3 · Reflex 0 · Mind 0 · Social 0 · Defense 11 · Armor −2 · Dodge 0 · HP now · max 33 · Initiative 0 · First Aid +2 · AP · ○○○○○ · other rolls: 1d20 + attribute
 
-| Attack | AP | To hit | Damage | Range | Max Aim · Crit |
+| Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
-| **Flail** *ignores 1 armor* | 3 | **1d20 + 5** | 1d6 + 4 | Adjacent | 2 · 18–20 |
-| **Javelin** | 3 | **1d20** | 1d6 + 1 | Short | 2 · 18–20 |
+| **Flail** *ignores 1 armor* | 3 | **1d20 + 5** | 1d6 + 4 | Adjacent | 2 |
+| **Javelin** | 3 | **1d20** | 1d6 + 1 | Short | 2 |
 
 **Trained:** Melee Attack *above* · **Medicine +2**
 
@@ -60,7 +60,7 @@ Already counted: Health Boost, Attribute Growth
 
 ☐ **Toughness:** 1/combat: halve the damage from one hit
 
-☐ Smelling Salts *end Stunned* · ☐ Healing Potion *heal 2d6* · ☐ Greater Potion *heal 3d6* · **60 G**
+☐ Smelling Salts *wake an ally at 5 HP* · ☐ Healing Potion *heal 2d6* · ☐ Greater Potion *heal 3d6* · **65 G**
 
 **Your turn, 5 AP:** Flail (3) + Healing Wave (2) · Flail (3) + Quick Fix (2)
 
@@ -68,9 +68,9 @@ Already counted: Health Boost, Attribute Growth
 
 Body 0 · Reflex +3 · Mind 0 · Social 0 · Defense 13 · Armor −1 · Dodge +3 · HP now · max 25 · Initiative 0 · First Aid 0 · AP · ○○○○○ · other rolls: 1d20 + attribute
 
-| Attack | AP | To hit | Damage | Range | Max Aim · Crit |
+| Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
-| **Longbow** | 3 | **1d20 + 6** | 1d8 + 6 | Long | 1 · 19–20 |
+| **Longbow** | 3 | **1d20 + 6** | 1d8 + 5 | Long | 1 |
 
 **Trained:** Ranged Attack *above* · **Survival +2** *tracks, weather*
 
@@ -86,7 +86,7 @@ Already counted: Weapon Master, Sharp Mind (Awareness +2), Attribute Growth
 
 **Tactical Command:** 1 AP, Short range: an ally changes zones for free
 
-☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · ☐ Fire Bomb *zone: 3d6 + Burning* · **60 G**
+☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · ☐ Fire Bomb *zone: 3d6 + Burning* · **65 G**
 
 **Your turn, 5 AP:** Aim (1) + longbow (3) + Tactical Command (1): shoot, and send an ally to the next zone
 
@@ -94,9 +94,9 @@ Already counted: Weapon Master, Sharp Mind (Awareness +2), Attribute Growth
 
 Body +4 · Reflex 0 · Mind 0 · Social 0 · Defense 10 · Armor −2 · Dodge 0 · HP now · max 54 · Initiative 0 · First Aid 0 · AP · ○○○○○ · other rolls: 1d20 + attribute
 
-| Attack | AP | To hit | Damage | Range | Max Aim · Crit |
+| Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
-| **Greatsword** | 3 | **1d20 + 6** | 1d8 + 6 | Adjacent | 1 · 19–20 |
+| **Greatsword** | 3 | **1d20 + 6** | 1d8 + 5 | Adjacent | 1 |
 
 Special weapon, Piercing: the greatsword ignores 1 armor
 
@@ -104,7 +104,7 @@ Special weapon, Piercing: the greatsword ignores 1 armor
 
 **Gear:** chain mail (−2 Stealth), rope, grapnel, torch, ration, waterskin
 
-☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · **160 G**
+☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · **165 G**
 
 ### Abilities
 
@@ -128,16 +128,16 @@ Already counted: Health Boost ×2, Attribute Growth ×2
 
 Body 0 · Reflex 0 · Mind +4 · Social 0 · Defense 11 · Armor −1 · Dodge 0 · HP now · max 50 · Initiative +4 · First Aid +4 · AP · ○○○○○ · other rolls: 1d20 + attribute
 
-| Attack | AP | To hit | Damage | Range | Max Aim · Crit |
+| Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
-| **Fire Bolt** | 3 | **1d20 + 6** | 1d6 + 5 | Medium | 2 · 18–20 |
-| **Staff** *ignores 1 armor* | 3 | **1d20** | 1d6 + 1 | Adjacent | 2 · 18–20 |
+| **Fire Bolt** | 3 | **1d20 + 6** | 1d6 + 5 | Medium | 2 |
+| **Staff** *ignores 1 armor* | 3 | **1d20** | 1d6 + 1 | Adjacent | 2 |
 
 **Trained: Awareness +6** *spot, Analyze* · **Knowledge +6** *magic, legends*
 
 **Gear:** leather armor, shield, dagger, spellbook, holy symbol, lantern, alchemy kit, waterskin
 
-☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · **160 G**
+☐ Minor Potion *heal 1d6* · ☐ Healing Potion *heal 2d6* · **165 G**
 
 ### Abilities
 

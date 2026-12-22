@@ -2,6 +2,30 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.5 · 22 December 2026
+
+Fixes from the third round of AI playtests (items 134–144). Together they keep fights as hard as before.
+
+**Clearer rules**
+
+- Prone lasts until you stand up (1 AP). While you're Prone, you can't change zones.
+- A natural 20 on a Dodge always cancels the hit. A Dodge against a reaction doesn't use up your own reaction.
+- Bombs and other items thrown at an enemy are Ranged attacks.
+- On a crit, all damage dice are rolled twice, also the extra ones from abilities.
+- Only changing zones causes reactions, not moving inside your zone.
+- Morale Action shows its difficulty, a dropped item costs 2 AP to grab, and nobody counts ammo.
+
+**Hero cards.** The Starter Heroes' cards explain Aim, crits, the AP cost of items and the Hero Moment. The weapon tables show the most Aim you can spend.
+
+**Balance**
+
+- Reload costs 1 AP, and the hand crossbow deals 1d6.
+- Heavy weapons deal 1d8 + 1.
+- Rally gives +2, Second Wind heals 1d8, Smelling Salts wake an ally at 5 HP, and a Flash Bomb stuns.
+- Motivational Presence is now called Motivation: once per combat, 2 AP, allies at Short range get Advantage on their next roll.
+
+**First Mission.** A hint that Grosh wants the cake, clear targets for the thieves, cover at the cart, and the last thief gives up at half HP.
+
 ## v1.5.4 · 22 December 2026
 
 - Body parts say left and right for arms and legs (item 133). The effects stay the same.

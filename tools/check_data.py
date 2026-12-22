@@ -77,7 +77,7 @@ for t,kind in ((table('01','Lvl'),'class'),([t for t in T['01'] if t[0][0]=='Lvl
 # ---------- 3. skills, weapons, armor, consumables, utility items
 S=D['sheet']['hero']; I=D['items']
 for a in ('Body','Reflex','Mind','Social'): same('sheet.json, skills of '+a,[r[0] for r in next(t for t in T['01'] if t[0][0]==a)[1:]],[s['name'] for s in S['skills'] if s['attribute']==a.lower()])
-same('sheet.json, training','Untrained + 0 · Trained +2 · Expert +4 · Master +6' in everything,[t['bonus'] for t in S['training']]==[0,2,4,6])
+same('sheet.json, training','Untrained +0 · Trained +2 · Expert +4 · Master +6' in everything,[t['bonus'] for t in S['training']]==[0,2,4,6])
 printed={}
 for t in T['01']:
     if t[0][0].startswith(('Melee','Ranged')):
@@ -87,7 +87,7 @@ for t in T['01']:
                 w=next((w for w in sorted(I['weapons'],key=lambda w:-len(w['name'])) if x.strip().startswith(w['name'])),None)
                 if not w: problems.append(f'items.json: the weapon {x.strip()!r} is missing'); continue
                 printed[w['name']]=1; k='items.json, '+w['name']; d=w['damage']+(f"+{w['damageBonus']}" if w['damageBonus'] else '')
-                same(k,(num(r[1]),r[2],r[3],r[4]),(w['ap'],d,f"{w['aimMax']} · {w['critFrom']}–20",w['type'].capitalize()))
+                same(k,(num(r[1]),r[2],num(r[3]),r[4]),(w['ap'],d,w['aimMax'],w['type'].capitalize())); same(k+' critFrom',20-w['aimMax'],w['critFrom'])
                 same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
                 same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x else None,w.get('ignoresArmor'))
 same('items.json, weapons',len(printed),len(I['weapons']))
@@ -205,7 +205,7 @@ for h in D['heroes']['heroes']:
     for x in e['attacks']:
         n=(ids['weapon'].get(x['id']) or ids['ability'][x['id']])['name']; hit='1d20'+(f" + {x['toHit']}" if x['toHit'] else ''); dm=x['damage']+(f" + {x['damageBonus']}" if x['damageBonus'] else '')
         row=re.search(r'\| '+re.escape(n)+r'[^|]*\|(.+?)\|\n',card.replace('**','').replace('*',''))
-        if row: same(f"heroes.json, {h['name']}, {n}",plain(row.group(1)),f"{x['ap']} | {hit} | {dm} | {x['range'].capitalize()} | {x['aimMax']} · {x['critFrom']}–20")
+        if row: same(f"heroes.json, {h['name']}, {n}",plain(row.group(1)),f"{x['ap']} | {hit} | {dm} | {x['range'].capitalize()} | {x['aimMax']}"); same(f"heroes.json, {h['name']}, {n} critFrom",20-x['aimMax'],x['critFrom'])
         elif n.lower() not in card: problems.append(f"heroes.json, {h['name']}: {n} is not on the printed card")
 
 # ---------- 8. version

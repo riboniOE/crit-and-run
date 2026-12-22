@@ -15,20 +15,20 @@
     {"id": "spear", "name": "Spear", "kind": "melee", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 2, "critFrom": 18, "range": "adjacent", "tags": ["reach"], "slots": 1, "withShield": true, "cost": 15},
     {"id": "staff", "name": "Staff", "kind": "melee", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 2, "critFrom": 18, "range": "adjacent", "tags": [], "slots": 1, "withShield": true, "cost": 15},
     {"id": "mace", "name": "Mace", "kind": "melee", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 2, "critFrom": 18, "range": "adjacent", "tags": [], "slots": 1, "withShield": true, "cost": 15},
-    {"id": "greataxe", "name": "Greataxe", "kind": "melee", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 2, "attribute": "body", "skill": "meleeAttack", "aimMax": 1, "critFrom": 19, "range": "adjacent", "tags": ["twoHanded"], "slots": 2, "withShield": false, "cost": 50},
-    {"id": "greatsword", "name": "Greatsword", "kind": "melee", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 2, "attribute": "body", "skill": "meleeAttack", "aimMax": 1, "critFrom": 19, "range": "adjacent", "tags": ["twoHanded"], "slots": 2, "withShield": false, "cost": 50},
-    {"id": "halberd", "name": "Halberd", "kind": "melee", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 2, "attribute": "body", "skill": "meleeAttack", "aimMax": 1, "critFrom": 19, "range": "adjacent", "tags": ["reach", "twoHanded"], "slots": 2, "withShield": false, "cost": 50},
+    {"id": "greataxe", "name": "Greataxe", "kind": "melee", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 1, "critFrom": 19, "range": "adjacent", "tags": ["twoHanded"], "slots": 2, "withShield": false, "cost": 50},
+    {"id": "greatsword", "name": "Greatsword", "kind": "melee", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 1, "critFrom": 19, "range": "adjacent", "tags": ["twoHanded"], "slots": 2, "withShield": false, "cost": 50},
+    {"id": "halberd", "name": "Halberd", "kind": "melee", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 1, "critFrom": 19, "range": "adjacent", "tags": ["reach", "twoHanded"], "slots": 2, "withShield": false, "cost": 50},
     {"id": "rapier", "name": "Rapier", "kind": "melee", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "reflex", "skill": "meleeAttack", "aimMax": 2, "critFrom": 18, "range": "adjacent", "tags": [], "slots": 1, "withShield": true, "cost": 15, "text": "attack and damage with Reflex"},
     {"id": "flail", "name": "Flail", "kind": "melee", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "body", "skill": "meleeAttack", "aimMax": 2, "critFrom": 18, "range": "adjacent", "tags": [], "slots": 1, "withShield": true, "cost": 15, "ignoresArmor": 1, "text": "ignores 1 armor"},
     {"id": "throwingKnives", "name": "Throwing knives", "kind": "ranged", "type": "light", "ap": 2, "damage": "1d4", "damageBonus": 0, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 3, "critFrom": 17, "range": "short", "tags": [], "slots": 1, "withShield": true, "cost": 5},
     {"id": "sling", "name": "Sling", "kind": "ranged", "type": "light", "ap": 2, "damage": "1d4", "damageBonus": 0, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 3, "critFrom": 17, "range": "short", "tags": ["silent"], "slots": 1, "withShield": true, "cost": 5},
-    {"id": "handCrossbow", "name": "Hand crossbow", "kind": "ranged", "type": "light", "ap": 2, "damage": "1d6", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 3, "critFrom": 17, "range": "short", "tags": ["reload"], "slots": 1, "withShield": true, "cost": 5, "ignoresArmor": 1},
+    {"id": "handCrossbow", "name": "Hand crossbow", "kind": "ranged", "type": "light", "ap": 2, "damage": "1d6", "damageBonus": 0, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 3, "critFrom": 17, "range": "short", "tags": ["reload"], "slots": 1, "withShield": true, "cost": 5, "ignoresArmor": 1},
     {"id": "bow", "name": "Bow", "kind": "ranged", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 2, "critFrom": 18, "range": "medium", "tags": [], "slots": 1, "withShield": false, "cost": 15},
     {"id": "javelin", "name": "Javelin", "kind": "ranged", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 2, "critFrom": 18, "range": "short", "tags": [], "slots": 1, "withShield": true, "cost": 15},
     {"id": "crossbow", "name": "Crossbow", "kind": "ranged", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 2, "critFrom": 18, "range": "medium", "tags": ["reload"], "slots": 1, "withShield": true, "cost": 15, "ignoresArmor": 1},
     {"id": "throwingAxe", "name": "Throwing axe", "kind": "ranged", "type": "medium", "ap": 3, "damage": "1d6", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 2, "critFrom": 18, "range": "short", "tags": [], "slots": 1, "withShield": true, "cost": 15},
-    {"id": "longbow", "name": "Longbow", "kind": "ranged", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 2, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 1, "critFrom": 19, "range": "long", "tags": ["twoHanded"], "slots": 2, "withShield": false, "cost": 50},
-    {"id": "heavyCrossbow", "name": "Heavy crossbow", "kind": "ranged", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 2, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 1, "critFrom": 19, "range": "long", "tags": ["reload", "twoHanded"], "slots": 2, "withShield": false, "cost": 50, "ignoresArmor": 1},
+    {"id": "longbow", "name": "Longbow", "kind": "ranged", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 1, "critFrom": 19, "range": "long", "tags": ["twoHanded"], "slots": 2, "withShield": false, "cost": 50},
+    {"id": "heavyCrossbow", "name": "Heavy crossbow", "kind": "ranged", "type": "heavy", "ap": 3, "damage": "1d8", "damageBonus": 1, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 1, "critFrom": 19, "range": "long", "tags": ["reload", "twoHanded"], "slots": 2, "withShield": false, "cost": 50, "ignoresArmor": 1},
     {"id": "bolas", "name": "Bolas", "kind": "ranged", "type": "light", "ap": 2, "damage": "1d2", "damageBonus": 0, "attribute": "reflex", "skill": "rangedAttack", "aimMax": 3, "critFrom": 17, "range": "short", "tags": [], "slots": 1, "withShield": true, "cost": 1, "onHit": {"conditions": ["prone"], "cannotChangeZones": "next turn", "text": "hit: prone, can't change zones next turn"}}
   ],
   "armor": [
@@ -45,7 +45,8 @@
   "consumableUse": {
     "ap": 2,
     "targets": "you, an Adjacent ally, or thrown up to Short range",
-    "text": "On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, roll the best skill vs Defense.",
+    "againstEnemy": "ranged",
+    "text": "On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.",
     "bombs": {"text": "Bombs hit the whole zone, allies too: one attack roll, one damage roll."},
     "duration": {"text": "Duration: a bonus lasts one roll this scene; zone effects last the scene."}
   },
@@ -57,7 +58,7 @@
     {"id": "catsDraught", "name": "Cat's Draught", "grade": "regular", "text": "+2 Reflex", "effect": {"rollBonus": 2, "attribute": "reflex"}},
     {"id": "courageDrink", "name": "Courage Drink", "grade": "minor", "text": "+2 Social", "effect": {"rollBonus": 2, "attribute": "social"}},
     {"id": "fireBomb", "name": "Fire Bomb", "grade": "greater", "text": "3d6 + Burning", "effect": {"damage": "3d6", "conditions": ["burning"], "area": "zone"}},
-    {"id": "flashBomb", "name": "Flash Bomb", "grade": "regular", "text": "−1 AP next turn", "effect": {"nextTurnAp": -1, "area": "zone"}},
+    {"id": "flashBomb", "name": "Flash Bomb", "grade": "regular", "text": "Stunned", "effect": {"conditions": ["stunned"], "area": "zone"}},
     {"id": "focusTonic", "name": "Focus Tonic", "grade": "regular", "text": "+2 Mind", "effect": {"rollBonus": 2, "attribute": "mind"}},
     {"id": "greaterPotion", "name": "Greater Potion", "grade": "greater", "text": "heal 3d6", "effect": {"heal": "3d6"}},
     {"id": "healingPotion", "name": "Healing Potion", "grade": "regular", "text": "heal 2d6", "effect": {"heal": "2d6"}},
@@ -67,7 +68,7 @@
     {"id": "minorPotion", "name": "Minor Potion", "grade": "minor", "text": "heal 1d6", "effect": {"heal": "1d6"}},
     {"id": "poisonVial", "name": "Poison Vial", "grade": "regular", "text": "Poisons on hit", "effect": {"conditions": ["poisoned"], "on": "hit"}},
     {"id": "repairKit", "name": "Repair Kit", "grade": "regular", "text": "2d6 to machines", "effect": {"heal": "2d6", "on": "machines"}},
-    {"id": "smellingSalts", "name": "Smelling Salts", "grade": "minor", "text": "end Stunned", "effect": {"removes": "stunned"}},
+    {"id": "smellingSalts", "name": "Smelling Salts", "grade": "minor", "text": "wake at 5 HP", "effect": {"downed": "wakes at 5 HP"}},
     {"id": "smokeBomb", "name": "Smoke Bomb", "grade": "minor", "text": "gives cover", "effect": {"cover": true, "area": "zone"}},
     {"id": "stimulant", "name": "Stimulant", "grade": "greater", "text": "+2 AP next turn", "effect": {"nextTurnAp": 2}}
   ],
@@ -92,7 +93,7 @@
   "weaponTags": [
     {"id": "reach", "name": "Reach", "text": "Reaction: attack an enemy that enters your zone", "reaction": {"when": "an enemy enters your zone", "effect": {"attack": "that enemy"}}},
     {"id": "twoHanded", "name": "Two-Handed", "text": "Needs both hands"},
-    {"id": "reload", "name": "Reload", "text": "Reload after use (2 AP)", "reloadAp": 2},
+    {"id": "reload", "name": "Reload", "text": "Reload after use (1 AP)", "reloadAp": 1},
     {"id": "longRange", "name": "Long Range", "text": "Can hit far enemies"},
     {"id": "concealable", "name": "Concealable", "text": "Easy to hide"},
     {"id": "silent", "name": "Silent", "text": "Quiet or nearly silent"},
@@ -130,5 +131,6 @@
     "gold": "1d20 + 5",
     "extraByLevel": {"3": {"gold": 50, "consumables": {"greater": 1}}, "5": {"gold": 150, "specialWeapons": 1}},
     "text": "each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold."
-  }
+  },
+  "ammo": {"counted": false, "text": "No ammo to count"}
 }

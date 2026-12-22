@@ -34,7 +34,7 @@ body{margin:0;background:#fff}
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
 <p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1">Hero's Handbook&nbsp;<b>·&nbsp;</b><b>How To Play</b></p>
 </header>
 
@@ -90,7 +90,7 @@ body{margin:0;background:#fff}
 <tr><th scope="row">Aim</th><td>1 each</td><td>Combat</td><td>+1 crit range for your next attack</td></tr>
 <tr><th scope="row">Analyze</th><td>2</td><td>Combat</td><td>Study a target or problem (below)</td></tr>
 <tr><th scope="row">Morale Action</th><td>1–3</td><td>Combat</td><td>Help an ally or pressure a foe (below)</td></tr>
-<tr><th scope="row">Reload</th><td>2</td><td>Combat</td><td>Reload a weapon that needs it</td></tr>
+<tr><th scope="row">Reload</th><td>1</td><td>Combat</td><td>Reload a weapon that needs it</td></tr>
 </tbody>
 </table>
 </section>
@@ -103,8 +103,8 @@ body{margin:0;background:#fff}
 <li>Changing zones: 1 AP to leave, 1 to enter.</li>
 <li><b>Difficult terrain:</b> +1 AP to change zones.</li>
 <li>Ranged needs line of sight and range.</li>
-<li><b>Reactions</b> (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. Pushes never provoke.</li>
-<li><b>Dodge:</b> 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit, even a crit. It uses your reaction; against a reaction it's free.</li>
+<li><b>Reactions</b> (1 saved AP, 1/round, none before your first turn): changing zones lets each enemy in your zone attack you. Pushes never provoke.</li>
+<li><b>Dodge:</b> 1d20 + Reflex + Dodge ≥ the attack's roll, or a natural 20, cancels a hit, even a crit. It uses your reaction, except against reactions.</li>
 </ul>
 </section>
 </div>
@@ -119,7 +119,7 @@ body{margin:0;background:#fff}
 <p><b>Light weapons</b> add the attribute to damage only on your first hit each turn.</p>
 <p><b>Armor</b> cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down.</p>
 <p><b>Armor limits:</b> Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1&nbsp;AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine).</p>
-<p><b>Natural 20 or inside your Aim range:</b> automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. <b>Natural 1:</b> always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.</p>
+<p><b>Natural 20 or inside your Aim range:</b> automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts. <b>Natural 1:</b> always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.</p>
 <p><b>Magic:</b> 1d20 + Mind + Knowledge vs Defense · damage as the ability says.</p>
 <p><b>1/combat</b> abilities come back after every 5 rounds: on rounds 6, 11 and 16.</p>
 </section>
@@ -127,8 +127,8 @@ body{margin:0;background:#fff}
 <section style="display: flex; flex-direction: column; gap: 5px">
 <h2 class="n"><span>Down &amp; conditions</span><span class="nt">At 0 HP</span></h2>
 <p><b>At 0 HP</b> you're unconscious and stable. A hit while down kills you. So does Burning (any damage over time), at the end of the next round. Healing wakes you with that much HP.</p>
-<p><b>Burning</b> 1 damage at the end of each round, starting next round, until put out · <b>Frozen</b> +1&nbsp;AP to change zones · <b>Poisoned</b> −2 Body · <b>Stunned</b> −2&nbsp;AP next turn · <b>Prone</b> melee attacks on you get Advantage, 1&nbsp;AP to&nbsp;stand.</p>
-<p>The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally.</p>
+<p><b>Burning</b> 1 damage at the end of each round, starting next round, until put out · <b>Prone</b> until you stand (1&nbsp;AP): no changing zones, melee on you gets Advantage · <b>Frozen</b> +1&nbsp;AP to change zones · <b>Poisoned</b> −2 Body · <b>Stunned</b> −2&nbsp;AP next turn.</p>
+<p>2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn.</p>
 <p><b>Hidden</b> can't be targeted; Advantage on your next attack. Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone. Attacking, noise or an enemy entering your zone ends it.</p>
 </section>
 </div>
@@ -145,10 +145,10 @@ body{margin:0;background:#fff}
 </section>
 <section style="display: flex; flex-direction: column; gap: 5px">
 <h2 class="n"><span>Morale Action</span><span class="nt">1–3 AP</span></h2>
-<p>Roll 1d20 + Social + Leadership or Persuasion. On a success, pick one:</p>
+<p>1d20 + Social + Leadership or Persuasion vs 10 (Elites, Bosses 15). On a success:</p>
 <ul>
 <li>Ally: +1 per AP spent, next roll</li>
-<li>Enemy: −1 per AP spent, next roll</li>
+<li>Or an enemy: −1 per AP spent, next roll</li>
 </ul>
 <p>Each character benefits from one Morale Action per round. Different abilities add up; the same one from two heroes doesn't.</p>
 </section>
@@ -158,7 +158,7 @@ body{margin:0;background:#fff}
 <tbody>
 <tr><th scope="row" style="width: 30%">1 Head</th><td>Stunned: −2 AP next turn</td></tr>
 <tr><th scope="row">2 Right arm</th><td>Disadvantage with that arm</td></tr>
-<tr><th scope="row">3 Left arm</th><td>Drops a held item</td></tr>
+<tr><th scope="row">3 Left arm</th><td>Drops a held item (2 AP to grab)</td></tr>
 <tr><th scope="row">4 Right leg</th><td>+1 AP to change zones</td></tr>
 <tr><th scope="row">5 Left leg</th><td>Prone; can't change zones</td></tr>
 <tr><th scope="row">6 Torso</th><td>+1 damage now, −2 on Body rolls</td></tr>
@@ -178,7 +178,7 @@ body{margin:0;background:#fff}
 </section>
 <section style="display: flex; flex-direction: column; gap: 5px">
 <h2 class="n"><span>Consumable rules</span><span class="nt">2 AP To Use</span></h2>
-<p>On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, roll the best skill vs Defense.</p>
+<p>On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.</p>
 <p><b>Bombs</b> hit the whole zone, allies too: one attack roll, one damage roll.</p>
 <p><b>Improvised items</b> (oil, a broken pipe): 2 AP, vs 10, 1d4 damage or a small condition.</p>
 <p><b>Duration:</b> a bonus lasts one roll this scene; zone effects last the scene.</p>
@@ -189,7 +189,7 @@ body{margin:0;background:#fff}
 <tbody>
 <tr><th scope="row" style="width: 30%">Reach</th><td>Reaction: attack an enemy that enters your zone</td></tr>
 <tr><th scope="row">Two-Handed</th><td>Needs both hands</td></tr>
-<tr><th scope="row">Reload</th><td>Reload after use (2 AP)</td></tr>
+<tr><th scope="row">Reload</th><td>Reload after use (1 AP)</td></tr>
 <tr><th scope="row">Long Range</th><td>Can hit far enemies</td></tr>
 <tr><th scope="row">Concealable</th><td>Easy to hide</td></tr>
 <tr><th scope="row">Silent</th><td>Quiet or nearly silent</td></tr>

@@ -36,12 +36,12 @@
     {"id": "aim", "name": "Aim", "modes": ["combat"], "text": "+1 crit range for your next attack", "ap": 1, "repeat": true},
     {"id": "analyze", "name": "Analyze", "modes": ["combat"], "text": "Study a target or problem (below)", "ap": 2, "roll": "analyze"},
     {"id": "moraleAction", "name": "Morale Action", "modes": ["combat"], "text": "Help an ally or pressure a foe (below)", "ap": {"min": 1, "max": 3}, "roll": "morale"},
-    {"id": "reload", "name": "Reload", "modes": ["combat"], "text": "Reload a weapon that needs it", "ap": 2}
+    {"id": "reload", "name": "Reload", "modes": ["combat"], "text": "Reload a weapon that needs it", "ap": 1}
   ],
   "otherActions": [
-    {"id": "standUp", "name": "Stand up", "ap": 1, "removes": "prone", "text": "1 AP to stand."},
+    {"id": "standUp", "name": "Stand up", "ap": 1, "removes": "prone", "text": "until you stand (1 AP)"},
     {"id": "clearJam", "name": "Clear a jammed weapon", "ap": 2, "text": "the weapon jams (2 AP to clear)"},
-    {"id": "removeCondition", "name": "Remove a condition", "ap": 2, "roll": "skill", "text": "2 AP + a roll removes one from you or an Adjacent ally."},
+    {"id": "removeCondition", "name": "Remove a condition", "ap": 2, "roll": "skill", "text": "2 AP + a roll ends one on you or an Adjacent ally."},
     {"id": "firstAid", "name": "First Aid", "ap": 2, "roll": "1d20 + firstAid", "difficulty": 10, "range": "adjacent", "effect": {"downed": "wakes at 1 HP", "otherwise": {"heal": "1d4"}}, "text": "Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4."},
     {"id": "hide", "name": "Hide", "ap": 2, "roll": "1d20 + reflex + skills.stealth", "difficulty": 10, "needs": "cover or darkness, and no enemy in your zone", "gives": "hidden", "text": "Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone."},
     {"id": "grapple", "name": "Grapple", "ap": 3, "roll": "1d20 + body + skills.grappling", "against": "defense", "text": "3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
@@ -59,12 +59,11 @@
     "perRound": 1,
     "beforeFirstTurn": false,
     "provokedBy": [
-      {"when": "you move after a melee attack", "by": "that enemy"},
       {"when": "you change zones", "by": "each enemy in your zone"}
     ],
     "neverProvokedBy": ["pushes"],
-    "text": "Reactions (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. Pushes never provoke.",
-    "dodge": {"roll": "1d20 + dodge", "success": "total >= the attack's total", "cancels": "a hit, even a crit", "apAgainstAttack": 1, "apAgainstReaction": 0, "text": "Dodge: 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit, even a crit. It uses your reaction; against a reaction it's free."}
+    "text": "Reactions (1 saved AP, 1/round, none before your first turn): changing zones lets each enemy in your zone attack you. Pushes never provoke.",
+    "dodge": {"roll": "1d20 + dodge", "success": "total >= the attack's total, or a natural 20", "cancels": "a hit, even a crit", "apAgainstAttack": 1, "apAgainstReaction": 0, "usesReaction": "against an attack, not against a reaction", "text": "Dodge: 1d20 + Reflex + Dodge ≥ the attack's roll, or a natural 20, cancels a hit, even a crit. It uses your reaction, except against reactions."}
   },
   "attack": {
     "success": "total >= defense",
@@ -74,7 +73,7 @@
     "magic": {"roll": "1d20 + mind + skills.knowledge", "damage": "as the ability says"},
     "lightWeapons": {"text": "Light weapons add the attribute to damage only on your first hit each turn."},
     "aim": {"apEach": 1, "max": "the weapon's aimMax", "critFromByAim": {"0": 20, "1": 19, "2": 18, "3": 17}, "appliesTo": "your next attack"},
-    "critical": {"when": "natural 20, or a d20 inside your Aim range", "alwaysHits": true, "damageDice": "rolled twice", "bodyPart": "only if you aimed", "text": "automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts."},
+    "critical": {"when": "natural 20, or a d20 inside your Aim range", "alwaysHits": true, "damageDice": "all rolled twice, extra dice from abilities too", "bodyPart": "only if you aimed", "text": "automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts."},
     "naturalOne": {"alwaysMisses": true, "melee": "you fall prone", "ranged": "the weapon jams (2 AP to clear)", "magic": "a side effect (GM's call)", "text": "always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call)."}
   },
   "damage": {"maxReduction": 3, "minimum": 1, "half": "armor first, then halve", "rounding": "down", "text": "Armor cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down."},
@@ -84,10 +83,10 @@
     {"id": "frozen", "name": "Frozen", "effect": {"changeZoneApExtra": 1}, "ends": "afterYourNextTurn", "text": "+1 AP to change zones"},
     {"id": "poisoned", "name": "Poisoned", "effect": {"modifiers": [{"stat": "body", "add": -2}]}, "onEnemies": {"modifiers": [{"stat": "attack", "add": -2}]}, "ends": "afterYourNextTurn", "text": "−2 Body"},
     {"id": "stunned", "name": "Stunned", "effect": {"nextTurnAp": -2}, "ends": "afterYourNextTurn", "text": "−2 AP next turn"},
-    {"id": "prone", "name": "Prone", "effect": {"meleeAgainstYou": "advantage"}, "ends": "when you stand up (1 AP)", "text": "melee attacks on you get Advantage, 1 AP to stand."},
+    {"id": "prone", "name": "Prone", "effect": {"meleeAgainstYou": "advantage", "cannotChangeZones": true}, "ends": "when you stand up (1 AP)", "text": "until you stand (1 AP): no changing zones, melee on you gets Advantage"},
     {"id": "hidden", "name": "Hidden", "effect": {"targetable": false, "nextAttack": "advantage"}, "ends": "when you attack, make noise, or an enemy enters your zone", "text": "can't be targeted; Advantage on your next attack."}
   ],
-  "conditionsEnd": {"text": "The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally."},
+  "conditionsEnd": {"text": "2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn."},
   "zeroHp": {
     "state": "unconscious and stable",
     "diesWhen": ["hit while down", "damage over time while down, at the end of the next round"],
@@ -100,7 +99,7 @@
     "table": [
       {"roll": 1, "name": "Head", "text": "Stunned: −2 AP next turn", "effect": {"conditions": ["stunned"]}},
       {"roll": 2, "name": "Right arm", "text": "Disadvantage with that arm", "effect": {"attacksWithArm": "disadvantage"}},
-      {"roll": 3, "name": "Left arm", "text": "Drops a held item", "effect": {"drops": "a held item"}},
+      {"roll": 3, "name": "Left arm", "text": "Drops a held item (2 AP to grab)", "effect": {"drops": "a held item", "apToGrab": 2}},
       {"roll": 4, "name": "Right leg", "text": "+1 AP to change zones", "effect": {"changeZoneApExtra": 1}},
       {"roll": 5, "name": "Left leg", "text": "Prone; can't change zones", "effect": {"conditions": ["prone"], "cannotChangeZones": true}},
       {"roll": 6, "name": "Torso", "text": "+1 damage now, −2 on Body rolls", "effect": {"extraDamage": 1, "attributeRolls": {"body": -2}}}
@@ -123,7 +122,7 @@
     "difficulty": {"default": 10, "elite": 15, "boss": 15},
     "choices": [
       {"effect": {"allyNextRoll": "+1 per AP"}, "text": "Ally: +1 per AP spent, next roll"},
-      {"effect": {"enemyNextRoll": "−1 per AP"}, "text": "Enemy: −1 per AP spent, next roll"}
+      {"effect": {"enemyNextRoll": "−1 per AP"}, "text": "Or an enemy: −1 per AP spent, next roll"}
     ],
     "text": "Each character benefits from one Morale Action per round. Different abilities add up; the same one from two heroes doesn't."
   },
@@ -173,7 +172,7 @@
       {"question": "Roll or no roll?", "text": "No risk: Object Interaction, no roll. Risk or doubt: Use Skill."},
       {"question": "What if it fails?", "text": "Name the risk before the roll. A fail costs time, makes noise, breaks a tool, or succeeds with a complication. Retry only with a new approach."},
       {"question": "Which skill?", "text": "The player describes the approach and picks one. Veto only if it clearly doesn't fit."},
-      {"question": "How long does it last?", "text": "Conditions and body part effects end after the target's next turn. Burning lasts until put out; Hidden and scene bonuses last longer (How To Play)."}
+      {"question": "How long does it last?", "text": "Conditions and body part effects end after the target's next turn. Burning, Prone, Hidden and scene bonuses last longer (How To Play)."}
     ]
   },
   "optionalRules": [

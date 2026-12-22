@@ -64,7 +64,7 @@ Pick 2 to be Trained.
 | **Aim** | 1 each | Combat | +1 crit range for your next attack |
 | **Analyze** | 2 | Combat | Study a target or problem (below) |
 | **Morale Action** | 1–3 | Combat | Help an ally or pressure a foe (below) |
-| **Reload** | 2 | Combat | Reload a weapon that needs it |
+| **Reload** | 1 | Combat | Reload a weapon that needs it |
 
 ## Zones & movement
 
@@ -77,8 +77,8 @@ A zone is a key area: a room, a rooftop, cover.
 - Changing zones: 1 AP to leave, 1 to enter.
 - **Difficult terrain:** +1 AP to change zones.
 - Ranged needs line of sight and range.
-- **Reactions** (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. Pushes never provoke.
-- **Dodge:** 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit, even a crit. It uses your reaction; against a reaction it's free.
+- **Reactions** (1 saved AP, 1/round, none before your first turn): changing zones lets each enemy in your zone attack you. Pushes never provoke.
+- **Dodge:** 1d20 + Reflex + Dodge ≥ the attack's roll, or a natural 20, cancels a hit, even a crit. It uses your reaction, except against reactions.
 
 ## Attacks & damage
 
@@ -92,7 +92,7 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine).
 
-**Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.
+**Natural 20 or inside your Aim range:** automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.
 
 **Magic:** 1d20 + Mind + Knowledge vs Defense · damage as the ability says.
 
@@ -104,9 +104,9 @@ A zone is a key area: a room, a rooftop, cover.
 
 **At 0 HP** you're unconscious and stable. A hit while down kills you. So does Burning (any damage over time), at the end of the next round. Healing wakes you with that much HP.
 
-**Burning** 1 damage at the end of each round, starting next round, until put out · **Frozen** +1 AP to change zones · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** melee attacks on you get Advantage, 1 AP to stand.
+**Burning** 1 damage at the end of each round, starting next round, until put out · **Prone** until you stand (1 AP): no changing zones, melee on you gets Advantage · **Frozen** +1 AP to change zones · **Poisoned** −2 Body · **Stunned** −2 AP next turn.
 
-The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally.
+2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn.
 
 **Hidden** can't be targeted; Advantage on your next attack. Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone. Attacking, noise or an enemy entering your zone ends it.
 
@@ -125,10 +125,10 @@ One Analyze per target per round.
 
 *1–3 AP*
 
-Roll 1d20 + Social + Leadership or Persuasion. On a success, pick one:
+1d20 + Social + Leadership or Persuasion vs 10 (Elites, Bosses 15). On a success:
 
 - Ally: +1 per AP spent, next roll
-- Enemy: −1 per AP spent, next roll
+- Or an enemy: −1 per AP spent, next roll
 
 Each character benefits from one Morale Action per round. Different abilities add up; the same one from two heroes doesn't.
 
@@ -140,7 +140,7 @@ Each character benefits from one Morale Action per round. Different abilities ad
 |---|---|
 | **1 Head** | Stunned: −2 AP next turn |
 | **2 Right arm** | Disadvantage with that arm |
-| **3 Left arm** | Drops a held item |
+| **3 Left arm** | Drops a held item (2 AP to grab) |
 | **4 Right leg** | +1 AP to change zones |
 | **5 Left leg** | Prone; can't change zones |
 | **6 Torso** | +1 damage now, −2 on Body rolls |
@@ -161,7 +161,7 @@ Potions and healing abilities add to this.
 
 *2 AP To Use*
 
-On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, roll the best skill vs Defense.
+On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.
 
 **Bombs** hit the whole zone, allies too: one attack roll, one damage roll.
 
@@ -175,7 +175,7 @@ On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Again
 |---|---|
 | **Reach** | Reaction: attack an enemy that enters your zone |
 | **Two-Handed** | Needs both hands |
-| **Reload** | Reload after use (2 AP) |
+| **Reload** | Reload after use (1 AP) |
 | **Long Range** | Can hit far enemies |
 | **Concealable** | Easy to hide |
 | **Silent** | Quiet or nearly silent |

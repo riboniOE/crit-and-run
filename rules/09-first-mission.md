@@ -37,27 +37,27 @@ The **Baroness** is the baker's goose: proud, loud and not for sale. How do the 
 
 The heroes start one zone behind the cart. Each round they get 5 AP and act in any order. At the end of each round, **the cart rolls one zone**.
 
-**To stop it:** as many successes as there are heroes, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and ride along for free. Once it stops, you roll it safely to the square.
+**To stop it:** as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.
 
 **Cake tiers** · ☐☐☐☐☐ · Every failed roll costs one. Roll 1d4:
 
 **1** it lands on the mayor · **2** a dog has never been happier · **3** the brake lever comes off · **4** the Baroness attacks a wheel
 
-**Example turn:** Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 5 + 4 = 9 vs 10: a fail. The mayor is wearing a tier.
+**Example turn:** Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 3 + 4 = 7 vs 10: a fail. The mayor is wearing a tier.
 
 ### 3 · The square · Combat
 
-**Read aloud** “Every guest is staring at the cake. Nobody is looking at the gift table, where the waiters are filling sacks. One of the waiters is an orc.”
+**Read aloud** “Every guest is staring at the cake. Nobody is looking at the gift table, where the waiters are filling sacks. The biggest waiter is an orc. He keeps looking at the cake, not at the gifts.”
 
-Fountain heroes, cart · → · Gift table Grosh, Orc, goblins · → · Balcony archer
+Fountain heroes, cart (cover) · → · Gift table Grosh, Orc, goblins · → · Balcony archer
 
 **Surprise:** if the Baroness isn't honking, the party can sneak up. Everyone rolls Reflex + Stealth vs 10; if at least half succeed, the thieves skip their first turn.
 
 **Cake is a weapon:** throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.
 
-**How they fight:** Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony. Spare AP pays for Aim: +1 crit range each.
+**How they fight:** all attack the closest hero, but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each.
 
-**They want gifts, not blood.** When only goblins are left, they give up. If a hero asks Grosh why, he tells them. Offer him a tier (2 AP, Adjacent), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.
+**They want gifts, not blood.** Goblins on their own give up. The last thief gives up at half HP. If a hero asks Grosh why, he tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.
 
 | Heroes | Easy · first time | Normal |
 |---|---|---|
@@ -88,6 +88,6 @@ Fountain heroes, cart · → · Gift table Grosh, Orc, goblins · → · Balcony
 
 50 G for each hero if the cake or the gifts made it.
 
-If Grosh got his cake, he owes the heroes a favor.
+If Grosh took the deal, he owes the heroes a favor.
 
-**With Veteran Heroes:** roll vs 15 instead of 10, and use the enemy HP for their level. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 13 for the two level 5 heroes.
+**With Veteran Heroes:** roll vs 15 instead of 10, use the enemy HP for their level, and nobody gives up. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.

@@ -4,20 +4,20 @@ SK={'Body':['Athletics','Force','Grappling','Melee Attack','Resistance','Riding'
     'Mind':['Awareness','Crafting','Knowledge','Medicine','Survival','Technology'],'Social':['Deception','Insight','Leadership','Performance','Persuasion','Streetwise']}
 OF={s:a for a,l in SK.items() for s in l}
 CLASS={1:['Shield Wall','Backstab','Fire Bolt','Rally','Field Expert'],2:['Brutal Strike','Shadow Step','Telepathy','Inspire','Quick Fix'],3:['Counter Attack','Quick Hands','Healing Wave','Tactical Command','Deploy Gadget'],
-       4:['Unstoppable Charge','Evasion','Arcane Shield','Motivational Presence','Exploit Weakness'],5:['Last Stand','Master Assassin','Elemental Storm','Battlefield','Master Plan']}
+       4:['Unstoppable Charge','Evasion','Arcane Shield','Motivation','Exploit Weakness'],5:['Last Stand','Master Assassin','Elemental Storm','Battlefield','Master Plan']}
 CN=['Warrior','Rogue','Mystic','Leader','Specialist']
 UNIV={1:['Attribute Growth','Skill Training','Health Boost','Quick Recovery','Weapon Master'],2:['Skill Training','Fast Move','Sharp Mind','Toughness','Prepared'],3:['Attribute Growth','Expert Skill','AP Rush','Iron Will','Dual Specialty'],
       4:['Health Boost','Tactical Awareness','Second Wind','Precision Strike','Resourceful'],5:['Attribute Growth','Master Skill','Iron Health','General','Heroic Turn']}
 # name: (AP, die, bonus, aim, type, melee?, attribute, range, tags)
 W={'Dagger':(2,4,0,3,'Light',1,'Body','Adjacent',''),'Handaxe':(2,4,0,3,'Light',1,'Body','Adjacent',''),'Sword':(3,6,1,2,'Medium',1,'Body','Adjacent',''),'Mace':(3,6,1,2,'Medium',1,'Body','Adjacent',''),'Staff':(3,6,1,2,'Medium',1,'Body','Adjacent',''),
-   'Spear':(3,6,1,2,'Medium',1,'Body','Adjacent','Reach'),'Axe':(3,6,1,2,'Medium',1,'Body','Adjacent',''),'Greatsword':(3,8,2,1,'Heavy',1,'Body','Adjacent','Two-Handed'),'Rapier':(3,6,1,2,'Medium',1,'Reflex','Adjacent',''),'Flail':(3,6,1,2,'Medium',1,'Body','Adjacent','ignores 1 armor'),
-   'Throwing knives':(2,4,0,3,'Light',0,'Reflex','Short',''),'Sling':(2,4,0,3,'Light',0,'Reflex','Short','Silent'),'Hand crossbow':(2,6,1,3,'Light',0,'Reflex','Short','Reload, ignores 1 armor'),'Bow':(3,6,1,2,'Medium',0,'Reflex','Medium',''),
-   'Javelin':(3,6,1,2,'Medium',0,'Reflex','Short',''),'Crossbow':(3,6,1,2,'Medium',0,'Reflex','Medium','Reload, ignores 1 armor'),'Throwing axe':(3,6,1,2,'Medium',0,'Reflex','Short',''),'Longbow':(3,8,2,1,'Heavy',0,'Reflex','Long','Two-Handed')}
+   'Spear':(3,6,1,2,'Medium',1,'Body','Adjacent','Reach'),'Axe':(3,6,1,2,'Medium',1,'Body','Adjacent',''),'Greatsword':(3,8,1,1,'Heavy',1,'Body','Adjacent','Two-Handed'),'Rapier':(3,6,1,2,'Medium',1,'Reflex','Adjacent',''),'Flail':(3,6,1,2,'Medium',1,'Body','Adjacent','ignores 1 armor'),
+   'Throwing knives':(2,4,0,3,'Light',0,'Reflex','Short',''),'Sling':(2,4,0,3,'Light',0,'Reflex','Short','Silent'),'Hand crossbow':(2,6,0,3,'Light',0,'Reflex','Short','Reload, ignores 1 armor'),'Bow':(3,6,1,2,'Medium',0,'Reflex','Medium',''),
+   'Javelin':(3,6,1,2,'Medium',0,'Reflex','Short',''),'Crossbow':(3,6,1,2,'Medium',0,'Reflex','Medium','Reload, ignores 1 armor'),'Throwing axe':(3,6,1,2,'Medium',0,'Reflex','Short',''),'Longbow':(3,8,1,1,'Heavy',0,'Reflex','Long','Two-Handed')}
 NOSHIELD={'Bow'}  # "no Two-Handed weapons or bows"
 UTIL=['Alchemy kit','Backpack','Grapnel',"Healer's kit",'Holy symbol','Lantern','Lockpicks','Ration (Day)','Rope','Spellbook','Spyglass','Tinderbox','Tool kit','Torch','Waterskin']
 CONS={'Burn Salve':1,'Courage Drink':1,'Hot Broth':1,'Lockbreaker':1,'Minor Potion':1,'Smelling Salts':1,'Smoke Bomb':1,'Antidote':2,'Bull Tonic':2,"Cat's Draught":2,'Flash Bomb':2,'Focus Tonic':2,'Healing Potion':2,'Ice Bomb':2,'Poison Vial':2,'Repair Kit':2,'Blessed Charm':3,'Fire Bomb':3,'Greater Potion':3,'Stimulant':3}
 SPECIAL=['Accurate','Brutal','Piercing','Reliable','Swift']
-GOLD={1:15,3:60,5:160}
+GOLD={1:15,3:65,5:165}
 H=[
  dict(name='Brunna Oakhand',lvl=1,cls='Warrior',role='frontline',tag='First in, last out, always hungry.',base={'Body':2},skills=['Melee Attack','Force'],cab=['Shield Wall'],uab=['Health Boost'],
       weapons=['Sword','Javelin'],armor='Chain mail',shield=True,util=['Rope','Grapnel','Torch','Tinderbox','Ration (Day)'],cons=['Minor Potion','Healing Potion']),

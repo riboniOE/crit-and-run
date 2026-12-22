@@ -16,7 +16,7 @@ You set scenes, play the enemies and make the calls. When you're unsure, use the
 | **Roll or no roll?** | No risk: Object Interaction, no roll. Risk or doubt: Use Skill. |
 | **What if it fails?** | Name the risk before the roll. A fail costs time, makes noise, breaks a tool, or succeeds with a complication. Retry only with a new approach. |
 | **Which skill?** | The player describes the approach and picks one. Veto only if it clearly doesn't fit. |
-| **How long does it last?** | Conditions and body part effects end after the target's next turn. Burning lasts until put out; Hidden and scene bonuses last longer (How To Play). |
+| **How long does it last?** | Conditions and body part effects end after the target's next turn. Burning, Prone, Hidden and scene bonuses last longer (How To Play). |
 
 ## Which mode?
 
@@ -39,7 +39,7 @@ Split each scene into a few zones that matter: rooms, rooftops, cover, a console
 - **Climbing or swimming:** may need a Body roll.
 - **Smoke or darkness:** may need Awareness first.
 - You may block a route or raise its cost when moving is hard.
-- **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Moving after a melee attack lets that enemy attack; changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll cancels a hit, even a crit: free against a reaction, but against a normal attack it uses the hero's own reaction.
+- **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll, or a natural 20, cancels a hit, even a crit. It uses the hero's own reaction, except against reactions.
 
 Example: a tavern brawl seen from the hero (H), with the range you need for each zone.
 
