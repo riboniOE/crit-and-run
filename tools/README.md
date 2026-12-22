@@ -6,6 +6,7 @@ You only need this folder to change the game. Players and GMs can ignore it.
 |---|---|
 | `build_pdf.py` | Makes the five PDFs and the preview picture from the pages in `design`. It stops if a page no longer fits on A4. |
 | `rules_text.py` | Updates the text copy in `rules` from the pages in `design`. |
+| `check_data.py` | Checks that the files in `data` say the same as the pages, and calculates the ten ready-made heroes from them. |
 | `heroes.py` | The ten ready-made heroes. It calculates every number from the rules and stops if a hero breaks one. |
 | `compendium.py` | Writes the four Compendium pages in `design`, with the numbers from `heroes.py`. It overwrites changes made by hand in those pages. |
 | `simulator` | Plays thousands of fights to test how hard they are. |
@@ -16,9 +17,10 @@ You only need this folder to change the game. Players and GMs can ignore it.
 
 1. Copy the changed pages from Claude Design to `design`.
 2. Run `python3 tools/build_pdf.py` and `python3 tools/rules_text.py`.
-3. Add the version to `CHANGELOG.md` and update the number in `README.md`.
-4. Commit with the number at the start of the title, like `v1.5.2: Healing Wave reaches Adjacent allies`.
-5. Add the tag:
+3. Add the version to `CHANGELOG.md`, and update the number in `README.md` and `data/system.json`.
+4. Run `python3 tools/check_data.py`. It lists every entry in `data` that no longer matches the pages. Fix them until it says OK.
+5. Commit with the number at the start of the title, like `v1.5.2: Healing Wave reaches Adjacent allies`.
+6. Add the tag:
 
 ```
 git tag v1.5.2

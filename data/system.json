@@ -1,0 +1,12 @@
+{
+  "id": "critAndRun",
+  "name": "Crit & Run",
+  "version": "1.5.2",
+  "format": 1,
+  "language": "en",
+  "setting": "Medieval",
+  "players": {"min": 3, "max": 5, "gm": true},
+  "dice": ["d2", "d4", "d6", "d8", "d12", "d20"],
+  "files": {"rules": "rules.json", "sheet": "sheet.json", "abilities": "abilities.json", "items": "items.json", "enemies": "enemies.json", "heroes": "heroes.json"},
+  "repository": "https://github.com/riboniOE/crit-and-run"
+}

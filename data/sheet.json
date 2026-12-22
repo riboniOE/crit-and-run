@@ -1,0 +1,108 @@
+{
+  "notes": ["bonus.x adds up every modifier with stat x, from the chosen abilities and the worn armor and shield.", "skills.x is the training bonus of skill x, plus every modifier with stat skills.x.", "live: true marks values that change during play. Everything else changes only when the hero is edited or levels up.", "An attribute is its start value from hero creation, plus 1 for each Attribute Growth that chose it."],
+  "hero": {
+    "sections": [
+      {"id": "hero", "label": "Hero"},
+      {"id": "attributes", "label": "Attributes"},
+      {"id": "defense", "label": "Defense and HP"},
+      {"id": "turn", "label": "Turn"},
+      {"id": "abilities", "label": "Hero abilities"},
+      {"id": "skills", "label": "Hero skills"},
+      {"id": "gear", "label": "Hero gear"}
+    ],
+    "fields": [
+      {"id": "name", "label": "Hero name", "section": "hero", "type": "text"},
+      {"id": "level", "label": "Level", "section": "hero", "type": "number", "min": 1, "max": 5, "default": 1},
+      {"id": "body", "label": "Body", "section": "attributes", "type": "number", "min": 0, "max": 5, "default": 0},
+      {"id": "reflex", "label": "Reflex", "section": "attributes", "type": "number", "min": 0, "max": 5, "default": 0},
+      {"id": "mind", "label": "Mind", "section": "attributes", "type": "number", "min": 0, "max": 5, "default": 0},
+      {"id": "social", "label": "Social", "section": "attributes", "type": "number", "min": 0, "max": 5, "default": 0},
+      {"id": "defense", "label": "Defense", "section": "defense", "type": "formula", "formula": "10 + reflex + bonus.defense"},
+      {"id": "maxHp", "label": "Max HP", "section": "defense", "type": "formula", "formula": "15 + body + 5 * (level - 1) + bonus.maxHp", "note": "A Body penalty (Poisoned, Torso hit) never lowers it."},
+      {"id": "hp", "label": "HP now", "section": "defense", "type": "number", "min": 0, "max": "maxHp", "default": "maxHp", "live": true},
+      {"id": "armor", "label": "Armor", "section": "defense", "type": "formula", "formula": "min(3, bonus.armor)", "note": "Damage taken from each hit. Arcane Shield adds to it, up to the same limit of 3."},
+      {"id": "initiative", "label": "Initiative", "section": "turn", "type": "formula", "formula": "mind + bonus.initiative"},
+      {"id": "dodge", "label": "Dodge", "section": "turn", "type": "formula", "formula": "reflex + skills.dodge"},
+      {"id": "firstAid", "label": "First Aid", "section": "turn", "type": "formula", "formula": "mind + skills.medicine"},
+      {"id": "ap", "label": "Action Points (AP)", "section": "turn", "type": "boxes", "max": 5, "default": 5, "live": true},
+      {"id": "reactionUsed", "label": "Reaction used", "section": "turn", "type": "checkbox", "live": true, "resets": "round"},
+      {"id": "conditions", "label": "Conditions", "section": "turn", "type": "checkboxes", "options": "rules.conditions", "live": true},
+      {"id": "heroMomentUsed", "label": "Hero Moment used", "section": "turn", "type": "checkbox", "live": true, "resets": "session"},
+      {"id": "classAbilities", "label": "Class abilities", "section": "abilities", "type": "picks", "options": "abilities.class", "perLevel": 1, "rule": "One per level, from that level's row, any class."},
+      {"id": "universalAbilities", "label": "Universal abilities", "section": "abilities", "type": "picks", "options": "abilities.universal", "perLevel": 1, "rule": "One per level, from that level's row. Keep the choice (attribute, skill or weapon type) with the pick."},
+      {"id": "abilityUses", "label": "Used abilities", "section": "abilities", "type": "counters", "live": true, "note": "One counter for each picked ability that has a limit. It resets as rules.limits says."},
+      {"id": "training", "label": "Skill training", "section": "skills", "type": "training", "options": "sheet.hero.skills"},
+      {"id": "weapons", "label": "Weapons", "section": "gear", "type": "items", "options": "items.weapons", "slots": 2, "note": "A Heavy weapon fills both slots."},
+      {"id": "armorWorn", "label": "Armor", "section": "gear", "type": "item", "options": "items.armor", "count": 1},
+      {"id": "shield", "label": "Shield", "section": "gear", "type": "checkbox", "note": "Not with a weapon that has withShield: false."},
+      {"id": "utility", "label": "Utility items", "section": "gear", "type": "items", "options": "items.utility", "slots": 5, "note": "7 with a Backpack."},
+      {"id": "consumables", "label": "Consumables", "section": "gear", "type": "items", "options": "items.consumables", "slots": 3, "live": true},
+      {"id": "gold", "label": "Gold", "section": "gear", "type": "number", "min": 0, "default": 0, "live": true},
+      {"id": "silver", "label": "Silver", "section": "gear", "type": "number", "min": 0, "default": 0, "live": true},
+      {"id": "bronze", "label": "Bronze", "section": "gear", "type": "number", "min": 0, "default": 0, "live": true}
+    ],
+    "skills": [
+      {"id": "athletics", "name": "Athletics", "attribute": "body"},
+      {"id": "force", "name": "Force", "attribute": "body"},
+      {"id": "grappling", "name": "Grappling", "attribute": "body"},
+      {"id": "meleeAttack", "name": "Melee Attack", "attribute": "body"},
+      {"id": "resistance", "name": "Resistance", "attribute": "body"},
+      {"id": "riding", "name": "Riding", "attribute": "body"},
+      {"id": "acrobatics", "name": "Acrobatics", "attribute": "reflex"},
+      {"id": "dodge", "name": "Dodge", "attribute": "reflex"},
+      {"id": "drivingPiloting", "name": "Driving / Piloting", "attribute": "reflex"},
+      {"id": "rangedAttack", "name": "Ranged Attack", "attribute": "reflex"},
+      {"id": "sleightOfHand", "name": "Sleight of Hand", "attribute": "reflex"},
+      {"id": "stealth", "name": "Stealth", "attribute": "reflex"},
+      {"id": "awareness", "name": "Awareness", "attribute": "mind"},
+      {"id": "crafting", "name": "Crafting", "attribute": "mind"},
+      {"id": "knowledge", "name": "Knowledge", "attribute": "mind"},
+      {"id": "medicine", "name": "Medicine", "attribute": "mind"},
+      {"id": "survival", "name": "Survival", "attribute": "mind"},
+      {"id": "technology", "name": "Technology", "attribute": "mind"},
+      {"id": "deception", "name": "Deception", "attribute": "social"},
+      {"id": "insight", "name": "Insight", "attribute": "social"},
+      {"id": "leadership", "name": "Leadership", "attribute": "social"},
+      {"id": "performance", "name": "Performance", "attribute": "social"},
+      {"id": "persuasion", "name": "Persuasion", "attribute": "social"},
+      {"id": "streetwise", "name": "Streetwise", "attribute": "social"}
+    ],
+    "training": [
+      {"id": "untrained", "label": "Untrained", "bonus": 0},
+      {"id": "trained", "label": "Trained", "mark": "T", "bonus": 2},
+      {"id": "expert", "label": "Expert", "mark": "E", "bonus": 4},
+      {"id": "master", "label": "Master", "mark": "M", "bonus": 6}
+    ],
+    "rolls": [
+      {"id": "skill", "label": "Any skill", "roll": "1d20 + attribute + skills.x", "against": "difficulty"},
+      {"id": "attribute", "label": "Anything else", "roll": "1d20 + attribute", "against": "difficulty"},
+      {"id": "initiative", "label": "Initiative", "roll": "1d20 + initiative"},
+      {"id": "dodge", "label": "Dodge", "roll": "1d20 + dodge", "against": "the attack's total"},
+      {"id": "firstAid", "label": "First Aid", "roll": "1d20 + firstAid", "against": 10},
+      {"id": "weaponAttack", "label": "Weapon attack", "roll": "1d20 + attribute + skills.x + toHit", "against": "defense", "note": "attribute and x come from the weapon's attribute and skill. toHit is +1 for the weapon types chosen with Weapon Master or Dual Specialty."},
+      {"id": "weaponDamage", "label": "Weapon damage", "roll": "damage + damageBonus + attribute + extra", "note": "A Light weapon adds the attribute only on the first hit each turn. extra is +1 for the weapon types chosen with Weapon Master or Dual Specialty."},
+      {"id": "fireBoltAttack", "label": "Fire Bolt", "roll": "1d20 + mind + skills.knowledge", "against": "defense"},
+      {"id": "fireBoltDamage", "label": "Fire Bolt damage", "roll": "1d6 + 1 + mind"}
+    ]
+  },
+  "enemy": {
+    "fields": [
+      {"id": "name", "label": "Name", "section": "enemy", "type": "text"},
+      {"id": "kind", "label": "Enemy", "section": "enemy", "type": "item", "options": "enemies.bestiary", "count": 1},
+      {"id": "heroLevel", "label": "Heroes' level", "section": "enemy", "type": "number", "min": 1, "max": 5, "default": 1},
+      {"id": "maxHp", "label": "Max HP", "section": "enemy", "type": "formula", "formula": "tier.hpByHeroLevel[heroLevel]"},
+      {"id": "hp", "label": "HP now", "section": "enemy", "type": "number", "min": 0, "max": "maxHp", "default": "maxHp", "live": true},
+      {"id": "defense", "label": "Defense", "section": "enemy", "type": "formula", "formula": "tier.defense + bonus.defense"},
+      {"id": "attack", "label": "Attack", "section": "enemy", "type": "formula", "formula": "tier.attack"},
+      {"id": "armor", "label": "Armor", "section": "enemy", "type": "formula", "formula": "tier.armor + bonus.armor"},
+      {"id": "ap", "label": "AP", "section": "enemy", "type": "formula", "formula": "tier.ap"},
+      {"id": "conditions", "label": "Conditions", "section": "enemy", "type": "checkboxes", "options": "rules.conditions", "live": true}
+    ],
+    "rolls": [
+      {"id": "attack", "label": "Attack", "roll": "1d20 + attack", "against": "defense"},
+      {"id": "damage", "label": "Damage", "roll": "tier.damage + tier.damageBonus"},
+      {"id": "dodge", "label": "Dodge", "roll": "1d20 + defense - 10", "against": "the reaction's total", "note": "Only against reactions."},
+      {"id": "initiative", "label": "Initiative", "roll": "1d20 + tier.initiative", "note": "One roll for each kind of enemy."}
+    ]
+  }
+}

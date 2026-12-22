@@ -36,6 +36,7 @@ Pages marked **Core** work in any setting. Pages marked **Medieval** belong to t
 | [pdf](pdf) | The books, ready to print. Always the current version. |
 | [rules](rules) | A text copy of every page. It shows exactly which sentence changed between two versions. |
 | [design](design) | The pages themselves, made in Claude Design. |
+| [data](data) | The rules, hero sheet, items and enemies as data files, for apps like an online tabletop. [How to use them](data/README.md). |
 | [playtest](playtest) | A prompt to playtest the game with AI models. |
 | [tools](tools) | The scripts that make the PDFs, and a simulator that tests how hard the fights are. |
 

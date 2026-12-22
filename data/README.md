@@ -1,0 +1,70 @@
+# Crit & Run as data
+
+The rules, the hero sheet, the items and the enemies as JSON files, for apps such as an online tabletop. A check compares them with the printed pages, so both always say the same.
+
+| File | What's inside |
+|---|---|
+| `system.json` | Name, version and the list of files |
+| `rules.json` | Rolls, turns, actions, ranges, reactions, attacks, conditions, rest, level-ups, GM tables and optional rules |
+| `sheet.json` | Every field of the hero sheet and the enemy sheet, with formulas and rolls |
+| `abilities.json` | 25 class abilities and 25 universal abilities |
+| `items.json` | Weapons, armor, consumables, utility items, prices, starting kit and special weapons |
+| `enemies.json` | Tiers, bestiary, Threat, encounters, boss traits and twists |
+| `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
+| `example.mjs` | Calculates those ten heroes in JavaScript |
+| `claude-code` | A Claude Code skill that brings new versions into your app |
+
+The full rules are in the [rules](../rules) folder, one text file per page.
+
+## How to read the files
+
+- **`text` is the printed rule, word for word.** Show it to the players. The other fields say the same thing for the code. If they ever disagree, `text` is right.
+- **An `id` never changes, even if the name does.** Save ids, not names.
+- **`null` means the page doesn't say.** A `note` explains what's missing. Don't guess, ask the author of the game.
+- **`modifiers` change the sheet all the time**, like `{"stat": "maxHp", "add": 5}`. An **`effect`** happens when somebody uses the ability or the item.
+- **Some entries only have `text`**, because the code can't decide them or nobody has built them yet. Show the text and let the GM handle it, or build it from the text.
+- **`aimMax`** is the most AP you can spend on Aim for one attack, and **`critFrom`** is the lowest d20 that crits with that much Aim. Without Aim, only a 20 crits.
+- **An enemy's numbers come from its `tier`.** `modifiers` add to them, and `set` replaces them.
+
+| `timing` | Meaning |
+|---|---|
+| `passive` | Always on |
+| `action` | On your turn, costs `ap` (it can be 0) |
+| `reaction` | Outside your turn, costs 1 AP that you saved. One reaction per round |
+| `trigger` | Costs no AP. You can use it when `when` happens |
+
+`limit` says how often, like `{"uses": 1, "per": "combat"}`, and `limits` in `rules.json` says when each one resets. With `shared`, the whole party (or each target, or each kind of enemy) shares the same use.
+
+## The hero sheet
+
+Draw the sheet from the list of fields in `sheet.json`. Then a new field appears in your app by itself.
+
+- `live: true` marks the values that change during play, like HP and AP.
+- Formulas look like `15 + body + 5 * (level - 1) + bonus.maxHp`. The `notes` in `sheet.json` explain `bonus` and `skills`.
+- `heroes.json` is a ready-made test. If your app turns each hero's `start`, abilities and gear into the numbers in `expected`, your sheet is right. `node data/example.mjs` shows how.
+
+## Set up in an app
+
+1. Copy the folders `data` and `rules` to `systems/crit-and-run` in the app.
+2. Copy `data/claude-code/update-crit-and-run` to `.claude/skills/update-crit-and-run` in the app.
+3. Add this to the app's `CLAUDE.md`:
+
+```
+## Crit & Run
+
+- The rules are in `systems/crit-and-run`, a copy of https://github.com/riboniOE/crit-and-run. Never edit them here.
+- Read `systems/crit-and-run/data/README.md` before you work on anything that uses these rules.
+- Load every number and rule text from the JSON files. Don't write them in the code.
+- Don't invent rules. If the files don't answer something, ask.
+- To bring in a new version, run `/update-crit-and-run`.
+```
+
+4. Build the sheet, the rolls and the turns from the files, and test them with `heroes.json`.
+
+Give each game system its own folder and its own `system.json`, and the tabletop can load them all the same way.
+
+## Get a new version
+
+Run `/update-crit-and-run` in Claude Code, inside the app's project. It gets the newest version from GitHub, lists what changed, updates the code that needs it and runs the tests.
+
+The number `format` in `system.json` only goes up when the layout of these files changes.

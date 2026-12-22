@@ -1,0 +1,202 @@
+{
+  "roll": {
+    "die": "1d20",
+    "success": "total >= difficulty",
+    "text": "1d20 + Attribute + Skill ≥ Difficulty",
+    "difficulty": {"easy": 5, "standard": 10, "hard": 15, "extreme": 20},
+    "advantage": {"roll": "2d20", "keep": "highest", "text": "two d20, keep the best"},
+    "disadvantage": {"roll": "2d20", "keep": "lowest", "text": "keep the worst"},
+    "stacking": {"text": "They never stack, and one of each cancels out."},
+    "skillNaturalTwenty": {"text": "On a skill roll, a natural 20 works, plus a small bonus."}
+  },
+  "modes": [
+    {"id": "rolePlay", "name": "Role Play", "turns": false, "ap": false, "text": "Free scenes, no turns."},
+    {"id": "dungeonCrawling", "name": "Dungeon Crawling", "turns": true, "ap": true, "enemiesAct": false, "text": "AP turns like combat, no enemy acting."},
+    {"id": "combat", "name": "Combat", "turns": true, "ap": true, "enemiesAct": true, "text": "Initiative 1d20 + Mind, highest first, heroes win ties."}
+  ],
+  "actionPoints": {"perRound": 5, "refill": "when the turn starts", "unspent": "pays for reactions until the next turn", "text": "5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one."},
+  "initiative": {"roll": "1d20 + initiative", "order": "highest first", "ties": "heroes", "enemies": "one roll per kind of enemy"},
+  "limits": [
+    {"id": "turn", "resets": "when your turn starts"},
+    {"id": "round", "resets": "when a new round starts"},
+    {"id": "combat", "resets": "when a combat starts, and again after every 5 rounds", "refreshEveryRounds": 5, "text": "1/combat abilities come back after every 5 rounds: on rounds 6, 11 and 16."},
+    {"id": "fight", "resets": "when a new combat starts, never during it"},
+    {"id": "scene", "resets": "when a new scene starts"},
+    {"id": "mission", "resets": "when a new mission starts"},
+    {"id": "session", "resets": "when a new session starts"}
+  ],
+  "actions": [
+    {"id": "move", "name": "Move", "modes": ["dungeonCrawling", "combat"], "text": "Free in your zone · 2 to the next one", "ap": {"sameZone": 0, "changeZone": 2}},
+    {"id": "objectInteraction", "name": "Object Interaction", "modes": ["dungeonCrawling", "combat"], "text": "Simple, no roll: open, grab, press", "ap": 2, "roll": false},
+    {"id": "useSkill", "name": "Use Skill", "modes": ["dungeonCrawling", "combat"], "text": "Risky, needs a roll: hack, climb, treat", "ap": 2, "roll": "skill"},
+    {"id": "useConsumable", "name": "Use Consumable", "modes": ["dungeonCrawling", "combat"], "text": "On you, an Adjacent ally, or thrown", "ap": 2},
+    {"id": "damageObject", "name": "Damage Object", "modes": ["dungeonCrawling"], "text": "Break or destroy something", "ap": 3},
+    {"id": "attack", "name": "Attack", "modes": ["combat"], "text": "Roll vs Defense · as often as AP allows", "ap": {"light": 2, "medium": 3, "heavy": 3}, "roll": "attack"},
+    {"id": "aim", "name": "Aim", "modes": ["combat"], "text": "+1 crit range for your next attack", "ap": 1, "repeat": true},
+    {"id": "analyze", "name": "Analyze", "modes": ["combat"], "text": "Study a target or problem (below)", "ap": 2, "roll": "analyze"},
+    {"id": "moraleAction", "name": "Morale Action", "modes": ["combat"], "text": "Help an ally or pressure a foe (below)", "ap": {"min": 1, "max": 3}, "roll": "morale"},
+    {"id": "reload", "name": "Reload", "modes": ["combat"], "text": "Reload a weapon that needs it", "ap": 2}
+  ],
+  "otherActions": [
+    {"id": "standUp", "name": "Stand up", "ap": 1, "removes": "prone", "text": "1 AP to stand."},
+    {"id": "clearJam", "name": "Clear a jammed weapon", "ap": 2, "text": "the weapon jams (2 AP to clear)"},
+    {"id": "removeCondition", "name": "Remove a condition", "ap": 2, "roll": "skill", "text": "2 AP + a roll removes one from you or an Adjacent ally."},
+    {"id": "firstAid", "name": "First Aid", "ap": 2, "roll": "1d20 + firstAid", "difficulty": 10, "range": "adjacent", "effect": {"downed": "wakes at 1 HP", "otherwise": {"heal": "1d4"}}, "text": "Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4."},
+    {"id": "hide", "name": "Hide", "ap": 2, "roll": "1d20 + reflex + skills.stealth", "difficulty": 10, "needs": "cover or darkness, and no enemy in your zone", "gives": "hidden", "text": "Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone."},
+    {"id": "grapple", "name": "Grapple", "ap": 3, "roll": "1d20 + body + skills.grappling", "against": "defense", "text": "3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
+    {"id": "improvisedItem", "name": "Improvised item", "ap": 2, "difficulty": 10, "effect": {"damage": "1d4"}, "text": "Improvised items (oil, a broken pipe): 2 AP, vs 10, 1d4 damage or a small condition."}
+  ],
+  "ranges": [
+    {"id": "adjacent", "name": "Adjacent", "zones": 0, "text": "your zone, melee reach"},
+    {"id": "short", "name": "Short", "zones": 1, "text": "up to 1 zone away"},
+    {"id": "medium", "name": "Medium", "zones": 2, "text": "up to 2"},
+    {"id": "long", "name": "Long", "zones": "any", "text": "any distance"}
+  ],
+  "zones": {"changeZone": {"leave": 1, "enter": 1}, "difficultTerrainExtra": 1, "text": "Changing zones: 1 AP to leave, 1 to enter."},
+  "reactions": {
+    "ap": 1,
+    "perRound": 1,
+    "beforeFirstTurn": false,
+    "provokedBy": [
+      {"when": "you move after a melee attack", "by": "that enemy"},
+      {"when": "you change zones", "by": "each enemy in your zone"}
+    ],
+    "neverProvokedBy": ["pushes"],
+    "text": "Reactions (1 saved AP, 1/round, none before your first turn): moving after a melee attack lets that enemy attack you; changing zones lets each enemy in your zone attack. Pushes never provoke.",
+    "dodge": {"roll": "1d20 + dodge", "success": "total >= the attack's total", "cancels": "a hit, even a crit", "apAgainstAttack": 1, "apAgainstReaction": 0, "text": "Dodge: 1d20 + Reflex + Dodge ≥ the attack's roll cancels a hit, even a crit. It uses your reaction; against a reaction it's free."}
+  },
+  "attack": {
+    "success": "total >= defense",
+    "text": "Hit = Roll ≥ Defense",
+    "melee": {"roll": "1d20 + body + skills.meleeAttack", "damage": "weapon + body"},
+    "ranged": {"roll": "1d20 + reflex + skills.rangedAttack", "damage": "weapon + reflex"},
+    "magic": {"roll": "1d20 + mind + skills.knowledge", "damage": "as the ability says"},
+    "lightWeapons": {"text": "Light weapons add the attribute to damage only on your first hit each turn."},
+    "aim": {"apEach": 1, "max": "the weapon's aimMax", "critFromByAim": {"0": 20, "1": 19, "2": 18, "3": 17}, "appliesTo": "your next attack"},
+    "critical": {"when": "natural 20, or a d20 inside your Aim range", "alwaysHits": true, "damageDice": "rolled twice", "bodyPart": "only if you aimed", "text": "automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts."},
+    "naturalOne": {"alwaysMisses": true, "melee": "you fall prone", "ranged": "the weapon jams (2 AP to clear)", "magic": "a side effect (GM's call)", "text": "always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call)."}
+  },
+  "damage": {"maxReduction": 3, "minimum": 1, "half": "armor first, then halve", "rounding": "down", "text": "Armor cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down."},
+  "armorLimits": {"text": "Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine)."},
+  "conditions": [
+    {"id": "burning", "name": "Burning", "effect": {"damageEachRound": 1, "at": "the end of each round, starting next round"}, "ends": "when it is put out", "text": "1 damage at the end of each round, starting next round, until put out"},
+    {"id": "frozen", "name": "Frozen", "effect": {"changeZoneApExtra": 1}, "ends": "afterYourNextTurn", "text": "+1 AP to change zones"},
+    {"id": "poisoned", "name": "Poisoned", "effect": {"modifiers": [{"stat": "body", "add": -2}]}, "onEnemies": {"modifiers": [{"stat": "attack", "add": -2}]}, "ends": "afterYourNextTurn", "text": "−2 Body"},
+    {"id": "stunned", "name": "Stunned", "effect": {"nextTurnAp": -2}, "ends": "afterYourNextTurn", "text": "−2 AP next turn"},
+    {"id": "prone", "name": "Prone", "effect": {"meleeAgainstYou": "advantage"}, "ends": "when you stand up (1 AP)", "text": "melee attacks on you get Advantage, 1 AP to stand."},
+    {"id": "hidden", "name": "Hidden", "effect": {"targetable": false, "nextAttack": "advantage"}, "ends": "when you attack, make noise, or an enemy enters your zone", "text": "can't be targeted; Advantage on your next attack."}
+  ],
+  "conditionsEnd": {"text": "The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally."},
+  "zeroHp": {
+    "state": "unconscious and stable",
+    "diesWhen": ["hit while down", "damage over time while down, at the end of the next round"],
+    "text": "At 0 HP you're unconscious and stable. A hit while down kills you. So does Burning (any damage over time), at the end of the next round. Healing wakes you with that much HP."
+  },
+  "bodyParts": {
+    "die": "1d6",
+    "when": "an aimed crit",
+    "lasts": "1 turn",
+    "table": [
+      {"roll": 1, "name": "Head", "text": "Stunned: −2 AP next turn", "effect": {"conditions": ["stunned"]}},
+      {"roll": 2, "name": "Arm", "text": "Disadvantage with that arm", "effect": {"attacksWithArm": "disadvantage"}},
+      {"roll": 3, "name": "Other arm", "text": "Drops a held item", "effect": {"drops": "a held item"}},
+      {"roll": 4, "name": "Leg", "text": "+1 AP to change zones", "effect": {"changeZoneApExtra": 1}},
+      {"roll": 5, "name": "Other leg", "text": "Prone; can't change zones", "effect": {"conditions": ["prone"], "cannotChangeZones": true}},
+      {"roll": 6, "name": "Torso", "text": "+1 damage now, −2 on Body rolls", "effect": {"extraDamage": 1, "attributeRolls": {"body": -2}}}
+    ]
+  },
+  "analyze": {
+    "ap": 2,
+    "roll": "1d20 + mind + skills.awareness",
+    "difficulty": {"default": 10, "elite": 15, "boss": 15},
+    "perTargetPerRound": 1,
+    "choices": [
+      {"effect": {"nextAlly": "advantage"}, "text": "Next ally gets Advantage against it"},
+      {"effect": {"nextHitIgnoresArmor": 1}, "text": "Next hit ignores 1 armor"}
+    ],
+    "text": "On a success, learn one useful fact and pick one:"
+  },
+  "morale": {
+    "ap": {"min": 1, "max": 3},
+    "roll": "1d20 + social + the better of skills.leadership and skills.persuasion",
+    "difficulty": {"default": 10, "elite": 15, "boss": 15},
+    "choices": [
+      {"effect": {"allyNextRoll": "+1 per AP"}, "text": "Ally: +1 per AP spent, next roll"},
+      {"effect": {"enemyNextRoll": "−1 per AP"}, "text": "Enemy: −1 per AP spent, next roll"}
+    ],
+    "text": "Each character benefits from one Morale Action per round. The same ability from two heroes doesn't stack."
+  },
+  "rest": {
+    "short": {"heal": "half max HP, round down", "limit": "once between each pair of fights", "text": "about 10 safe minutes heals half your max HP (round down), once between each pair of fights."},
+    "betweenMissions": {"heal": "full", "clears": ["conditions", "injuries"], "text": "full heal, conditions and injuries clear; rebuy consumables."}
+  },
+  "heroMoment": {"uses": 1, "per": "session", "effect": "advantage", "text": "Each hero, 1/session: take Advantage before you roll."},
+  "heroCreation": {
+    "attributes": {"start": 0, "points": 2, "text": "Start at 0. +2 to one or +1 to two."},
+    "skills": {"trained": 2, "text": "Pick 2 to be Trained."},
+    "abilities": {"class": 1, "universal": 1, "text": "1 class + 1 universal ability."}
+  },
+  "advancement": {
+    "maxLevel": 5,
+    "perLevel": {"maxHp": 5, "class": 1, "universal": 1},
+    "attributeMax": 5,
+    "text": "+5 max HP, one class ability and one universal ability. A player may also swap one earlier ability for another in the same row and category. Attribute Growth can repeat, up to +5."
+  },
+  "missionPay": {"goldPerLevel": 50, "text": "A mission pays each hero about 50 G × their level."},
+  "gm": {
+    "criticalFailures": [
+      {"id": "melee", "name": "Melee", "text": "Falls prone: 1 AP to stand up"},
+      {"id": "ranged", "name": "Ranged", "text": "Jams or tangles: 2 AP to clear"},
+      {"id": "magic", "name": "Magic", "text": "An unintended side effect"},
+      {"id": "movement", "name": "Movement", "text": "Trips or falls prone"},
+      {"id": "social", "name": "Social", "text": "Offends or confuses the target"},
+      {"id": "technology", "name": "Technology", "text": "Causes a malfunction or trips an alarm"}
+    ],
+    "situations": [
+      {"id": "surprise", "name": "Surprise", "text": "If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker has Advantage on its first attack."},
+      {"id": "opposedRolls", "name": "Opposed rolls", "text": "Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty."},
+      {"id": "groupRolls", "name": "Group rolls", "text": "When the party sneaks or climbs together, everyone rolls. If at least half succeed, the whole group does."},
+      {"id": "grappling", "name": "Grappling", "text": "3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
+      {"id": "coverOrSmoke", "name": "Cover or smoke", "text": "Ranged attacks against you have Disadvantage. Full cover: can't be targeted."},
+      {"id": "trapsHazards", "name": "Traps & hazards", "text": "Minor 1d6 · Serious 2d6 · Deadly 3d6. Add 1d6 at levels 3–4, 2d6 at level 5. A good Reflex or Body roll halves it."}
+    ],
+    "traps": {
+      "damage": {"minor": "1d6", "serious": "2d6", "deadly": "3d6"},
+      "extraByLevel": {"3": "1d6", "4": "1d6", "5": "2d6"},
+      "halvedBy": "a good Reflex or Body roll"
+    },
+    "defaults": [
+      {"question": "Difficulty?", "text": "10. Easy 5, hard 15, nearly impossible 20."},
+      {"question": "Advantage?", "text": "Advantage when something clearly helps, Disadvantage when it clearly hurts. They never stack, and one of each cancels out."},
+      {"question": "Analyze or Morale vs enemies?", "text": "10, or 15 for Elites and Bosses."},
+      {"question": "Roll or no roll?", "text": "No risk: Object Interaction, no roll. Risk or doubt: Use Skill."},
+      {"question": "What if it fails?", "text": "Name the risk before the roll. A fail costs time, makes noise, breaks a tool, or succeeds with a complication. Retry only with a new approach."},
+      {"question": "Which skill?", "text": "The player describes the approach and picks one. Veto only if it clearly doesn't fit."},
+      {"question": "How long does it last?", "text": "Conditions and body part effects end after the target's next turn. Burning lasts until put out; Hidden and scene bonuses last longer (How To Play)."}
+    ]
+  },
+  "optionalRules": [
+    {"id": "groupApPool", "name": "Group AP pool", "text": "The party shares a pool of up to 6 AP. At the end of your turn, put in any unspent AP. Any hero can take from it whenever they could spend AP. One reaction per round still applies, and AP you put in no longer pays for your own reactions. Empties when combat ends."},
+    {"id": "overwatch", "name": "Overwatch", "text": "Spend 2 AP to name a trigger, like “the first enemy through the door”. When it happens, make a normal attack paid from your saved AP. It counts as your reaction."},
+    {"id": "calledShots", "name": "Called shots", "text": "+1 AP and −4 to hit. On a hit, choose the body part, no crit needed."},
+    {"id": "lastingInjuries", "name": "Lasting injuries", "text": "Dropping to 0 HP leaves an injury from the Body parts table until between missions, or until the next level-up in a campaign."}
+  ],
+  "dramaticSettings": [
+    {"id": "nightmare", "name": "Nightmare", "text": "Sanity 5. Lose 1 to horror or a fallen ally; at 0, flee the scene."},
+    {"id": "superHero", "name": "Super Hero", "text": "3 lives, full heal at 0 HP."},
+    {"id": "pulp", "name": "Pulp", "text": "Hero Moment twice per session."},
+    {"id": "grim", "name": "Grim", "text": "no short rests; potions heal half."},
+    {"id": "comedy", "name": "Comedy", "text": "at 0 HP you're flattened: pop up next round at 1 HP. A natural 1 is a cartoon mishap: Stunned, no damage."}
+  ],
+  "crazyStarts": {
+    "die": "1d6",
+    "table": [
+      {"roll": 1, "text": "Heirloom: a weapon, Special at level 3"},
+      {"roll": 2, "text": "Debt: +50 G, a collector comes later"},
+      {"roll": 3, "text": "Pet: Advantage on one roll per scene"},
+      {"roll": 4, "text": "Wanted: a bounty on you"},
+      {"roll": 5, "text": "Secret map: one hidden route"},
+      {"roll": 6, "text": "Lucky coin: 1 reroll per session"}
+    ]
+  }
+}
