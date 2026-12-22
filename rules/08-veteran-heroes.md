@@ -31,7 +31,7 @@ Already counted: Health Boost, Attribute Growth
 
 **Fast Move:** 1/turn: change zones for 1 AP
 
-☐ Smoke Bomb *gives a zone cover* · ☐ Healing Potion *heal 2d6* · ☐ Stimulant *+2 AP next turn* · **65 G**
+☐ Smoke Bomb *gives a zone cover* · ☐ Healing Potion *heal 2d6* · ☐ Stimulant *+4 AP next turn* · **65 G**
 
 **Your turn, 5 AP:** Fast Move (1) + rapier (3), keep 1 AP: Dodge a hit, or Counter Attack a miss · Two knives (4): only your first hit adds the +3
 
@@ -116,7 +116,7 @@ Special weapon, Piercing: the greatsword ignores 1 armor
 
 **Unstoppable Charge:** change zones and attack for 4 AP total
 
-☐ **Last Stand:** 1/combat, automatic: at 0 HP, take one final turn
+☐ **Last Stand:** 1/combat: at 0 HP, take a turn and stay at 1 HP
 
 ☐ **Toughness:** 1/combat: halve the damage from one hit
 

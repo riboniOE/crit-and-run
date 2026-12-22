@@ -40,11 +40,11 @@
   ],
   "otherActions": [
     {"id": "standUp", "name": "Stand up", "ap": 1, "removes": "prone", "text": "until you stand (1 AP)"},
-    {"id": "clearJam", "name": "Clear a jammed weapon", "ap": 2, "text": "the weapon jams (2 AP to clear)"},
+    {"id": "clearJam", "name": "Clear a jammed weapon", "ap": 2, "alsoReloads": true, "text": "the weapon jams (2 AP to clear and reload)"},
     {"id": "removeCondition", "name": "Remove a condition", "ap": 2, "roll": "skill", "text": "2 AP + a roll ends one on you or an Adjacent ally."},
     {"id": "firstAid", "name": "First Aid", "ap": 2, "roll": "1d20 + firstAid", "difficulty": 10, "range": "adjacent", "effect": {"downed": "wakes at 1 HP", "otherwise": {"heal": "1d4"}}, "text": "Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4."},
     {"id": "hide", "name": "Hide", "ap": 2, "roll": "1d20 + reflex + skills.stealth", "difficulty": 10, "needs": "cover or darkness, and no enemy in your zone", "gives": "hidden", "text": "Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone."},
-    {"id": "grapple", "name": "Grapple", "ap": 3, "roll": "1d20 + body + skills.grappling", "against": "defense", "text": "3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
+    {"id": "grapple", "name": "Grapple", "ap": 3, "roll": "1d20 + body + skills.grappling", "against": "defense", "needsFreeHand": false, "text": "3 AP, 1d20 + Body + Grappling vs Defense, no free hand needed. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
     {"id": "improvisedItem", "name": "Improvised item", "ap": 2, "difficulty": 10, "effect": {"damage": "1d4"}, "text": "Improvised items (oil, a broken pipe): 2 AP, vs 10, 1d4 damage or a small condition."}
   ],
   "ranges": [
@@ -74,7 +74,7 @@
     "lightWeapons": {"text": "Light weapons add the attribute to damage only on your first hit each turn."},
     "aim": {"apEach": 1, "max": "the weapon's aimMax", "critFromByAim": {"0": 20, "1": 19, "2": 18, "3": 17}, "appliesTo": "your next attack"},
     "critical": {"when": "natural 20, or a d20 inside your Aim range", "alwaysHits": true, "damageDice": "all rolled twice, extra dice from abilities too", "bodyPart": "only if you aimed", "text": "automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts."},
-    "naturalOne": {"alwaysMisses": true, "melee": "you fall prone", "ranged": "the weapon jams (2 AP to clear)", "magic": "a side effect (GM's call)", "text": "always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call)."}
+    "naturalOne": {"alwaysMisses": true, "melee": "you fall prone", "ranged": "the weapon jams (2 AP to clear and reload)", "magic": "a side effect (GM's call)", "text": "always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear and reload) · magic: a side effect (GM's call)."}
   },
   "damage": {"maxReduction": 3, "minimum": 1, "half": "armor first, then halve", "rounding": "down", "text": "Armor cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down."},
   "armorLimits": {"text": "Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine)."},
@@ -84,7 +84,7 @@
     {"id": "poisoned", "name": "Poisoned", "effect": {"modifiers": [{"stat": "body", "add": -2}]}, "onEnemies": {"modifiers": [{"stat": "attack", "add": -2}]}, "ends": "afterYourNextTurn", "text": "−2 Body"},
     {"id": "stunned", "name": "Stunned", "effect": {"nextTurnAp": -2}, "ends": "afterYourNextTurn", "text": "−2 AP next turn"},
     {"id": "prone", "name": "Prone", "effect": {"meleeAgainstYou": "advantage", "cannotChangeZones": true}, "ends": "when you stand up (1 AP)", "text": "until you stand (1 AP): no changing zones, melee on you gets Advantage"},
-    {"id": "hidden", "name": "Hidden", "effect": {"targetable": false, "nextAttack": "advantage"}, "ends": "when you attack, make noise, or an enemy enters your zone", "text": "can't be targeted; Advantage on your next attack."}
+    {"id": "hidden", "name": "Hidden", "effect": {"targetable": false, "nextAttack": "advantage"}, "ends": "when you lose the cover or darkness, an enemy enters your zone, you attack or you make noise", "text": "can't be targeted; Advantage on your next attack."}
   ],
   "conditionsEnd": {"text": "2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn."},
   "zeroHp": {
@@ -146,18 +146,18 @@
   "gm": {
     "criticalFailures": [
       {"id": "melee", "name": "Melee", "text": "Falls prone: 1 AP to stand up"},
-      {"id": "ranged", "name": "Ranged", "text": "Jams or tangles: 2 AP to clear"},
+      {"id": "ranged", "name": "Ranged", "text": "Jams or tangles: 2 AP to clear and reload"},
       {"id": "magic", "name": "Magic", "text": "An unintended side effect"},
       {"id": "movement", "name": "Movement", "text": "Trips or falls prone"},
       {"id": "social", "name": "Social", "text": "Offends or confuses the target"},
       {"id": "technology", "name": "Technology", "text": "Causes a malfunction or trips an alarm"}
     ],
     "situations": [
-      {"id": "surprise", "name": "Surprise", "text": "If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker has Advantage on its first attack."},
+      {"id": "surprise", "name": "Surprise", "text": "If one side is unaware when combat starts, it skips its first turn, reactions included. Sneaking up doesn't make you Hidden: that still takes 2 AP and a roll."},
       {"id": "opposedRolls", "name": "Opposed rolls", "text": "Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty."},
       {"id": "groupRolls", "name": "Group rolls", "text": "When the party sneaks or climbs together, everyone rolls. If at least half succeed, the whole group does."},
-      {"id": "grappling", "name": "Grappling", "text": "3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
-      {"id": "coverOrSmoke", "name": "Cover or smoke", "text": "Ranged attacks against you have Disadvantage. Full cover: can't be targeted."},
+      {"id": "grappling", "name": "Grappling", "text": "3 AP, 1d20 + Body + Grappling vs Defense, no free hand needed. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
+      {"id": "coverOrSmoke", "name": "Cover or smoke", "text": "It covers the whole zone: ranged attacks from other zones have Disadvantage. Full cover: can't be targeted."},
       {"id": "trapsHazards", "name": "Traps & hazards", "text": "Minor 1d6 · Serious 2d6 · Deadly 3d6. Add 1d6 at levels 3–4, 2d6 at level 5. A good Reflex or Body roll halves it."}
     ],
     "traps": {

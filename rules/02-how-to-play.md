@@ -92,7 +92,7 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine).
 
-**Natural 20 or inside your Aim range:** automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.
+**Natural 20 or inside your Aim range:** automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear and reload) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.
 
 **Magic:** 1d20 + Mind + Knowledge vs Defense · damage as the ability says.
 
@@ -108,7 +108,7 @@ A zone is a key area: a room, a rooftop, cover.
 
 2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn.
 
-**Hidden** can't be targeted; Advantage on your next attack. Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone. Attacking, noise or an enemy entering your zone ends it.
+**Hidden** can't be targeted; Advantage on your next attack. Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone. It ends if that changes, you attack or make noise.
 
 ## Analyze
 
@@ -163,7 +163,7 @@ Potions and healing abilities add to this.
 
 On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.
 
-**Bombs** hit the whole zone, allies too: one attack roll, one damage roll.
+**Bombs** hit everyone in the zone: one attack roll, one damage roll. A miss deals half.
 
 **Improvised items** (oil, a broken pipe): 2 AP, vs 10, 1d4 damage or a small condition.
 

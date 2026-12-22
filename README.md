@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.5.5** · **[Open the game (PDF, 10 pages)](pdf/Crit-and-Run-All-Books.pdf)** · [What changed](CHANGELOG.md)
+**Current version: v1.5.6** · **[Open the game (PDF, 10 pages)](pdf/Crit-and-Run-All-Books.pdf)** · [What changed](CHANGELOG.md)
 
 ![The ten pages of the game](pdf/preview.jpg)
 

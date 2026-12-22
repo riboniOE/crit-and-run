@@ -19,8 +19,8 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | **1** | ☐ **Shield Wall.** Allies in your zone: +1 Defense | ☐ **Backstab.** +1 damage when Hidden or an ally is in the target's zone | ☐ **Fire Bolt.** 3 AP magic attack, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **Rally.** 2 AP, 1/turn: allies at Short range get +2 on their next roll | ☐ **Field Expert.** 1/scene: +2 on Technology, Medicine or Crafting |
 | **2 +5 HP** | ☐ **Brutal Strike.** 1/combat: +1d6 damage on a hit | ☐ **Shadow Step.** 1/combat: move without causing reactions | ☐ **Telepathy.** Speak mind to mind with allies at Short range | ☐ **Inspire.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Counter Attack.** *reaction* A melee attack misses you: strike back | ☐ **Quick Hands.** Object Interaction costs 1 AP | ☐ **Healing Wave.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **Tactical Command.** 1 AP, Short range: an ally changes zones for free | ☐ **Deploy Gadget.** 2 AP, 1/combat: create a small useful device |
-| **4 +5 HP** | ☐ **Unstoppable Charge.** Change zones and attack for 4 AP total | ☐ **Evasion.** *reaction* 1/combat: avoid one attack completely | ☐ **Arcane Shield.** 2 AP, 1/combat: −2 damage per hit this combat | ☐ **Motivation.** 2 AP, 1/combat: like Rally, with Advantage instead of +2 | ☐ **Exploit Weakness.** Analyze a target: allies get +1 vs it for a round |
-| **5 +5 HP** | ☐ **Last Stand.** 1/combat, automatic: at 0 HP, take one final turn | ☐ **Master Assassin.** 1/combat: a hit you land becomes a crit | ☐ **Elemental Storm.** 3 AP, 1/session: one Fire Bolt on all foes in range | ☐ **Battlefield.** 1 AP per ally: allies at Short range get +1 AP next turn | ☐ **Master Plan.** 0 AP, 1/session: reveal a plan, gain a major advantage |
+| **4 +5 HP** | ☐ **Unstoppable Charge.** Change zones and attack for 4 AP total | ☐ **Evasion.** *reaction* 1/combat: avoid one attack completely | ☐ **Arcane Shield.** 2 AP, 1/combat: −2 damage per hit this combat | ☐ **Motivation.** 2 AP, 1/combat: an extra Rally that gives Advantage | ☐ **Exploit Weakness.** Analyze a target: allies get +1 vs it for a round |
+| **5 +5 HP** | ☐ **Last Stand.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **Master Assassin.** 1/combat: turn a hit into a crit, then double it | ☐ **Elemental Storm.** 3 AP, 1/session: one Fire Bolt on all foes in range | ☐ **Battlefield.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **Master Plan.** 0 AP, 1/session: reveal a plan, gain a major advantage |
 
 | Lvl | Universal abilities · tick one per level |  |  |  |  |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Repair Kit.** 2d6 to machines ●●
 - ☐ **Smelling Salts.** wake at 5 HP ●
 - ☐ **Smoke Bomb.** gives cover ●
-- ☐ **Stimulant.** +2 AP next turn ●●●
+- ☐ **Stimulant.** +4 AP next turn ●●●
 
 | Melee · Light 5 G · Medium 15 G · Heavy 50 G | AP | DMG | Max Aim | Type |
 |---|---|---|---|---|

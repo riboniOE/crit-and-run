@@ -38,8 +38,8 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 | **AP and weapons** | Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Spare AP pays for Aim now or reactions later. |
 | **Attack** | 1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1. |
 | **Dodge** | 1d20 + (Defense − 10), free, but only against reactions. |
-| **At 0 HP** | Ordinary enemies are out: dead, fled or down. |
-| **Initiative** | One 1d20 per kind of enemy, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them. |
+| **At 0 HP** | Out: dead, fled or down. The last enemy standing gives up at half HP, unless it's a Boss or mindless. |
+| **Initiative** | One 1d20 per kind of enemy, named or not, +2 for Elites and Bosses, heroes win ties. New ones act with their caller. |
 | **Conditions** | A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either. |
 | **Tricky moments** | The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack. |
 
@@ -50,11 +50,11 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 | **Easy** | 2 | 3 | 3 | 4 | 5 |
 | **Normal** | 3 | 4 | 4 | 5 | 6 |
 | **Hard** | 4 | 5 | 5 | 6 | 7 |
-| **Rounds** | 5 | 6 | 10 | 12 | 15 |
+| **Rounds** | 4 | 5 | 8 | 10 | 13 |
 
 **Example, 4 heroes at level 1:** Normal is 12 Threat, such as 2 Standard (6) + 6 Minions (6).
 
-**Plan your evening:** the rounds are for a Normal fight. At a minute per turn, that's about 30 minutes at level 1, an hour at level 3 and 1 hour 45 at level 5.
+**Plan your evening:** the rounds are for a Normal fight. At a minute per turn, that's about 25 minutes at level 1, 50 at level 3 and 90 at level 5.
 
 Prefer fewer, tougher enemies: they save time. Adjust for player experience, healing, terrain and the mission's goal.
 
@@ -88,7 +88,7 @@ Spread enemy attacks: if they all pick on one hero, that hero will drop.
 
 **3. One special:** a short twist, like the bestiary's. Bosses get 2 Boss traits instead.
 
-**4. Want:** what it fights for. Fleeing, bargaining and surrender are all good endings.
+**4. Want:** what it fights for. Fleeing, bargaining (Social vs 15) and surrender are good endings.
 
 ## Random encounters
 

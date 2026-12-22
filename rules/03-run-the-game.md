@@ -22,7 +22,7 @@ You set scenes, play the enemies and make the calls. When you're unsure, use the
 
 |   |   |
 |---|---|
-| **Role Play** | Talking, investigating, exploring. Nothing is urgent, so no turns or AP. |
+| **Role Play** | Talking, investigating, exploring. No turns, and abilities cost no AP. |
 | **Dungeon Crawling** | Position, time or danger matters, but no enemy is taking turns: sneaking past guards, traps, a flooding room. |
 | **Combat** | Enemies or hazards act against the heroes turn by turn. Everyone rolls Initiative. |
 
@@ -38,7 +38,7 @@ Split each scene into a few zones that matter: rooms, rooftops, cover, a console
 - **Difficult terrain:** +1 AP to change zones.
 - **Climbing or swimming:** may need a Body roll.
 - **Smoke or darkness:** may need Awareness first.
-- You may block a route or raise its cost when moving is hard.
+- Nobody gets past a hero who holds a door. You may block a route or raise its cost.
 - **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll, or a natural 20, cancels a hit, even a crit. It uses the hero's own reaction, except against reactions.
 
 Example: a tavern brawl seen from the hero (H), with the range you need for each zone.
@@ -63,7 +63,7 @@ If a Use Skill action would harm, disable or control an enemy, raise the difficu
 |   |   |
 |---|---|
 | **Melee** | Falls prone: 1 AP to stand up |
-| **Ranged** | Jams or tangles: 2 AP to clear |
+| **Ranged** | Jams or tangles: 2 AP to clear and reload |
 | **Magic** | An unintended side effect |
 | **Movement** | Trips or falls prone |
 | **Social** | Offends or confuses the target |
@@ -75,7 +75,7 @@ If a Use Skill action would harm, disable or control an enemy, raise the difficu
 
 Turns get repetitive when the only goal is to kill everything. Give each fight something else to do:
 
-Hold a door for 3 rounds · Rescue someone two zones away · Stop a ritual or a device · Escape a collapsing room · Protect a fragile NPC · Disable shields before enemies can be hurt
+Hold a door for 3 rounds (6 from level 3) · Rescue someone two zones away · Stop a ritual or a device · Escape a collapsing room · Protect a fragile NPC · Disable shields before enemies can be hurt
 
 ## Rulings that come up
 

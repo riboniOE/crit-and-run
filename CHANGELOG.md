@@ -2,6 +2,36 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.6 · 22 December 2026
+
+Fixes from six playtests of v1.5.5 (items 145–161).
+
+**Fights end when they're decided.** The last enemy standing gives up at half HP, unless it's a Boss or mindless. A Normal fight now lasts about 4, 5, 8, 10 and 13 rounds at levels 1 to 5. Most of the rounds that are gone were everybody against one enemy.
+
+**First Mission**
+
+- Grosh tells his story even at 0 HP, so the cake can still end the fight.
+- With Veteran Heroes, Grosh has two Orcs, and the last thief gives up like in the normal game.
+
+**Balance**
+
+- Battlefield gives +1 AP to one ally, once per turn. It was by far the strongest ability.
+- Master Assassin doubles the crit, and Last Stand leaves you at 1 HP.
+- A Stimulant gives +4 AP.
+- A bomb that misses still deals half damage.
+
+**Clearer rules**
+
+- Cover works for the whole zone, against ranged attacks from other zones.
+- Hidden ends when you lose your cover or the darkness. Sneaking up on enemies doesn't make you Hidden.
+- Clearing a jammed weapon also reloads it, and a grapple needs no free hand.
+- Nobody gets past a hero who holds a door. From level 3, the goal is to hold it for 6 rounds.
+- Bargaining with enemies is Social vs 15.
+- In Role Play, abilities cost no AP.
+- Motivation is an extra Rally, so a Leader can use both in one turn.
+- Goblins don't set off Reach. Enemies of the same kind roll Initiative together, also when one of them has a name.
+- A level 4 start gets the same extra gear as a level 3 start.
+
 ## v1.5.5 · 22 December 2026
 
 Fixes from the third round of AI playtests (items 134–144). Together they keep fights as hard as before.

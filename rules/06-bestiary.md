@@ -12,7 +12,7 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template c
 |---|---|---|---|
 | **Beasts** |  |  |  |
 | **Giant rat** | Minion · 1 | Bite · Light | Swarm: +1 to hit for each other rat on the same target |
-| **Giant bat** | Minion · 1 | Bite · Light | Flies over difficult terrain. Hidden in darkness until it attacks |
+| **Giant bat** | Minion · 1 | Bite · Light | Flies over difficult terrain. Hidden until it attacks, but only in darkness |
 | **Wolf** | Weak · 2 | Bite · Light | Pack: a hit knocks the target prone if another wolf is in the zone |
 | **Giant spider** | Standard · 3 | Bite · Light | Hit: Poisoned. 1/combat, web: a target can't change zones next turn |
 | **Boar** | Standard · 3 | Tusks · Medium | Charge: changing zones and attacking costs 1 AP less |
@@ -34,7 +34,7 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template c
 | **Ghost** | Standard · 3 | Touch · Light | Normal weapons deal half damage; magic and blessed ones deal full. A Holy symbol blesses a weapon for the scene (2 AP). Ending its haunting banishes it. Moves through walls |
 | **Wraith** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
 | **Monsters** |  |  |  |
-| **Goblin** | Minion · 1 | Dagger · Light | Moves without causing reactions |
+| **Goblin** | Minion · 1 | Dagger · Light | Moves without causing reactions (or Reach) |
 | **Goblin shaman** | Weak · 2 | Staff · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Orc warrior** | Standard · 3 | Greataxe · Heavy | Below half HP: +1d4 damage |
 | **Harpy** | Standard · 3 | Talons · Light | Flies. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |

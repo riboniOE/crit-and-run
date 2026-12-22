@@ -55,9 +55,9 @@ Fountain heroes, cart (cover) · → · Gift table Grosh, Orc, goblins · → ·
 
 **Cake is a weapon:** throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.
 
-**How they fight:** all attack the closest hero, but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each.
+**How they fight:** all attack the closest hero (roll if there are several), but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each.
 
-**They want gifts, not blood.** Goblins on their own give up. The last thief gives up at half HP. If a hero asks Grosh why, he tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.
+**They want gifts, not blood.** Goblins on their own give up. The last thief gives up at half HP. If asked why, even at 0 HP, Grosh tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.
 
 | Heroes | Easy · first time | Normal |
 |---|---|---|
@@ -69,7 +69,7 @@ Fountain heroes, cart (cover) · → · Gift table Grosh, Orc, goblins · → ·
 |---|---|---|---|---|---|---|
 | **Grosh, Orc** | 20 | 11 | +4 | 1d6 | 5 | Greataxe, 3 AP, Aim 1. Below half HP: +1d4 damage |
 | **Archer** | 20 | 11 | +4 | 1d6 | 5 | Bow, 3 AP, Medium range, Aim 2. 1/combat: Aim for free |
-| **Goblin** | 6 | 10 | +2 | 1d4 | 3 | Dagger, 2 AP, Aim 1. Moves without causing reactions |
+| **Goblin** | 6 | 10 | +2 | 1d4 | 3 | Dagger, 2 AP, Aim 1. Moves without causing reactions (or Reach) |
 
 **HP now** · Grosh · 20 · Orc · 20 · Archer · 20 · Goblins · 6
 
@@ -90,4 +90,4 @@ Fountain heroes, cart (cover) · → · Gift table Grosh, Orc, goblins · → ·
 
 If Grosh took the deal, he owes the heroes a favor.
 
-**With Veteran Heroes:** roll vs 15 instead of 10, use the enemy HP for their level, and nobody gives up. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.
+**With Veteran Heroes:** roll vs 15 instead of 10, and use the enemy HP for their level. Grosh is a Minotaur (Bestiary), with two Orcs and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.

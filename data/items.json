@@ -47,7 +47,7 @@
     "targets": "you, an Adjacent ally, or thrown up to Short range",
     "againstEnemy": "ranged",
     "text": "On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.",
-    "bombs": {"text": "Bombs hit the whole zone, allies too: one attack roll, one damage roll."},
+    "bombs": {"onMiss": "half damage, no condition", "text": "Bombs hit everyone in the zone: one attack roll, one damage roll. A miss deals half."},
     "duration": {"text": "Duration: a bonus lasts one roll this scene; zone effects last the scene."}
   },
   "consumables": [
@@ -70,7 +70,7 @@
     {"id": "repairKit", "name": "Repair Kit", "grade": "regular", "text": "2d6 to machines", "effect": {"heal": "2d6", "on": "machines"}},
     {"id": "smellingSalts", "name": "Smelling Salts", "grade": "minor", "text": "wake at 5 HP", "effect": {"downed": "wakes at 5 HP"}},
     {"id": "smokeBomb", "name": "Smoke Bomb", "grade": "minor", "text": "gives cover", "effect": {"cover": true, "area": "zone"}},
-    {"id": "stimulant", "name": "Stimulant", "grade": "greater", "text": "+2 AP next turn", "effect": {"nextTurnAp": 2}}
+    {"id": "stimulant", "name": "Stimulant", "grade": "greater", "text": "+4 AP next turn", "effect": {"nextTurnAp": 4}}
   ],
   "utility": [
     {"id": "alchemyKit", "name": "Alchemy kit", "cost": 0.5},

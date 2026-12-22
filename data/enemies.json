@@ -11,18 +11,18 @@
     {"id": "apAndWeapons", "name": "AP and weapons", "text": "Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Spare AP pays for Aim now or reactions later."},
     {"id": "attack", "name": "Attack", "text": "1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1."},
     {"id": "dodge", "name": "Dodge", "text": "1d20 + (Defense − 10), free, but only against reactions."},
-    {"id": "at0Hp", "name": "At 0 HP", "text": "Ordinary enemies are out: dead, fled or down."},
-    {"id": "initiative", "name": "Initiative", "text": "One 1d20 per kind of enemy, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them."},
+    {"id": "at0Hp", "name": "At 0 HP", "text": "Out: dead, fled or down. The last enemy standing gives up at half HP, unless it's a Boss or mindless.", "lastEnemy": {"givesUpAt": "half max HP", "except": ["boss", "mindless"]}},
+    {"id": "initiative", "name": "Initiative", "text": "One 1d20 per kind of enemy, named or not, +2 for Elites and Bosses, heroes win ties. New ones act with their caller."},
     {"id": "conditions", "name": "Conditions", "text": "A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either."},
     {"id": "trickyMoments", "name": "Tricky moments", "text": "The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack."}
   ],
   "aim": {"apEach": 1, "maxByWeaponType": {"light": 3, "medium": 2, "heavy": 1}, "text": "Max Aim per attack: Light 3, Medium 2, Heavy 1."},
   "threatPerHero": [
-    {"heroLevel": 1, "easy": 2, "normal": 3, "hard": 4, "rounds": 5},
-    {"heroLevel": 2, "easy": 3, "normal": 4, "hard": 5, "rounds": 6},
-    {"heroLevel": 3, "easy": 3, "normal": 4, "hard": 5, "rounds": 10},
-    {"heroLevel": 4, "easy": 4, "normal": 5, "hard": 6, "rounds": 12},
-    {"heroLevel": 5, "easy": 5, "normal": 6, "hard": 7, "rounds": 15}
+    {"heroLevel": 1, "easy": 2, "normal": 3, "hard": 4, "rounds": 4},
+    {"heroLevel": 2, "easy": 3, "normal": 4, "hard": 5, "rounds": 5},
+    {"heroLevel": 3, "easy": 3, "normal": 4, "hard": 5, "rounds": 8},
+    {"heroLevel": 4, "easy": 4, "normal": 5, "hard": 6, "rounds": 10},
+    {"heroLevel": 5, "easy": 5, "normal": 6, "hard": 7, "rounds": 13}
   ],
   "bossTraits": [
     {"id": "secondPhase", "name": "Second phase", "text": "Once, the first time it drops to half HP: heal 3d6, change tactics, extra turn (AP refilled) at the end of the round", "limit": {"uses": 1, "per": "fight"}, "when": "it first drops to half HP", "effect": {"heal": "3d6", "extraTurn": true}},
@@ -33,7 +33,7 @@
   ],
   "bestiary": [
     {"id": "giantRat", "name": "Giant rat", "group": "beasts", "tier": "minion", "threat": 1, "weapon": "Bite", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Swarm: +1 to hit for each other rat on the same target"},
-    {"id": "giantBat", "name": "Giant bat", "group": "beasts", "tier": "minion", "threat": 1, "weapon": "Bite", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Flies over difficult terrain. Hidden in darkness until it attacks"},
+    {"id": "giantBat", "name": "Giant bat", "group": "beasts", "tier": "minion", "threat": 1, "weapon": "Bite", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Flies over difficult terrain. Hidden until it attacks, but only in darkness"},
     {"id": "wolf", "name": "Wolf", "group": "beasts", "tier": "weak", "threat": 2, "weapon": "Bite", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Pack: a hit knocks the target prone if another wolf is in the zone", "onHit": {"conditions": ["prone"], "when": "another wolf is in the zone"}},
     {"id": "giantSpider", "name": "Giant spider", "group": "beasts", "tier": "standard", "threat": 3, "weapon": "Bite", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Hit: Poisoned. 1/combat, web: a target can't change zones next turn", "onHit": {"conditions": ["poisoned"]}},
     {"id": "boar", "name": "Boar", "group": "beasts", "tier": "standard", "threat": 3, "weapon": "Tusks", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "Charge: changing zones and attacking costs 1 AP less"},
@@ -52,7 +52,7 @@
     {"id": "ghoul", "name": "Ghoul", "group": "undead", "tier": "standard", "threat": 3, "weapon": "Claws", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Hit: the target gets −1 AP next turn", "onHit": {"nextTurnAp": -1}},
     {"id": "ghost", "name": "Ghost", "group": "undead", "tier": "standard", "threat": 3, "weapon": "Touch", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Normal weapons deal half damage; magic and blessed ones deal full. A Holy symbol blesses a weapon for the scene (2 AP). Ending its haunting banishes it. Moves through walls", "normalWeaponsDeal": "half"},
     {"id": "wraith", "name": "Wraith", "group": "undead", "tier": "elite", "threat": 8, "weapon": "Touch", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "Half damage from normal weapons. Heals half the damage it deals", "normalWeaponsDeal": "half", "healsFromDamage": "half"},
-    {"id": "goblin", "name": "Goblin", "group": "monsters", "tier": "minion", "threat": 1, "weapon": "Dagger", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Moves without causing reactions", "provokesReactions": false},
+    {"id": "goblin", "name": "Goblin", "group": "monsters", "tier": "minion", "threat": 1, "weapon": "Dagger", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Moves without causing reactions (or Reach)", "provokesReactions": false},
     {"id": "goblinShaman", "name": "Goblin shaman", "group": "monsters", "tier": "weak", "threat": 2, "weapon": "Staff", "weaponType": "medium", "attackAp": 3, "tags": [], "text": "1/combat, 2 AP: an ally heals 2d6"},
     {"id": "orcWarrior", "name": "Orc warrior", "group": "monsters", "tier": "standard", "threat": 3, "weapon": "Greataxe", "weaponType": "heavy", "attackAp": 3, "tags": [], "text": "Below half HP: +1d4 damage"},
     {"id": "harpy", "name": "Harpy", "group": "monsters", "tier": "standard", "threat": 3, "weapon": "Talons", "weaponType": "light", "attackAp": 2, "tags": [], "text": "Flies. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight"},

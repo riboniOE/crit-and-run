@@ -49,7 +49,7 @@ def page(title,head,body,flag='Medieval'):
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.5</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.6</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
 <p style="{SG}; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Compendium Handbook ·</b>&nbsp;{title}</p>
 </header>
 
@@ -78,11 +78,11 @@ sg=lambda n: f'+{n}' if n>0 else ('0' if n==0 else f'−{-n}')
 AB={'Shield Wall':'allies in your zone get +1 Defense','Backstab':'+1 damage when Hidden or an ally is in the target\'s zone','Fire Bolt':'your magic attack, in the table','Rally':'2 AP, 1/turn: allies at Short range get +2 on their next roll',
  'Field Expert':'1/scene: +2 on Technology, Medicine or Crafting','Brutal Strike':'1/combat: +1d6 damage on a hit','Shadow Step':'1/combat: move without causing reactions','Telepathy':'speak mind to mind with allies at Short range',
  'Quick Fix':'2 AP, Adjacent: repair or heal 1d4 (1/target/scene)','Counter Attack':'reaction: a melee attack misses you, strike back','Healing Wave':'2 AP, Adjacent: 2 HP to you or an ally, 1/round per party','Tactical Command':'1 AP, Short range: an ally changes zones for free',
- 'Unstoppable Charge':'change zones and attack for 4 AP total','Last Stand':'1/combat, automatic: at 0 HP, take one final turn','Arcane Shield':'2 AP, 1/combat: −2 damage per hit this combat','Elemental Storm':'3 AP, 1/session: one Fire Bolt on all foes in range',
+ 'Unstoppable Charge':'change zones and attack for 4 AP total','Last Stand':'1/combat: at 0 HP, take a turn and stay at 1 HP','Arcane Shield':'2 AP, 1/combat: −2 damage per hit this combat','Elemental Storm':'3 AP, 1/session: one Fire Bolt on all foes in range',
  'Fast Move':'1/turn: change zones for 1 AP','Toughness':'1/combat: halve the damage from one hit','Sharp Mind':'+2 on Awareness rolls'}
 LIMIT={'Field Expert','Brutal Strike','Shadow Step','Last Stand','Arcane Shield','Elemental Storm','Toughness'}
 COUNTED={'Health Boost':None,'Attribute Growth':None,'Skill Training':None,'Weapon Master':None}
-CT={'Minor Potion':'heal 1d6','Healing Potion':'heal 2d6','Greater Potion':'heal 3d6','Flash Bomb':'zone: −2 AP, 1 turn','Ice Bomb':'zone: 2d4 + Frozen','Fire Bomb':'zone: 3d6 + Burning','Focus Tonic':'+2 Mind, one roll','Courage Drink':'+2 Social, one roll','Smoke Bomb':'gives a zone cover','Smelling Salts':'wake an ally at 5 HP','Stimulant':'+2 AP next turn'}
+CT={'Minor Potion':'heal 1d6','Healing Potion':'heal 2d6','Greater Potion':'heal 3d6','Flash Bomb':'zone: −2 AP, 1 turn','Ice Bomb':'zone: 2d4 + Frozen','Fire Bomb':'zone: 3d6 + Burning','Focus Tonic':'+2 Mind, one roll','Courage Drink':'+2 Social, one roll','Smoke Bomb':'gives a zone cover','Smelling Salts':'wake an ally at 5 HP','Stimulant':'+4 AP next turn'}
 HINT={'Force':'break, lift, hold','Athletics':'climb, jump, swim','Stealth':'hide, sneak','Knowledge':'magic, legends','Awareness':'spot, Analyze','Leadership':'orders, Morale','Technology':'machines','Medicine':'First Aid','Survival':'tracks, weather'}
 TURN={'Brunna':'Aim (1) + sword (3), keep 1 AP to Dodge · Aim twice (2) + sword (3) · Change zones (2) + sword (3)',
  'Nix':'Two knives (4), keep 1 AP to Dodge · Hide (2) + Aim (1) + knife (2): from hiding, Advantage and +1 damage',
@@ -217,8 +217,8 @@ def mission():
 <div style="display: flex; gap: 4px">{ZB("Fountain","heroes, cart (cover)",True,1.6)}{ARR}{ZB("Gift table","Grosh, Orc, goblins",False,1.6)}{ARR}{ZB("Balcony","archer",False,.8)}</div>
 <p><b>Surprise:</b> if the Baroness isn't honking, the party can sneak up. Everyone rolls Reflex + Stealth vs 10; if at least half succeed, the thieves skip their first turn.</p>
 <p><b>Cake is a weapon:</b> throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.</p>
-<p><b>How they fight:</b> all attack the closest hero, but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each.</p>
-<p><b>They want gifts, not blood.</b> Goblins on their own give up. The last thief gives up at half HP. If a hero asks Grosh why, he tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.</p>
+<p><b>How they fight:</b> all attack the closest hero (roll if there are several), but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each.</p>
+<p><b>They want gifts, not blood.</b> Goblins on their own give up. The last thief gives up at half HP. If asked why, even at 0 HP, Grosh tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <table class="t lv sk">
@@ -234,7 +234,7 @@ def mission():
 <tbody>
 <tr><th scope="row">Grosh, Orc</th><td>20</td><td>11</td><td>+4</td><td>1d6</td><td>5</td><td>Greataxe, 3 AP, Aim 1. Below half HP: +1d4 damage</td></tr>
 <tr><th scope="row">Archer</th><td>20</td><td>11</td><td>+4</td><td>1d6</td><td>5</td><td>Bow, 3 AP, Medium range, Aim 2. 1/combat: Aim for free</td></tr>
-<tr><th scope="row">Goblin</th><td>6</td><td>10</td><td>+2</td><td>1d4</td><td>3</td><td>Dagger, 2 AP, Aim 1. Moves without causing reactions</td></tr>
+<tr><th scope="row">Goblin</th><td>6</td><td>10</td><td>+2</td><td>1d4</td><td>3</td><td>Dagger, 2 AP, Aim 1. Moves without causing reactions (or Reach)</td></tr>
 </tbody>
 </table>
 </div>
@@ -256,7 +256,7 @@ def mission():
 <p>50 G for each hero if the cake or the gifts made it.</p>
 <p>If Grosh took the deal, he owes the heroes a favor.</p>
 </div>
-<p style="grid-column: 1 / -1; background: #E8F1FF; border-radius: 3px; padding: 5px 10px"><b>With Veteran Heroes:</b> roll vs 15 instead of 10, use the enemy HP for their level, and nobody gives up. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.</p>
+<p style="grid-column: 1 / -1; background: #E8F1FF; border-radius: 3px; padding: 5px 10px"><b>With Veteran Heroes:</b> roll vs 15 instead of 10, and use the enemy HP for their level. Grosh is a Minotaur (Bestiary), with two Orcs and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.</p>
 </div>
 </section>'''
     head=band('GM ONLY','Level 1 · 3–5 heroes · three short scenes, one for each mode. Give every player a Starter Hero, keep How To Play on the table, and read the blue boxes aloud.')

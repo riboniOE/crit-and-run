@@ -1,4 +1,4 @@
-// Crit & Run fight simulator, for the v1.5.5 rules. Every number comes from the printed pages.
+// Crit & Run fight simulator, for the v1.5.6 rules. Every number comes from the printed pages.
 #include <functional>
 #include <cmath>
 #include <cstdio>
@@ -43,7 +43,7 @@ struct U{
   bool blessed;bool used1,used2,used3,phase;int bonusAP;int nextRoll;int jam;bool loaded;
   int potions;int minor;int fixUsed;bool toughUsed,brutalUsed,evasUsed,assUsed,lastUsed,arcOn,arcUsed,stormUsed;Hero*h;int extraReact;bool hidden;int attr;int nAtk;int burnAge;int downAge;bool fiery;bool inspUsed,rushUsed,windUsed,precUsed,ironUsed,heroUsed,fieldUsed,stepUsed;int exposed;bool fireHit;int shout;bool batHid;int relent;bool held;bool hHid;bool venom,pushy,coward,leader,mover;int quickOnce;bool advNext;
 };
-struct Opt{bool standFirst=false,dodge20=false,flashStun=false,allDice=false,cover0=false;int reloadAP=2,swD=4,rallyN=1;int cmdR=9;int hwR=0;int called=0;int sw=0;bool hwOnce=false;int lairEvery=1;int lairDie=6;int dragArm=3;int dragHP=0;int adv=0;int perLvl=0;int L=1;int hb1=3,hb4=5;bool useRow=false;int row[6]={3,6,10,14,20,30};int refr=0;int potN=1,potD=6,minN=1,minD=4,grN=1,grD=8;int potAt=4;int qfN=1;int inspN=1;int swN=1;int aidN=1;int hw=2;int shamN=1;int phN=1;int bombN=1;int wmDmg=0;int brN=1;int prec=2;int trollH=2;int base=10;int phHalf=0;int dist=1;int foeTarget=0;/*0 random 1 lowest hp*/bool foeAim=false;bool stackWall=false;bool symbol=true;int burnMode=0;/*0 printed: conditions end after next turn, lair before burn;1 burn first*/bool downTargeted=false;bool noPotion=false;bool noFirstAid=false;bool healerOnly=true;int maxR=40;bool heavyFix=false;int cover=0;bool lightOnce=false;int slowAdd=0;int smallMove=2;bool ghostHalf=false;int dodge=0;int bomb=0;/*1 one target 2 whole zone*/bool kite=false;bool burnFix=false;bool putRoll=false;bool downGrace=false;bool foeDodge=false;bool bombBurn=false;bool wallAll=false;int aidSpare=0;int surprise=0;bool specials=false;int swarm=1;int swarmCap=99;bool guardOnce=false;int guardMax=99;int assn=0;int wraith=0;bool dodgeCrit=false;bool heroReach=false;int tough=0;bool cmd=false;bool pool=false;int insp=0;int inspDie=6;int qr=2;int bandit=0;bool noPush=false;bool gobSwarm=false;int endRule=0;double hpMul=1;double dmgMul=1;int waveAt=0;int waveHeal=0;bool waveRefresh=false;bool lull=true;int foeDmgCut=0;int heroHP=0;int foeDmgAdd=0;int focus=0;int capHP=0;int capTough=0;int bolasMode=0;int hide=0;int found=0;bool groshGrudge=false;int expl=1;bool smart=false;int halfUp=0;int twist=0;int twistN=0;bool spread=false;int maxZ=99;};
+struct Opt{bool lastQuits=true,bombHalf=true,standFirst=false,dodge20=false,flashStun=false,allDice=false,cover0=false;int reloadAP=2,swD=4,rallyN=1;int cmdR=9;int hwR=0;int called=0;int sw=0;bool hwOnce=false;int lairEvery=1;int lairDie=6;int dragArm=3;int dragHP=0;int adv=0;int perLvl=0;int L=1;int hb1=3,hb4=5;bool useRow=false;int row[6]={3,6,10,14,20,30};int refr=0;int potN=1,potD=6,minN=1,minD=4,grN=1,grD=8;int potAt=4;int qfN=1;int inspN=1;int swN=1;int aidN=1;int hw=2;int shamN=1;int phN=1;int bombN=1;int wmDmg=0;int brN=1;int prec=2;int trollH=2;int base=10;int phHalf=0;int dist=1;int foeTarget=0;/*0 random 1 lowest hp*/bool foeAim=false;bool stackWall=false;bool symbol=true;int burnMode=0;/*0 printed: conditions end after next turn, lair before burn;1 burn first*/bool downTargeted=false;bool noPotion=false;bool noFirstAid=false;bool healerOnly=true;int maxR=40;bool heavyFix=false;int cover=0;bool lightOnce=false;int slowAdd=0;int smallMove=2;bool ghostHalf=false;int dodge=0;int bomb=0;/*1 one target 2 whole zone*/bool kite=false;bool burnFix=false;bool putRoll=false;bool downGrace=false;bool foeDodge=false;bool bombBurn=false;bool wallAll=false;int aidSpare=0;int surprise=0;bool specials=false;int swarm=1;int swarmCap=99;bool guardOnce=false;int guardMax=99;int assn=0;int wraith=0;bool dodgeCrit=false;bool heroReach=false;int tough=0;bool cmd=false;bool pool=false;int insp=0;int inspDie=6;int qr=2;int bandit=0;bool noPush=false;bool gobSwarm=false;int endRule=0;double hpMul=1;double dmgMul=1;int waveAt=0;int waveHeal=0;bool waveRefresh=false;bool lull=true;int foeDmgCut=0;int heroHP=0;int foeDmgAdd=0;int focus=0;int capHP=0;int capTough=0;int bolasMode=0;int hide=0;int found=0;bool groshGrudge=false;int expl=1;bool smart=false;int halfUp=0;int twist=0;int twistN=0;bool spread=false;int maxZ=99;};
 struct Res{long n=0,win=0,tpk=0,deaths=0,downs=0,fightsDown=0,rounds=0,timeouts=0;double hpLeft=0;long pot=0,rolls=0,turns=0,burnDeaths=0,noTurn=0,noFoe=0,one=0,two=0;};
 static Opt O;static int curR=0;static long R0=0;static vector<vector<struct U>> WV;static size_t wi=0;static int gPool=0;static int ratOn[64];static vector<U> V;static long gRolls,gPot,gBurnDeaths;static int gDowns;static long gAid=0;
 
@@ -89,7 +89,7 @@ static void hurt(U&t,int dmg,bool crit,bool fire,bool dot,U*src){
   } else if(t.hp<=0)drop(t,dot);
 }
 static void drop(U&t,bool dot){
-  if(t.h->lastStand&&!t.lastUsed&&!lastFlag){t.lastUsed=true;t.hp=1;lastFlag=true;doTurnHero(t,true);lastFlag=false;t.hp=0;}
+  if(t.h->lastStand&&!t.lastUsed&&!lastFlag){t.lastUsed=true;t.hp=1;lastFlag=true;doTurnHero(t,true);lastFlag=false;t.hp=1;return;}
   if(t.h->ironHealth&&!t.ironUsed){t.ironUsed=true;t.hp=max(1,t.mx/2);return;}
   t.hp=0;t.down=true;t.downAge=curR;t.prone=true;gDowns++;}
 static int armorOf(const U&t,const U*src){int a=t.arm;if(t.arcOn)a+=2;if(a>3)a=3;if(src&&src->ign1&&a>0)a--;return a;}
@@ -117,8 +117,8 @@ static bool strike(U&a,U&t,int aimN,bool reaction){ // returns hit
     if(!t.hero&&t.sp==KNIGHT&&a.range==0&&!a.magic&&t.ap>=1&&t.react&&t.acted&&!reaction&&t.in){t.ap--;t.react=false;strike(t,a,0,true);} return false;}
   if(t.hero&&t.h->evasion&&!t.evasUsed&&t.react&&t.ap>=1&&t.acted&&!t.down&&(crit||t.hp<=6)){t.evasUsed=true;t.react=false;t.ap--;return false;}
   int assX=0;if(!a.hero&&a.sp==ASSN&&!a.used1){a.used1=true;if(O.assn==4||O.assn==6)assX=d(4);else if(O.assn!=2&&O.assn!=5&&O.assn!=9)crit=true;}
-  if(a.hero&&a.h->assassin&&!a.assUsed){a.assUsed=true;crit=true;}
-  a.nAtk++;int dm=dice(crit?2:1,a.ds)+a.db+assX;if(O.lightOnce&&a.hero&&a.wap==2&&a.nAtk>1)dm-=a.attr; if(a.pois&&a.hero&&!a.reflexW&&!a.magic)dm-=2;
+  bool twice=false;if(a.hero&&a.h->assassin&&!a.assUsed){a.assUsed=true;crit=true;twice=true;}
+  a.nAtk++;int dm=dice(crit?2:1,a.ds)+a.db+assX;if(O.lightOnce&&a.hero&&a.wap==2&&a.nAtk>1)dm-=a.attr;if(twice)dm*=2; if(a.pois&&a.hero&&!a.reflexW&&!a.magic)dm-=2;
   if(a.hero&&a.h->backstab){bool f=false;for(auto&o:V)if(&o!=&a&&o.hero&&o.in&&!o.down&&o.zone==t.zone)f=true;if(f)dm++;}
   if(a.hero&&a.h->brutal&&!a.brutalUsed&&t.hp>dm-armorOf(t,&a)){a.brutalUsed=true;dm+=dice(O.brN*(O.allDice&&crit?2:1),6);}
   if(a.hero&&a.h->precision&&!a.precUsed&&t.hp>dm-armorOf(t,&a)){a.precUsed=true;dm+=O.prec;}
@@ -137,7 +137,8 @@ static bool strike(U&a,U&t,int aimN,bool reaction){ // returns hit
       if(a.sp==SPIDER||a.venom)t.pois=2;if(a.pushy&&!O.noPush&&t.zone==a.zone)t.zone-=1;if(O.specials&&!O.noPush&&a.sp==BEAR&&a.nAtk==1&&t.zone==a.zone)t.zone-=1; if(a.sp==OGRE)t.prone=true; if(a.sp==GHOUL)t.ghoul=max(t.ghoul,1); if(a.sp==SNAKE)t.grap=2;}
   }
   return true;}
-static bool anyFoe(){if(O.endRule==6){int n=0,g=0;U*l=nullptr;for(auto&u:V)if(!u.hero&&u.in){n++;if(u.sp==GOB)g++;else l=&u;}return n>g&&!(n==1&&l->hp*2<=l->mx);}
+static bool mindless(int sp){return sp==SKEL||sp==ZOMB;}
+static bool anyFoe(){if(O.endRule==0&&O.lastQuits){int n=0;U*l=nullptr;for(auto&u:V)if(!u.hero&&u.in){n++;l=&u;}return n>0&&!(n==1&&l->tier<5&&!mindless(l->sp)&&l->hp*2<=l->mx);}if(O.endRule==6){int n=0,g=0;U*l=nullptr;for(auto&u:V)if(!u.hero&&u.in){n++;if(u.sp==GOB)g++;else l=&u;}return n>g&&!(n==1&&l->hp*2<=l->mx);}
   if(O.endRule==1){for(auto&u:V)if(!u.hero)return u.in;return false;}
   if(O.endRule==4){int n=0,k=0;for(auto&u:V)if(!u.hero){n++;if(!u.in)k++;}return k*2<n;}
   for(auto&u:V)if(!u.hero&&u.in&&(O.endRule==0||(O.endRule==2&&u.sp==ORC)||(O.endRule==3&&u.sp!=GOB)))return true;return false;}
@@ -166,7 +167,8 @@ static void doTurnHero(U&u,bool last){
   if(!last&&h.quickRec1&&!u.quickOnce&&u.hp<=u.mx-O.qr){u.quickOnce=1;u.hp=min(u.mx,u.hp+O.qr);}
   if(!last&&h.secondWind&&!u.windUsed&&u.hp<=u.mx-O.swN*O.swD*3/4){u.windUsed=true;u.hp=min(u.mx,u.hp+dice(O.swN,O.swD));}
   u.acted=true;int keep=0;u.nAtk=0;
-  if(u.jam&&u.ap>=2){u.ap-=2;u.jam=0;}
+  if(!last&&h.battlefield&&u.ap>=1){U*b=nullptr;for(auto&o:V)if(o.hero&&o.in&&!o.down&&&o!=&u&&abs(o.zone-u.zone)<=1&&o.bonusAP==0&&(!b||(o.wap==3)>(b->wap==3)||((o.wap==3)==(b->wap==3)&&o.ds+2*o.db>b->ds+2*b->db)))b=&o;if(b){b->bonusAP=1;u.ap--;}}
+  if(u.jam&&u.ap>=2){u.ap-=2;u.jam=0;u.loaded=true;}
   // help the fallen
   if(!last){
     for(auto&o:V){if(!o.hero||!o.down||o.dead||o.zone!=u.zone||&o==&u)continue;
@@ -191,9 +193,8 @@ static void doTurnHero(U&u,bool last){
   static long hwKey=-1;if(h.healWave&&u.ap>=5&&!(O.hwOnce&&hwKey==R0*1000+curR)){U*w=nullptr;for(auto&o:V)if(o.hero&&o.in&&abs(o.zone-u.zone)<=O.hwR&&(o.down||o.hp<=o.mx-O.hw)&&(!w||o.hp<w->hp))w=&o;if(w){u.ap-=2;if(w->down)w->down=false;w->hp=min(w->mx,w->hp+O.hw);hwKey=R0*1000+curR;}}
   if(h.exploit&&u.ap>=5&&!last){U*w=nullptr;for(auto&t:V)if(!t.hero&&t.in&&!t.hidden&&!t.batHid&&(!w||t.hp>w->hp))w=&t;if(w&&w->hp>=8){gRolls++;u.ap-=2;if(d(20)+h.mind>=10)w->exposed=2;}}
   if(h.counter||(O.dodge==2&&h.dodgeSk>0)||(O.smart&&h.evasion&&!u.evasUsed))keep=1;
-  if(O.smart&&h.battlefield){int k=0;for(auto&o:V)if(o.hero&&o.in&&!o.down&&&o!=&u&&abs(o.zone-u.zone)<=1&&o.bonusAP==0)k++;keep=min(k,2);}
   if(O.bomb&&h.bombs>0&&!u.used3&&!last&&u.ap>=2){int bz=-99,bc=0;for(int z=u.zone-1;z<=u.zone+1;z++){int c=0;bool ally=false;for(auto&t:V){if(t.zone!=z||!t.in)continue;if(t.hero&&!t.dead)ally=true;else if(!t.hero&&!t.hidden)c++;}if(!ally&&c>bc){bc=c;bz=z;}}
-    if(bc>=(O.bomb==2?2:1)){u.used3=true;u.ap-=2;gRolls++;int ro=d(20);int left=O.bomb==1?1:99;for(size_t i=0;i<V.size();i++){U&t=V[i];if(t.hero||!t.in||t.hidden||t.zone!=bz||left<=0)continue;left--;if(ro!=1&&(ro==20||ro+u.atk>=t.def+auraDef(t))){if(h.bombs==3){if(O.flashStun)t.stun=1;else t.ghoul=1;continue;}int dm=dice(O.bombN,h.bombs==2?6:4);dm=max(1,dm-min(3,t.arm));bool fire=h.bombs==2;if(!fire)t.froz=2;else if(O.bombBurn&&!t.burn){t.burn=1;t.burnAge=curR;}hurt(t,dm,false,fire,false,&u);}}}}
+    if(bc>=(O.bomb==2?2:1)){u.used3=true;u.ap-=2;gRolls++;int ro=d(20);int left=O.bomb==1?1:99;for(size_t i=0;i<V.size();i++){U&t=V[i];if(t.hero||!t.in||t.hidden||t.zone!=bz||left<=0)continue;left--;if(O.bombHalf&&h.bombs!=3&&!(ro!=1&&(ro==20||ro+u.atk>=t.def+auraDef(t)))){hurt(t,max(1,max(1,dice(O.bombN,h.bombs==2?6:4)-min(3,t.arm))/2),false,h.bombs==2,false,&u);continue;}if(ro!=1&&(ro==20||ro+u.atk>=t.def+auraDef(t))){if(h.bombs==3){if(O.flashStun)t.stun=1;else t.ghoul=1;continue;}int dm=dice(O.bombN,h.bombs==2?6:4);dm=max(1,dm-min(3,t.arm));bool fire=h.bombs==2;if(!fire)t.froz=2;else if(O.bombBurn&&!t.burn){t.burn=1;t.burnAge=curR;}hurt(t,dm,false,fire,false,&u);}}}}
   if(O.kite&&u.range>=2&&!last){int nd=99,nz=0;for(auto&t:V)if(!t.hero&&t.in&&!t.hidden){int dz=abs(t.zone-u.zone);if(dz<nd){nd=dz;nz=t.zone;}}if(nd<=1&&u.ap>=2+u.wap&&!u.grap&&u.zone>-O.maxZ){u.ap-=2;leave(u,u.zone-1);if(u.down||!u.in)return;}}
   // move if needed
   U*t=pickFoe(u);bool charged=false;int guard=0;
@@ -205,7 +206,7 @@ static void doTurnHero(U&u,bool last){
   int g2=0;
   while(t&&g2++<8){
     if(u.reload&&!u.loaded){if(u.ap>=O.reloadAP){u.ap-=O.reloadAP;u.loaded=true;}else break;}
-    if(u.jam){if(u.ap>=2){u.ap-=2;u.jam=0;}else break;}
+    if(u.jam){if(u.ap>=2){u.ap-=2;u.jam=0;u.loaded=true;}else break;}
     if(!hurtable(u,*t)&&!(O.ghostHalf&&!O.symbol)){if(u.ap>=2){u.ap-=2;u.blessed=true;}else break;}
     if(O.pool&&!last){int m=u.ap%u.wap,need=u.wap-m;if(m>0&&need<=gPool&&!u.reload){gPool-=need;u.ap+=need;}}
     if(u.ap<u.wap)break;
@@ -220,7 +221,6 @@ static void doTurnHero(U&u,bool last){
   if(O.aidSpare&&!last)while(u.ap>=2){U*w=nullptr;for(auto&o:V)if(o.hero&&o.in&&!o.dead&&&o!=&u&&o.zone==u.zone&&(o.down||o.hp<=o.mx-2)&&(!w||o.hp<w->hp))w=&o;if(!w)break;u.ap-=2;gRolls++;gAid++;if(d(20)+h.mind+h.med>=10){if(w->down){w->down=false;w->hp=1;}else w->hp=min(w->mx,w->hp+dice(O.aidN,4));}}
   if(h.command&&!last&&u.ap>=1){for(auto&o:V)if(o.hero&&o.in&&!o.down&&&o!=&u&&abs(o.zone-u.zone)<=O.cmdR&&o.range==0&&!o.grap){bool foe=false;for(auto&t:V)if(!t.hero&&t.in&&t.zone==o.zone)foe=true;int z=nearestZone(o,false);if(!foe&&z!=-99&&z!=o.zone&&abs(z-o.zone)==1){u.ap--;leave(o,z);break;}}}
   if(O.pool&&!last){int g=min(u.ap,6-gPool);if(g>0){gPool+=g;u.ap-=g;}}
-  if(h.battlefield&&u.ap>=1){for(auto&o:V)if(u.ap>=1&&o.hero&&o.in&&!o.down&&&o!=&u&&abs(o.zone-u.zone)<=1&&o.bonusAP==0){o.bonusAP=1;u.ap--;}}
   condEnd(u);
 }
 static U* pickHero(U&u,int rng){static int packR=-1,packT=-1; vector<U*> c;for(auto&t:V)if(t.hero&&t.in&&!t.down&&!t.hHid&&abs(t.zone-u.zone)<=rng)c.push_back(&t);if(c.empty())return nullptr;
@@ -232,7 +232,7 @@ static void doTurnFoe(U&u){
   if(u.sp==TROLL&&!(O.specials&&u.fireHit))u.hp=min(u.mx,u.hp+O.trollH);u.fireHit=false;u.batHid=false;
   if(u.sp==HARPY&&!u.used1){u.used1=true;U*t=pickHero(u,9);if(t){gRolls++;if(d(20)+t->h->soc+t->h->insight<15)t->stun=1;}}
   if((u.sp==BKING||u.sp==NECRO||u.sp==HAG)&&!u.used1){u.used1=true;int z=u.zone;int g=u.grp;for(int i=0;i<2;i++){U m=mkFoe(u.sp==NECRO?SKEL:u.sp==HAG?RAT:SKEL,z,g);m.apMax=3;V.push_back(m);}}
-  if(u.jam&&u.ap>=2){u.ap-=2;u.jam=0;}
+  if(u.jam&&u.ap>=2){u.ap-=2;u.jam=0;u.loaded=true;}
   if(u.sp==SHAMAN&&!u.used1){U*w=nullptr;for(auto&o:V)if(!o.hero&&o.in&&&o!=&u&&o.hp<o.mx&&(!w||o.mx-o.hp>w->mx-w->hp))w=&o;if(w&&w->mx-w->hp>=3&&u.ap>=2){u.used1=true;u.ap-=2;w->hp=min(w->mx,w->hp+dice(O.shamN,6));}}
   if(u.sp==CULT&&!u.used1&&u.ap>=3){U*t=pickHero(u,2);if(t){u.used1=true;u.ap-=3;int s=u.ds,b=u.db,r=u.range;bool m=u.magic;u.ds=6;u.db=1;u.range=2;u.magic=true;strike(u,*t,0,false);u.ds=s;u.db=b;u.range=r;u.magic=m;}}
   if(u.sp==HMAGE&&!u.used1&&u.ap>=3){int bz=-1,bc=0;for(int z=-3;z<8;z++){int c=0;for(auto&t:V)if(t.hero&&t.in&&!t.down&&t.zone==z&&abs(z-u.zone)<=2)c++;if(c>bc){bc=c;bz=z;}}
