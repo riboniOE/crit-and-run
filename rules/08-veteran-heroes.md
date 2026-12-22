@@ -56,7 +56,7 @@ Already counted: Health Boost, Attribute Growth
 
 **Quick Fix:** 2 AP: repair an object or heal 1d4 (1/target/scene)
 
-**Healing Wave:** 2 AP, combat: 2 HP to you or an ally, 1/round per party
+**Healing Wave:** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party
 
 ☐ **Toughness:** 1/combat: halve the damage from one hit
 
@@ -143,7 +143,7 @@ Body 0 · Reflex 0 · Mind +4 · Social 0 · Defense 11 · Armor −1 · Dodge 0
 
 **Telepathy:** speak mind to mind with allies at Short range
 
-**Healing Wave:** 2 AP, combat: 2 HP to you or an ally, 1/round per party
+**Healing Wave:** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party
 
 ☐ **Arcane Shield:** 2 AP, 1/combat: −2 damage per hit this combat
 

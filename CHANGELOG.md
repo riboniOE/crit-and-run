@@ -2,6 +2,10 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.2 · 22 December 2026
+
+- Healing Wave only reaches allies in the healer's own zone. It also works outside combat now (item 129).
+
 ## v1.5.1 · 22 December 2026
 
 - Healing Wave works once per round for the whole party (item 128).
