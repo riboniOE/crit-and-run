@@ -2,6 +2,10 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.1 · 22 December 2026
+
+- Healing Wave works once per round for the whole party (item 128).
+
 ## v1.5 · 22 December 2026
 
 **Longer fights.** A Normal fight now lasts about 5, 6, 10, 12 and 15 rounds at levels 1 to 5. Before, it was 3 to 5 rounds at every level (item 127).
