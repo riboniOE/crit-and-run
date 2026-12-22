@@ -2,7 +2,13 @@
 
 *Core*
 
-The core RULES 1d20 + Attribute + Skill ≥ Difficulty · 5 Easy · 10 Standard · 15 Hard · 20 Extreme
+### The core RULES
+
+### 1d20 + Attribute + Skill ≥ Difficulty
+
+**Advantage:** two d20, keep the best · **Disadvantage:** keep the worst
+
+5 Easy · 10 Standard · 15 Hard · 20 Extreme
 
 **Role Play:** Free scenes, no turns.
 
@@ -10,7 +16,7 @@ The core RULES 1d20 + Attribute + Skill ≥ Difficulty · 5 Easy · 10 Standard 
 
 **Combat:** Initiative 1d20 + Mind, highest first, heroes win ties.
 
-**Hero Moment:** 1/session: +3 on a bold or creative move the GM OKs.
+**Hero Moment:** Each hero, 1/session: take Advantage before you roll.
 
 **Words:** Turn: your go · Round: all went · Scene: one situation
 
@@ -41,7 +47,7 @@ Pick 2 to be Trained.
 ### 6 · Defense & HP
 
 **Defense** 10 + Reflex  
-**HP** 10 + Body
+**HP** 15 + Body
 
 ## Actions
 
@@ -52,7 +58,7 @@ Pick 2 to be Trained.
 | **Move** | 0 / 2 | Both | Free in your zone · 2 to the next one |
 | **Object Interaction** | 2 | Both | Simple, no roll: open, grab, press |
 | **Use Skill** | 2 | Both | Risky, needs a roll: hack, climb, treat |
-| **Use Consumable** | 2 | Both | On you or an Adjacent ally |
+| **Use Consumable** | 2 | Both | On you, an Adjacent ally, or thrown |
 | **Damage Object** | 3 | Crawl | Break or destroy something |
 | **Attack (L / M / H)** | 2 / 3 / 3 | Combat | Roll vs Defense · as often as AP allows |
 | **Aim** | 1 each | Combat | +1 crit range for your next attack |
@@ -66,7 +72,7 @@ Pick 2 to be Trained.
 
 A zone is a key area: a room, a rooftop, cover.
 
-**Adjacent** same zone, melee reach · **Short** 1 zone · **Medium** 2 zones · **Long** 3+ zones
+**Adjacent** your zone, melee reach · **Short** up to 1 zone away · **Medium** up to 2 · **Long** any distance
 
 - Changing zones: 1 AP to leave, 1 to enter.
 - **Difficult terrain:** +1 AP to change zones.
@@ -86,11 +92,11 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine).
 
-**Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call).
+**Natural 20 or inside your Aim range:** automatic hit, roll the damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.
 
 **Magic:** 1d20 + Mind + Knowledge vs Defense · damage as the ability says.
 
-**Example:** Aim 1 AP + sword 3 AP, roll 19: a crit. Damage 2d6 + 1 + Body, then Body parts.
+**1/combat** abilities come back after every 5 rounds: on rounds 6, 11 and 16.
 
 ## Down & conditions
 
@@ -98,21 +104,20 @@ A zone is a key area: a room, a rooftop, cover.
 
 **At 0 HP** you're unconscious and stable. A hit while down kills you. So does Burning (any damage over time), at the end of the next round. Healing wakes you with that much HP.
 
-**Burning** 1 damage at the end of each round, starting next round, until put out · **Frozen** +1 AP to change zones · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** −2 Defense vs melee, 1 AP to stand.
+**Burning** 1 damage at the end of each round, starting next round, until put out · **Frozen** +1 AP to change zones · **Poisoned** −2 Body · **Stunned** −2 AP next turn · **Prone** melee attacks on you get Advantage, 1 AP to stand.
 
 The others end after your next turn. 2 AP + a roll removes one from you or an Adjacent ally.
 
-**Hidden** can't be targeted. Stealth roll (2 AP) needs cover or darkness and no enemy in your zone. Attacking, noise or being found ends it.
+**Hidden** can't be targeted; Advantage on your next attack. Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone. Attacking, noise or an enemy entering your zone ends it.
 
 ## Analyze
 
 *2 AP*
 
-Roll 1d20 + Mind + Awareness. On a success, learn one useful fact and pick one:
+Roll 1d20 + Mind + Awareness vs 10 (Elites and Bosses 15). On a success, learn one useful fact and pick one:
 
-- Next ally gets +2 against it
+- Next ally gets Advantage against it
 - Next hit ignores 1 armor
-- Reveal a weakness, danger or route
 
 One Analyze per target per round.
 
@@ -134,7 +139,7 @@ Each character benefits from one Morale Action per round. The same ability from 
 |   |   |
 |---|---|
 | **1 Head** | Stunned: −2 AP next turn |
-| **2 Arm** | −2 on actions with that arm |
+| **2 Arm** | Disadvantage with that arm |
 | **3 Other arm** | Drops a held item |
 | **4 Leg** | +1 AP to change zones |
 | **5 Other leg** | Prone; can't change zones |
@@ -146,7 +151,7 @@ Each character benefits from one Morale Action per round. The same ability from 
 
 **Short rest:** about 10 safe minutes heals half your max HP (round down), once between each pair of fights.
 
-**Between missions:** full heal, conditions and injuries clear; keep level, abilities and gear; rebuy used consumables.
+**Between missions:** full heal, conditions and injuries clear; rebuy consumables.
 
 **First Aid** (2 AP): Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4.
 
@@ -156,11 +161,13 @@ Potions and healing abilities add to this.
 
 *2 AP To Use*
 
-Includes drawing it. Works on you or an Adjacent ally, or is thrown at Short range with line of sight. Against an enemy, roll the best skill vs their Defense or the GM's difficulty. **Bombs** have Burst (one roll).
+On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, roll the best skill vs Defense.
 
-**Improvised items** (oil, a broken pipe, an overloaded device): 2 AP, difficulty 10, 1d4 damage or a small condition.
+**Bombs** hit the whole zone, allies too: one attack roll, one damage roll.
 
-**Duration:** bonuses (tonics, drinks, Lockbreaker, Charm) last one roll this scene; zone effects last the scene.
+**Improvised items** (oil, a broken pipe): 2 AP, vs 10, 1d4 damage or a small condition.
+
+**Duration:** a bonus lasts one roll this scene; zone effects last the scene.
 
 ## Weapon tags
 

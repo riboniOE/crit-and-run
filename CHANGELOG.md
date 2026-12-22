@@ -2,6 +2,41 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5 · 22 December 2026
+
+**Longer fights.** A Normal fight now lasts about 5, 6, 10, 12 and 15 rounds at levels 1 to 5. Before, it was 3 to 5 rounds at every level (item 127).
+
+- Heroes have 15 + Body HP, and +5 HP at each new level.
+- Enemy HP is ×2 at levels 1–2, ×4 at levels 3–4 and ×5 at level 5.
+- Potions, bombs and traps roll more dice to match.
+- 1/combat abilities come back after every 5 rounds.
+- Level 2 uses the Threat of level 3, and lair actions come every 2nd round.
+
+**Advantage and Disadvantage.** Roll two d20 and keep the best or the worst. This replaces the small bonuses that came from the situation (item 111).
+
+**Clearer rules**
+
+- Ranges are maximums: Short is up to 1 zone away (item 113).
+- One Initiative roll for each kind of enemy (item 114).
+- How To Play explains Hidden (item 116).
+- Hero cards say how to hit, dodge and use First Aid (item 119).
+- Enemies Aim only if their entry says so (item 120).
+- Each hero has one Hero Moment per session, and uses it before the roll (item 122).
+- Backstab works when an ally is in the target's zone (item 123).
+- Analyze has a fixed difficulty and two options (item 124).
+- Small wording fixes (item 126).
+
+**Stronger choices**
+
+- Weapon Master and Dual Specialty also add 1 damage (item 121).
+- Hot Broth and Prepared do more (item 125).
+
+**First Mission**
+
+- The fight ends when only goblins are left, so everyone gets a turn (item 112).
+- Rules for throwing a cake tier or giving it away (item 115).
+- One hero rolls for the goose, and anyone can add successes to stop the cart (items 117, 118).
+
 ## v1.4.2 · 22 December 2026
 
 - Town guards call for help once per group (item 100).

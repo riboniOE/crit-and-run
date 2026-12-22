@@ -2,11 +2,11 @@
 
 *Medieval*
 
-GM ONLY · The medieval pack's enemies. Numbers come from each tier's template row, Threat from the table below. Other settings swap this page.
+GM ONLY · The medieval pack's enemies. Numbers come from each tier's template column, Threat from the table below. Other settings swap this page.
 
 ## Bestiary
 
-*Stats From The Tier's Template Row (Build The Challenges)*
+*Stats From The Tier's Template Column (Build The Challenges)*
 
 | Enemy | Tier · Threat | Weapon | Special |
 |---|---|---|---|
@@ -35,7 +35,7 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template r
 | **Wraith** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
 | **Monsters** |  |  |  |
 | **Goblin** | Minion · 1 | Dagger · Light | Moves without causing reactions |
-| **Goblin shaman** | Weak · 2 | Staff · Medium | 1/combat, 2 AP: an ally heals 1d6 |
+| **Goblin shaman** | Weak · 2 | Staff · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Orc warrior** | Standard · 3 | Greataxe · Heavy | Below half HP: +1d4 damage |
 | **Harpy** | Standard · 3 | Talons · Light | Flies. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Ogre** | Tough · 5 | Club · Heavy | Its hits knock the target prone |

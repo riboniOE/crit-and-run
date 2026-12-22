@@ -20,12 +20,14 @@ Bakery scene 1 · → · Hill road cart: round 1 · → · Market cart: round 2 
 
 The **Baroness** is the baker's goose: proud, loud and not for sale. How do the heroes get the key?
 
-- **Flatter her or offer a snack:** Social + Persuasion *vs 10*, +2 with a ration (Brunna and Tomas carry one)
+- **Flatter her or offer a snack:** Social + Persuasion *vs 10*, Advantage with a ration (Brunna and Tomas carry one)
 - **Calm her down:** Mind + Survival *vs 10*
 - **Sneak up or snatch it:** Reflex + Stealth or Sleight of Hand *vs 15*
-- **Any other fun plan:** *vs 10.* A good time for a Hero Moment (+3).
+- **Any other fun plan:** *vs 10.* A good time for a Hero Moment.
 
-**Success:** the Baroness likes them. Once today, she gives a hero +2 on a roll: a bite, a honk, a well-timed wing.
+**Agree on one plan.** One hero rolls, once.
+
+**Success:** the Baroness likes them. Once today, she gives a hero Advantage on a roll: a bite, a honk, a well-timed wing.
 
 **Fail:** they get the key anyway, but she follows them, honking.
 
@@ -35,41 +37,41 @@ The **Baroness** is the baker's goose: proud, loud and not for sale. How do the 
 
 The heroes start one zone behind the cart. Each round they get 5 AP and act in any order. At the end of each round, **the cart rolls one zone**.
 
-**To stop it:** one success per hero, made in the cart's zone. Any skill that fits, 2 AP, vs 10: pull the brake (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and roll along for free.
+**To stop it:** as many successes as there are heroes, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and ride along for free. Once it stops, you roll it safely to the square.
 
 **Cake tiers** · ☐☐☐☐☐ · Every failed roll costs one. Roll 1d4:
 
 **1** it lands on the mayor · **2** a dog has never been happier · **3** the brake lever comes off · **4** the Baroness attacks a wheel
 
-**Example turn:** Gerda changes zones (2 AP) and pulls the brake (2 AP). She rolls 5 + 4 = 9 vs 10: a fail. The mayor is wearing a tier.
+**Example turn:** Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 5 + 4 = 9 vs 10: a fail. The mayor is wearing a tier.
 
 ### 3 · The square · Combat
 
 **Read aloud** “Every guest is staring at the cake. Nobody is looking at the gift table, where the waiters are filling sacks. One of the waiters is an orc.”
 
-Fountain heroes, cart · → · Gift table Grosh, goblins · → · Balcony archer
+Fountain heroes, cart · → · Gift table Grosh, Orc, goblins · → · Balcony archer
 
 **Surprise:** if the Baroness isn't honking, the party can sneak up. Everyone rolls Reflex + Stealth vs 10; if at least half succeed, the thieves skip their first turn.
 
-**Cake is a weapon:** throwing it is an improvised item (2 AP, vs 10): 1d4 damage, or Prone.
+**Cake is a weapon:** throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.
 
-**How they fight:** Grosh goes for whoever hurt him last, the goblins swarm the closest hero, and the archer stays on the balcony.
+**How they fight:** Grosh goes for whoever hurt him last, the Orc attacks the closest hero, the goblins spread out, and the archer stays on the balcony.
 
-**They want gifts, not blood.** When Grosh drops, the rest give up. If a hero asks him why, he tells them. Offer him a cake (2 AP, Social + Persuasion vs 10) and the fight is over.
+**They want gifts, not blood.** When only goblins are left, they give up. If a hero asks Grosh why, he tells them. Offer him a tier (2 AP, Adjacent), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.
 
 | Heroes | Easy · first time | Normal |
 |---|---|---|
-| **3** | Grosh + Archer | Grosh + Orc + Archer |
-| **4** | the same + 2 Goblins | the same + 3 Goblins |
-| **5** | the same + 4 Goblins | the same + 6 Goblins |
+| **3** | Grosh, Archer | Grosh, Orc, Archer |
+| **4** | Grosh, Archer, 2 Goblins | Grosh, Orc, Archer, 3 Goblins |
+| **5** | Grosh, Archer, 4 Goblins | Grosh, Orc, Archer, 6 Goblins |
 
 | Enemy | HP | Def | Atk | Dmg | AP | Weapon and special |
 |---|---|---|---|---|---|---|
-| **Grosh, Orc** | 10 | 11 | +4 | 1d6 | 5 | Greataxe, 3 AP. Below half HP: +1d4 damage |
-| **Archer** | 10 | 11 | +4 | 1d6 | 5 | Bow, 3 AP, Medium range. 1/combat: 2 Aim for free |
-| **Goblin** | 3 | 10 | +2 | 1d4 | 3 | Dagger, 2 AP. Moves without causing reactions |
+| **Grosh, Orc** | 20 | 11 | +4 | 1d6 | 5 | Greataxe, 3 AP. Below half HP: +1d4 damage |
+| **Archer** | 20 | 11 | +4 | 1d6 | 5 | Bow, 3 AP, Medium range. 1/combat: 2 Aim for free |
+| **Goblin** | 6 | 10 | +2 | 1d4 | 3 | Dagger, 2 AP. Moves without causing reactions |
 
-**HP** · Grosh · ○○○○○○○○○○ · Orc · ○○○○○○○○○○ · Archer · ○○○○○○○○○○ · Goblins · ○○○ · ○○○ · ○○○ · ○○○ · ○○○ · ○○○
+**HP now** · Grosh · 20 · Orc · 20 · Archer · 20 · Goblins · 6
 
 ## How did it go?
 
@@ -88,4 +90,4 @@ Fountain heroes, cart · → · Gift table Grosh, goblins · → · Balcony arch
 
 If Grosh got his cake, he owes the heroes a favor.
 
-**With Veteran Heroes:** roll vs 15 instead of 10, and Grosh is a Minotaur (Bestiary) with 4 Goblins. That's a Normal fight for the three level 3 heroes, or for the two level 5 heroes.
+**With Veteran Heroes:** roll vs 15 instead of 10, and use the enemy HP for their level. Grosh is a Minotaur (Bestiary), with the Orc and the Archer at his side: about 9 rounds for the three level 3 heroes, 13 for the two level 5 heroes.

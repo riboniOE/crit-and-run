@@ -10,9 +10,9 @@ You set scenes, play the enemies and make the calls. When you're unsure, use the
 
 | Question | Default answer |
 |---|---|
-| **Difficulty?** | 10. Use 15 when it's hard, 5 easy, 20 nearly impossible. |
-| **Morale vs enemies?** | 10 for common foes, 15 for elites and bosses, or their Defense. |
-| **Analyze difficulty?** | Set by how hidden or complex the information is. |
+| **Difficulty?** | 10. Easy 5, hard 15, nearly impossible 20. |
+| **Advantage?** | Advantage when something clearly helps, Disadvantage when it clearly hurts. They never stack, and one of each cancels out. |
+| **Analyze or Morale vs enemies?** | 10, or 15 for Elites and Bosses. |
 | **Roll or no roll?** | No risk: Object Interaction, no roll. Risk or doubt: Use Skill. |
 | **What if it fails?** | Name the risk before the roll. A fail costs time, makes noise, breaks a tool, or succeeds with a complication. Retry only with a new approach. |
 | **Which skill?** | The player describes the approach and picks one. Veto only if it clearly doesn't fit. |
@@ -41,7 +41,7 @@ Split each scene into a few zones that matter: rooms, rooftops, cover, a console
 - You may block a route or raise its cost when moving is hard.
 - **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Moving after a melee attack lets that enemy attack; changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll cancels a hit, even a crit: free against a reaction, but against a normal attack it uses the hero's own reaction.
 
-Example: a tavern brawl seen from the hero (H). Ranges count zones away, not squares.
+Example: a tavern brawl seen from the hero (H), with the range you need for each zone.
 
 **Bar** cover · H E · Adjacent · same zone · → · **Tables** difficult · E E · Short · 1 zone · → · **Stairs** climb · Medium · 2 zones · → · **Balcony** · E · Long · 3+ zones
 
@@ -91,12 +91,12 @@ Hold a door for 3 rounds · Rescue someone two zones away · Stop a ritual or a 
 
 Characters level from 1 to 5. Level them up every 1–2 sessions: after a mission, a big story moment, an important enemy beaten or a team goal reached.
 
-**Between missions:** heroes keep level, abilities and gear; used consumables are gone. On a level-up a player may swap one earlier ability for another in the same row and category. Attribute Growth can repeat, up to +5.
+**Each new level:** +5 max HP, one class ability and one universal ability. A player may also swap one earlier ability for another in the same row and category. Attribute Growth can repeat, up to +5.
 
 ## Words we use
 
 *For Players Too*
 
-**Action Points (AP):** what a hero spends on actions. 5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one. **Turn:** one hero's or enemy group's go. **Round:** everyone has had one turn. **Scene:** one place or situation, until the GM moves on. **Combat:** from Initiative until the fight ends. **Mission:** one adventure with a goal. **Session:** one evening of play.
+**Action Points (AP):** what a hero spends on actions. 5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one. **Turn:** one hero's or enemy group's go. **Round:** everyone has had one turn. **Scene:** one place or situation, until the GM moves on. **Combat:** from Initiative until the fight ends; 1/combat abilities come back after every 5 rounds. **Mission:** one adventure with a goal. **Session:** one evening of play.
 
 **The promise:** learn in 10 minutes, play a mission in 2–3 hours, tactical enough to matter, light enough for new players. · Game Tables →

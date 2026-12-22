@@ -12,12 +12,12 @@ Look things up here during play: rulings for tricky moments, optional rules, wea
 
 | Situation | Rule |
 |---|---|
-| **Surprise** | If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker gets +2 on its first attack. |
+| **Surprise** | If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker has Advantage on its first attack. |
 | **Opposed rolls** | Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty. |
 | **Group rolls** | When the party sneaks or climbs together, everyone rolls. If at least half succeed, the whole group does. |
-| **Grappling** | 3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and gets −2 to attack anyone else. Breaking free: 2 AP and an opposed roll. |
-| **Cover** | +2 Defense against ranged attacks. Full cover: can't be targeted. |
-| **Traps & hazards** | Minor 1d4 · Serious 1d6 · Deadly 1d8 + 2. A good Reflex or Body roll halves it. |
+| **Grappling** | 3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll. |
+| **Cover or smoke** | Ranged attacks against you have Disadvantage. Full cover: can't be targeted. |
+| **Traps & hazards** | Minor 1d6 · Serious 2d6 · Deadly 3d6. Add 1d6 at levels 3–4, 2d6 at level 5. A good Reflex or Body roll halves it. |
 
 ## Optional rules
 
@@ -52,8 +52,8 @@ Only weapons have a rarity, and they stay Light, Medium or Heavy. Most heroes us
 
 | Special benefit | Effect |
 |---|---|
-| **Accurate** | Once per combat, 1 Aim AP counts as 2 (within the Aim limit) |
-| **Brutal** | Once per combat, +1 damage on a hit |
+| **Accurate** | 1/combat, 1 Aim AP counts as 2 (within the Aim limit) |
+| **Brutal** | 1/combat, +1 damage on a hit |
 | **Piercing** | Ignore 1 armor |
 | **Reliable** | Once per session, a crit fail becomes a normal miss |
 | **Swift** | Once per turn, draw or switch to it for 1 AP |
@@ -84,9 +84,9 @@ Each Legendary benefit works once per session.
 
 **Starting kit (suggested):** each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. No Heavy armor yet.
 
-**Higher-level start:** tick abilities up to that level. **Level 3:** 1d20 + 50 G and 1 Greater consumable. **Level 5:** 1d20 + 150 G and 1 Special weapon.
+**Higher-level start:** tick up to that level (+5 HP per new level). Take the starting kit, plus **Level 3:** 50 G and 1 Greater consumable · **Level 5:** 150 G and 1 Special weapon.
 
-**Crazy starts** (optional): each hero rolls 1d6. **1** Heirloom: a weapon, Special at level 3 · **2** Debt: +50 G, a collector comes later · **3** Pet: +2 on one roll per scene · **4** Wanted: a bounty on you · **5** Secret map: one hidden route · **6** Lucky coin: 1 reroll per session.
+**Crazy starts** (optional): each hero rolls 1d6. **1** Heirloom: a weapon, Special at level 3 · **2** Debt: +50 G, a collector comes later · **3** Pet: Advantage on one roll per scene · **4** Wanted: a bounty on you · **5** Secret map: one hidden route · **6** Lucky coin: 1 reroll per session.
 
 **Money:** three coins in every setting, always worth the same: **Gold** 1 · **Silver** 0.5 · **Bronze** 0.1 (2 Silver or 10 Bronze = 1 Gold). Other settings rename the coins, never their values.
 

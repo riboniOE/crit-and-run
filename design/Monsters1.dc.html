@@ -34,7 +34,7 @@ body{margin:0;background:#fff}
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.4.2</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #01132D; background: #FFB020; border: 1.2px solid #FFB020; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Medieval</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #01132D; background: #FFB020; border: 1.2px solid #FFB020; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Medieval</span></div>
 <p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1">Enemies Handbook&nbsp;·&nbsp;Build The Challenges<br></p>
 </header>
 
@@ -44,12 +44,14 @@ body{margin:0;background:#fff}
 </section>
 
 <section style="display: flex; flex-direction: column; gap: 5px">
-<h2 class="n"><span>Enemy templates</span><span class="nt">Pick A Tier</span></h2>
+<h2 class="n"><span>Enemy templates</span><span class="nt">Pick A Tier · Use The HP Row For Your Heroes' Level</span></h2>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
-<table class="t lv">
-<thead><tr><th scope="col" style="width: 16%">Enemy</th><th scope="col" style="width: 14%">Minion</th><th scope="col" style="width: 14%">Weak</th><th scope="col" style="width: 14%">Standard</th><th scope="col" style="width: 14%">Tough</th><th scope="col" style="width: 14%">Elite</th><th scope="col" style="width: 14%">Boss</th></tr></thead>
+<table class="t lv sk">
+<thead><tr><th scope="col" style="width: 17.5%">Enemy</th><th scope="col" style="width: 14%">Minion</th><th scope="col" style="width: 14%">Weak</th><th scope="col" style="width: 14%">Standard</th><th scope="col" style="width: 14%">Tough</th><th scope="col" style="width: 14%">Elite</th><th scope="col" style="width: 12.5%">Boss</th></tr></thead>
 <tbody>
-<tr><th scope="row">HP</th><td>3</td><td>6</td><td>10</td><td>14</td><td>20</td><td>30+</td></tr>
+<tr><th scope="row">HP <span style="font-weight: 400; color: #50678A">level 1–2</span></th><td><b>6</b></td><td><b>12</b></td><td><b>20</b></td><td><b>28</b></td><td><b>40</b></td><td><b>–</b></td></tr>
+<tr><th scope="row">HP <span style="font-weight: 400; color: #50678A">level 3–4</span></th><td><b>12</b></td><td><b>24</b></td><td><b>40</b></td><td><b>56</b></td><td><b>80</b></td><td><b>120+</b></td></tr>
+<tr><th scope="row">HP <span style="font-weight: 400; color: #50678A">level 5</span></th><td><b>15</b></td><td><b>30</b></td><td><b>50</b></td><td><b>70</b></td><td><b>100</b></td><td><b>150+</b></td></tr>
 <tr><th scope="row">Defense</th><td>10</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14+</td></tr>
 <tr><th scope="row">Damage</th><td>1d4</td><td>1d4 + 1</td><td>1d6</td><td>1d6 + 1</td><td>1d8 + 2</td><td>1d8 + 3</td></tr>
 <tr><th scope="row">Attack</th><td>+2</td><td>+3</td><td>+4</td><td>+5</td><td>+6</td><td>+7</td></tr>
@@ -60,8 +62,8 @@ body{margin:0;background:#fff}
 </table>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <ul>
-<li><b>Minions</b> go down fast.</li>
-<li><b>Weak and Standard</b> enemies can often take a hit.</li>
+<li><b>Minions</b> go down in 1 or 2 hits.</li>
+<li><b>Weak</b> enemies take 2 to 4 hits, <b>Standard</b> 3 to 6.</li>
 <li><b>Tough and Elite</b> enemies anchor a fight.</li>
 <li><b>Bosses</b> are for levels 4–5 and need Boss traits, phases or terrain on their side (below).</li>
 </ul>
@@ -76,27 +78,28 @@ body{margin:0;background:#fff}
 <h2 class="n"><span>Enemy rules</span><span class="nt">Same As Heroes Unless Noted</span></h2>
 <table class="t lv">
 <tbody>
-<tr><th scope="row" style="width: 18%">AP and weapons</th><td>Same AP costs as heroes; saved AP pays for reactions. Give each enemy a weapon: Light attacks cost 2 AP, Medium and Heavy 3. Damage comes from the template.</td></tr>
-<tr><th scope="row">Attack</th><td>1d20 + Attack vs the hero's Defense, for weapons and spells.</td></tr>
-<tr><th scope="row">Dodge</th><td>1d20 + (Defense − 10), free, but only against reactions: it keeps fights fast.</td></tr>
+<tr><th scope="row" style="width: 18%">AP and weapons</th><td>Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Saved AP pays for reactions.</td></tr>
+<tr><th scope="row">Attack</th><td>1d20 + Attack vs the hero's Defense, for weapons and spells. Enemies Aim only if their entry says so.</td></tr>
+<tr><th scope="row">Dodge</th><td>1d20 + (Defense − 10), free, but only against reactions.</td></tr>
 <tr><th scope="row">At 0 HP</th><td>Ordinary enemies are out: dead, fled or down.</td></tr>
-<tr><th scope="row">Initiative</th><td>1d20 per enemy group, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them.</td></tr>
+<tr><th scope="row">Initiative</th><td>One 1d20 per kind of enemy, +2 for Elites and Bosses, heroes win ties. New arrivals act with whoever called them.</td></tr>
 <tr><th scope="row">Conditions</th><td>A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either.</td></tr>
-<tr><th scope="row">Tricky moments</th><td>Rules on Game Tables apply to enemies too: they can be surprised, they grapple and break free with 1d20 + Attack, and they can use Overwatch if your table plays with it.</td></tr>
+<tr><th scope="row">Tricky moments</th><td>The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack.</td></tr>
 </tbody>
 </table>
 </section>
 
 <section style="display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 16px; align-items: center">
-<div style="background: #01132D; color: #ffffff; padding: 7px 11px 8px; border-radius: 3px; display: flex; flex-direction: column; gap: 4px">
+<div style="background: #01132D; color: #ffffff; padding: 7px 11px 8px; border-radius: 3px; display: flex; flex-direction: column; gap: 3px">
 <p style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; line-height: 1.1">Threat per hero</p>
-<div style="display: grid; grid-template-columns: minmax(0, 2fr) repeat(4, minmax(0, 1fr)); gap: 0 4px; text-align: center; align-items: baseline"><span style="text-align: left; color: #FFB020; font-weight: 700">Hero level</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">1–2</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">5</span><span style="text-align: left; font-weight: 700">Easy</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">2</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="text-align: left; font-weight: 700">Normal</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">6</span><span style="text-align: left; font-weight: 700">Hard</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">6</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">7</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 2.5fr) repeat(5, minmax(0, 1fr)); gap: 0 4px; text-align: center; align-items: baseline"><span style="text-align: left; color: #FFB020; font-weight: 700">Hero level</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">1</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">2</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #FFB020">5</span><span style="text-align: left; font-weight: 700">Easy</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">2</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="text-align: left; font-weight: 700">Normal</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">3</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">6</span><span style="text-align: left; font-weight: 700">Hard</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">4</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">6</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px">7</span><span style="text-align: left; font-weight: 700; color: #7FB8FF">Rounds</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #7FB8FF">5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #7FB8FF">6</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #7FB8FF">10</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #7FB8FF">12</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #7FB8FF">15</span></div>
 </div>
 <div>
 <p><b>Example, 4 heroes at level 1:</b> Normal is 12 Threat, such as 2 Standard (6) + 6 Minions (6).</p>
-<p style="margin-top: 3px">Prefer fewer, tougher enemies: long enemy turns slow the table. Adjust for player experience, healing, terrain and the mission's goal.</p>
+<p style="margin-top: 3px"><b>Plan your evening:</b> the rounds are for a Normal fight. At a minute per turn, that's about 30 minutes at level 1, an hour at level 3 and 1 hour 45 at level 5.</p>
+<p style="margin-top: 3px">Prefer fewer, tougher enemies: they save time. Adjust for player experience, healing, terrain and the mission's goal.</p>
 <p style="margin-top: 3px">Mix fast and slow enemies: four Light biters attack twice as often as four Heavy brutes at the same Threat.</p>
-<p style="margin-top: 3px">Spread enemy attacks: if they all pick on one hero, the fight is one step harder.</p>
+<p style="margin-top: 3px">Spread enemy attacks: if they all pick on one hero, that hero will drop.</p>
 </div>
 </section>
 
@@ -105,16 +108,16 @@ body{margin:0;background:#fff}
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
 <table class="t lv">
 <tbody>
-<tr><th scope="row" style="width: 30%">Second phase</th><td>Once, the first time it drops to half HP: heal 1d6, change tactics, extra turn (AP refilled) at the end of the round</td></tr>
-<tr><th scope="row">Lair action</th><td>At the end of each round, the scene strikes: a falling beam, fire, rising water (1d4 to one zone)</td></tr>
+<tr><th scope="row" style="width: 30%">Second phase</th><td>Once, the first time it drops to half HP: heal 3d6, change tactics, extra turn (AP refilled) at the end of the round</td></tr>
+<tr><th scope="row">Lair action</th><td>At the end of every 2nd round, the scene strikes: a falling beam, fire, rising water (1d4 to one zone)</td></tr>
 <tr><th scope="row">Summon</th><td>1/combat: 2 Minions arrive next round</td></tr>
 <tr><th scope="row">Relentless</th><td>One extra reaction each round</td></tr>
 <tr><th scope="row">Thick hide</th><td>−1 damage taken (counts toward the −3 cap)</td></tr>
 </tbody>
 </table>
 <div style="display: flex; flex-direction: column; gap: 4px">
-<p><b>Never alone:</b> a Boss needs support. For four heroes, 1 Boss + 2 Weak or 4 Minions is 24 Threat: Hard at level 4, Normal at level 5.</p>
-<p><b>Levels 1–3:</b> an Elite is the boss, with 8 Threat of support (12 at level 3).</p>
+<p><b>Never alone:</b> a Boss needs support. For four heroes, 1 Boss + 2 Weak or 4 Minions is 24 Threat, a Hard fight.</p>
+<p><b>Levels 1–3:</b> an Elite is the boss, with 8 Threat of support (12 at levels 2–3).</p>
 </div>
 </div>
 </section>
@@ -122,7 +125,7 @@ body{margin:0;background:#fff}
 <section style="display: flex; flex-direction: column; gap: 4px">
 <h2 class="n" style="margin-bottom: 0"><span>Make your own enemy</span><span class="nt">4 Steps</span></h2>
 <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px">
-<p><b>1. Tier:</b> pick a template row for HP, Defense, damage, Attack, Armor, AP and Threat.</p>
+<p><b>1. Tier:</b> pick a template column for HP, Defense, damage, Attack, Armor, AP and Threat.</p>
 <p><b>2. Weapon:</b> Light (2 AP), Medium or Heavy (3 AP), with any weapon tags it needs.</p>
 <p><b>3. One special:</b> a short twist, like the bestiary's. Bosses get 2 Boss traits instead.</p>
 <p><b>4. Want:</b> what it fights for. Fleeing, bargaining and surrender are all good endings.</p>
@@ -130,7 +133,7 @@ body{margin:0;background:#fff}
 </section>
 
 <section style="display: flex; flex-direction: column; gap: 5px">
-<h2 class="n"><span>Random encounters</span><span class="nt">Roll 1d12 · 4 Heroes, Levels 1–2, Normal (About 12 Threat)</span></h2>
+<h2 class="n"><span>Random encounters</span><span class="nt">Roll 1d12 · 4 Heroes, Level 1, Normal (About 12 Threat)</span></h2>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px; align-items: start">
 <table class="t lv sk">
 <thead><tr><th scope="col" style="width: 8%; text-align: center">d12</th><th scope="col" style="width: 32%">Encounter</th><th scope="col" style="width: 60%">Enemies (Bestiary)</th></tr></thead>
@@ -151,12 +154,12 @@ body{margin:0;background:#fff}
 </table>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <div style="background: #E8F1FF; padding: 6px 9px; border-radius: 3px; display: flex; flex-direction: column; gap: 4px">
-<p><b>Scale it:</b> Easy or Hard: remove or add 1 Threat per hero. Level 3, 4 or 5: add 1, 2 or 3 Threat per hero. More or fewer heroes: add or remove their share.</p>
+<p><b>Scale it:</b> Easy or Hard: remove or add 1 Threat per hero. Level 2–3, 4 or 5: add 1, 2 or 3 Threat per hero. More or fewer heroes: add or remove their share.</p>
 <p><b>Give it a goal</b> from Run The Game, so the fight is about more than damage.</p>
 </div>
 <div style="background: #01132D; color: #ffffff; padding: 6px 9px; border-radius: 3px; display: flex; flex-direction: column; gap: 3px">
 <p style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: #FFB020">Boss fights · Hard, 4 heroes</p>
-<p><b>Levels 1–2 (16 Threat):</b> Knight + 4 Bandits · Minotaur + 4 Wolves · Troll + 8 Goblins</p>
+<p><b>Level 1 (16 Threat):</b> Knight + 4 Bandits · Minotaur + 4 Wolves · Troll + 8 Goblins</p>
 <p><b>Level 4 (24):</b> Bandit King + 2 Bandits · Necromancer + 4 Skeletons · Swamp hag + 4 Giant rats</p>
 <p><b>Level 5 (28):</b> Young dragon + 4 Giant bats</p>
 </div>

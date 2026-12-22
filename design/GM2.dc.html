@@ -34,7 +34,7 @@ body{margin:0;background:#fff}
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.4.2</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
 <p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Game Master's Handbook ·</b>&nbsp;Game Tables</p>
 </header>
 
@@ -48,12 +48,12 @@ body{margin:0;background:#fff}
 <table class="t lv">
 <thead><tr><th scope="col" style="width: 18%">Situation</th><th scope="col" style="width: 82%">Rule</th></tr></thead>
 <tbody>
-<tr><th scope="row">Surprise</th><td>If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker gets +2 on its first attack.</td></tr>
+<tr><th scope="row">Surprise</th><td>If one side is unaware when combat starts, it skips its first turn, reactions included. A Hidden attacker has Advantage on its first attack.</td></tr>
 <tr><th scope="row">Opposed rolls</th><td>Both sides roll; the higher total wins, ties go to the defender. Enemies roll 1d20 + Attack, or use their Defense as the difficulty.</td></tr>
 <tr><th scope="row">Group rolls</th><td>When the party sneaks or climbs together, everyone rolls. If at least half succeed, the whole group does.</td></tr>
-<tr><th scope="row">Grappling</th><td>3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and gets −2 to attack anyone else. Breaking free: 2 AP and an opposed roll.</td></tr>
-<tr><th scope="row">Cover</th><td>+2 Defense against ranged attacks. Full cover: can't be targeted.</td></tr>
-<tr><th scope="row">Traps &amp; hazards</th><td>Minor 1d4 · Serious 1d6 · Deadly 1d8 + 2. A good Reflex or Body roll halves it.</td></tr>
+<tr><th scope="row">Grappling</th><td>3 AP, 1d20 + Body + Grappling vs Defense. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll.</td></tr>
+<tr><th scope="row">Cover or smoke</th><td>Ranged attacks against you have Disadvantage. Full cover: can't be targeted.</td></tr>
+<tr><th scope="row">Traps &amp; hazards</th><td>Minor 1d6 · Serious 2d6 · Deadly 3d6. Add 1d6 at levels 3–4, 2d6 at level 5. A good Reflex or Body roll halves it.</td></tr>
 </tbody>
 </table>
 </section>
@@ -95,8 +95,8 @@ body{margin:0;background:#fff}
 <table class="t lv">
 <thead><tr><th scope="col" style="width: 36%">Special benefit</th><th scope="col" style="width: 64%">Effect</th></tr></thead>
 <tbody>
-<tr><th scope="row">Accurate</th><td>Once per combat, 1 Aim AP counts as 2 (within the Aim limit)</td></tr>
-<tr><th scope="row">Brutal</th><td>Once per combat, +1 damage on a hit</td></tr>
+<tr><th scope="row">Accurate</th><td>1/combat, 1 Aim AP counts as 2 (within the Aim limit)</td></tr>
+<tr><th scope="row">Brutal</th><td>1/combat, +1 damage on a hit</td></tr>
 <tr><th scope="row">Piercing</th><td>Ignore 1 armor</td></tr>
 <tr><th scope="row">Reliable</th><td>Once per session, a crit fail becomes a normal miss</td></tr>
 <tr><th scope="row">Swift</th><td>Once per turn, draw or switch to it for 1 AP</td></tr>
@@ -135,8 +135,8 @@ body{margin:0;background:#fff}
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 16px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <p><b>Starting kit (suggested):</b> each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. No Heavy armor yet.</p>
-<p><b>Higher-level start:</b> tick abilities up to that level. <b>Level 3:</b> 1d20 + 50 G and 1 Greater consumable. <b>Level 5:</b> 1d20 + 150 G and 1 Special weapon.</p>
-<p><b>Crazy starts</b> (optional): each hero rolls 1d6. <b>1</b> Heirloom: a weapon, Special at level 3 · <b>2</b> Debt: +50 G, a collector comes later · <b>3</b> Pet: +2 on one roll per scene · <b>4</b> Wanted: a bounty on you · <b>5</b> Secret map: one hidden route · <b>6</b> Lucky coin: 1 reroll per session.</p>
+<p><b>Higher-level start:</b> tick up to that level (+5 HP per new level). Take the starting kit, plus <b>Level 3:</b> 50 G and 1 Greater consumable · <b>Level 5:</b> 150 G and 1 Special weapon.</p>
+<p><b>Crazy starts</b> (optional): each hero rolls 1d6. <b>1</b> Heirloom: a weapon, Special at level 3 · <b>2</b> Debt: +50 G, a collector comes later · <b>3</b> Pet: Advantage on one roll per scene · <b>4</b> Wanted: a bounty on you · <b>5</b> Secret map: one hidden route · <b>6</b> Lucky coin: 1 reroll per session.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 4px">
 <p><b>Money:</b> three coins in every setting, always worth the same: <b>Gold</b> 1 · <b>Silver</b> 0.5 · <b>Bronze</b> 0.1 (2 Silver or 10 Bronze = 1 Gold). Other settings rename the coins, never their values.</p>

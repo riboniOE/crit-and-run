@@ -16,11 +16,11 @@ Road Brunna, Nix, Mira · → · Bridge Orc · Short · → · Far bank Archer �
 
 | Turn | Initiative | AP spent | What happens |
 |---|---|---|---|
-| **1. Mira** | 17 | ●●●●● | Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls **18**: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = **9**. The archer has 1 HP left. An aimed crit also rolls 1d6 on Body parts: 2, an arm, so −2 on its next turn. |
-| **2. Nix** | 14 | ●●●●○ | Throws two knives at the orc (2 AP each, Short range). 9 + 4 = **13** vs Defense 11: hit, 1d4 + 2 = **5**. Then 12 + 4 = **16**: hit again, but a Light weapon adds the +2 only once a turn: 1d4 = **3**. The orc has 2 HP left. Nix keeps 1 AP. |
+| **1. Mira** | 17 | ●●●●● | Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls **18**: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = **9**. The archer has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, an arm, so Disadvantage with its bow next turn. |
+| **2. Nix** | 14 | ●●●●○ | Throws two knives at the orc (2 AP each, Short range). 9 + 4 = **13** vs Defense 11: hit, 1d4 + 2 = **5**. Then 12 + 4 = **16**: hit again, but a Light weapon adds the +2 only once a turn: 1d4 = **3**. The orc has 12 HP left. Nix keeps 1 AP. |
 | **3. Orc** | 11 | ●●●●● | Changes zones to the road (2 AP) and swings at Nix (3 AP). 12 + 4 = **16** vs 14 (Defense 13, +1 from Shield Wall): a hit. Nix spends the saved AP to Dodge: 15 + 2 = **17**, and 17 ≥ 16 cancels it. The axe hits a road sign. |
-| **4. Archer** | 8 | ●●●○○ | Uses its 2 free Aim and shoots Brunna (3 AP). 14 + 4 − 2 for the arm = **16** vs 11: hit. 1d6 = 5, minus 2 for chain mail: **3** damage, 12 HP left. She can't Dodge before her first turn. |
-| **5. Brunna** | 5 | ●●●●● | Swings her sword at the orc, now in her zone (3 AP). 9 + 4 = **13** vs 11: hit, 1d6 + 3 = **7**. It had 2 HP: it's out. She changes zones to the bridge (2 AP). No enemy is left on the road, so nobody reacts. The archer runs away: the fight is over. |
+| **4. Archer** | 8 | ●●●○○ | Uses its 2 free Aim and shoots Brunna (3 AP). The hurt arm means Disadvantage: it rolls 19 and 14 and keeps the 14, so no crit. 14 + 4 = **18** vs 11: hit. 1d6 = 5, minus 2 for chain mail: **3** damage, 19 HP left. She can't Dodge before her first turn. |
+| **5. Brunna** | 5 | ●●●●● | Aims twice (2 AP) and swings her sword at the orc, now in her zone (3 AP). 9 + 4 = **13** vs 11: hit, 1d6 + 3 = **7**. The orc has 5 HP left. Everyone went, so round 1 is over. Round 2 starts with Mira; a fight like this lasts about 4 rounds. |
 
 ## Playtest sheet
 
@@ -32,10 +32,10 @@ Road Brunna, Nix, Mira · → · Bridge Orc · Short · → · Far bank Archer �
 |---|---|---|
 | **Minutes until the first hero acts** |  | 10 or less |
 | **Minutes for scenes 1, 2 and 3** |  | 2–3 hours at most |
-| **Cake tiers left** | ☐☐☐☐☐ | 3 or 4 |
-| **Rounds in the fight** |  | 3 Easy · 4 Normal |
+| **Cake tiers left** | ☐☐☐☐☐ | 3 to 5 |
+| **Rounds in the fight** |  | 4 Easy · 6 Normal |
 | **Heroes who dropped to 0 HP** |  | 0, rarely 1 |
-| **Potions and First Aid used** |  | 0 or 1 |
+| **Potions and First Aid used** |  | 0 to 3 |
 | **Longest wait for a turn** |  |  |
 | **Rules you had to look up** |  |  |
 | **A rule that stopped play** |  | none |
