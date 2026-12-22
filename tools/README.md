@@ -17,7 +17,13 @@ You only need this folder to change the game. Players and GMs can ignore it.
 1. Copy the changed pages from Claude Design to `design`.
 2. Run `python3 tools/build_pdf.py` and `python3 tools/rules_text.py`.
 3. Add the version to `CHANGELOG.md` and update the number in `README.md`.
-4. Commit, and add a tag with the version number.
+4. Commit with the number at the start of the title, like `v1.5.2: Healing Wave reaches Adjacent allies`.
+5. Add the tag:
+
+```
+git tag v1.5.2
+git push origin v1.5.2
+```
 
 ## Test the fights
 

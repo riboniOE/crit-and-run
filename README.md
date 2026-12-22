@@ -41,5 +41,4 @@ Pages marked **Core** work in any setting. Pages marked **Medieval** belong to t
 
 ## Older versions
 
-Every saved version has a tag, from v1 to v1.5.2. To see what changed between two of them, put their numbers at the end of this link:
-[compare/v1.5.1...v1.5.2](https://github.com/riboniOE/crit-and-run/compare/v1.5.1...v1.5.2)
+Every version is one commit, with its number in the title. Open the [list of versions](https://github.com/riboniOE/crit-and-run/commits/main) and choose one to see what changed. The rule changes are in the files that start with `rules`.
