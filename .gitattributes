@@ -4,4 +4,5 @@ design/canvas.json linguist-generated=true
 *.pdf binary
 *.png binary
 *.jpg binary
+*.mp4 binary
 *.ttf binary

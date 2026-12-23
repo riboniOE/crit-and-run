@@ -8,6 +8,14 @@ A tabletop RPG for people who have never played one: learn it in 10 minutes, pla
 
 ![The ten pages of the game](pdf/preview.jpg)
 
+## Watch the tutorials
+
+<a href="video/Crit-and-Run-Player-Tutorial.mp4?raw=true"><img src="video/player-tutorial.jpg" alt="Player tutorial" width="400"></a> <a href="video/Crit-and-Run-Game-Master-Tutorial.mp4?raw=true"><img src="video/game-master-tutorial.jpg" alt="Game Master tutorial" width="400"></a>
+
+**[For players](video/Crit-and-Run-Player-Tutorial.mp4?raw=true)** (2:39) · **[For Game Masters](video/Crit-and-Run-Game-Master-Tutorial.mp4?raw=true)** (2:24)
+
+Click a picture to download the video. Both show v1.5.6.
+
 ## Play your first mission
 
 You need 3–5 players, a Game Master (GM) and four kinds of dice: d4, d6, d8 and d20.
@@ -34,6 +42,7 @@ Pages marked **Core** work in any setting. Pages marked **Medieval** belong to t
 | Folder | What it is |
 |---|---|
 | [pdf](pdf) | The books, ready to print. Always the current version. |
+| [video](video) | The two tutorial videos, for players and for Game Masters. |
 | [rules](rules) | A text copy of every page. It shows exactly which sentence changed between two versions. |
 | [design](design) | The pages themselves, made in Claude Design. |
 | [data](data) | The rules, hero sheet, items and enemies as data files, for apps like an online tabletop. [How to use them](data/README.md). |
