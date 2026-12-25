@@ -11,7 +11,7 @@ To test with more than one model, change the three SETTINGS lines, so each one p
 | 3 | Silvain, Marn, Wren | Veteran Heroes (last line of page 9) | number 41 |
 
 ```
-You are going to playtest a tabletop RPG called Crit & Run (v1.5.6). The attached PDF is the whole game, 10 pages:
+You are going to playtest a tabletop RPG called Crit & Run (v1.5.7). The attached PDF is the whole game, 10 pages:
 1 Your Hero · 2 How To Play · 3 Run The Game · 4 Game Tables · 5 Build The Challenges · 6 Bestiary · 7 Starter Heroes · 8 Veteran Heroes · 9 First Mission · 10 First Playtest
 Read every page before you start. If the text looks scrambled, look at the pages as images.
 
@@ -57,6 +57,7 @@ Only report what happened while you played, or what you can prove with a quote f
 DECIDED ON PURPOSE, DON'T REPORT THESE
 - Fights are long on purpose: about 4 or 5 rounds at levels 1–2, 8 to 10 at levels 3–4 and 13 at level 5.
 - Levels 2 and 3 use the same Threat per hero.
+- Every enemy rolls its own Initiative. One roll per kind of enemy was tried and did not work well.
 - First Aid has no limit. Burning, or a hit while you're down, can kill. All damage reduction caps at −3.
 - At each level, a hero can pick an ability from any class.
 - Heavy weapons hit a little harder: they cost more, fill both weapon slots and leave no hand for a shield.

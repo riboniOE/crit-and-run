@@ -102,7 +102,7 @@
       {"id": "attack", "label": "Attack", "roll": "1d20 + attack", "against": "defense"},
       {"id": "damage", "label": "Damage", "roll": "tier.damage + tier.damageBonus"},
       {"id": "dodge", "label": "Dodge", "roll": "1d20 + defense - 10", "against": "the reaction's total", "note": "Only against reactions."},
-      {"id": "initiative", "label": "Initiative", "roll": "1d20 + tier.initiative", "note": "One roll for each kind of enemy."}
+      {"id": "initiative", "label": "Initiative", "roll": "1d20 + tier.initiative", "note": "One roll for each enemy."}
     ]
   }
 }

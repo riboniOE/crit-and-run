@@ -47,6 +47,6 @@ g++ -O3 -std=c++17 -o fight_sim fight_sim.cpp
 | `foe L=1` | Which enemies are harder or easier than their Threat says |
 | `wpn` | The weapons against each other |
 
-Options go at the end: `N=20000` is the number of fights, and `aid=6` lets heroes use First Aid when they have AP to spare.
+Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6.
 
 `second_sim.cpp` is a simpler simulator, written on its own. If both give the same numbers, the results can be trusted.

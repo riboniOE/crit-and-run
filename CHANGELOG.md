@@ -2,6 +2,14 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.7 · 25 December 2026
+
+**Every enemy rolls its own Initiative** (item 162). One roll for each kind of enemy did not work well.
+
+- New enemies roll when they arrive. They no longer act with the enemy that called them.
+- Elites and Bosses still get +2, and heroes still win ties.
+- Fights last as many rounds as before. Groups of the same enemy are a little less dangerous, because they no longer all act at once.
+
 ## v1.5.6 · 22 December 2026
 
 Fixes from six playtests of v1.5.5 (items 145–161).

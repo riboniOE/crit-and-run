@@ -12,7 +12,7 @@
     {"id": "attack", "name": "Attack", "text": "1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1."},
     {"id": "dodge", "name": "Dodge", "text": "1d20 + (Defense − 10), free, but only against reactions."},
     {"id": "at0Hp", "name": "At 0 HP", "text": "Out: dead, fled or down. The last enemy standing gives up at half HP, unless it's a Boss or mindless.", "lastEnemy": {"givesUpAt": "half max HP", "except": ["boss", "mindless"]}},
-    {"id": "initiative", "name": "Initiative", "text": "One 1d20 per kind of enemy, named or not, +2 for Elites and Bosses, heroes win ties. New ones act with their caller."},
+    {"id": "initiative", "name": "Initiative", "text": "Each enemy rolls its own 1d20, +2 for Elites and Bosses, heroes win ties. New ones roll when they arrive."},
     {"id": "conditions", "name": "Conditions", "text": "A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either."},
     {"id": "trickyMoments", "name": "Tricky moments", "text": "The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack."}
   ],

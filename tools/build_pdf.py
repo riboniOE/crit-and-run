@@ -26,7 +26,7 @@ def main(out):
     version=re.search(r'>(v\d[\d.]*)</span>',open(f'{DESIGN}/Main.dc.html',encoding='utf-8').read()).group(1)
     everything=PdfWriter(); n=0; shots=[]
     with sync_playwright() as p:
-        b=browser(p); pg=b.new_page(viewport={'width':794,'height':1123})
+        b=browser(p); pg=b.new_page(viewport={'width':794,'height':1123},offline=True) # offline, so every page uses the fonts in design/assets
         for file,title,pages in BOOKS:
             book=PdfWriter()
             for name,_ in pages:

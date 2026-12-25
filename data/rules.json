@@ -15,7 +15,7 @@
     {"id": "combat", "name": "Combat", "turns": true, "ap": true, "enemiesAct": true, "text": "Initiative 1d20 + Mind, highest first, heroes win ties."}
   ],
   "actionPoints": {"perRound": 5, "refill": "when the turn starts", "unspent": "pays for reactions until the next turn", "text": "5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one."},
-  "initiative": {"roll": "1d20 + initiative", "order": "highest first", "ties": "heroes", "enemies": "one roll per kind of enemy"},
+  "initiative": {"roll": "1d20 + initiative", "order": "highest first", "ties": "heroes", "enemies": "one roll per enemy, new ones when they arrive"},
   "limits": [
     {"id": "turn", "resets": "when your turn starts"},
     {"id": "round", "resets": "when a new round starts"},

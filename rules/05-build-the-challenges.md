@@ -39,7 +39,7 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 | **Attack** | 1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1. |
 | **Dodge** | 1d20 + (Defense − 10), free, but only against reactions. |
 | **At 0 HP** | Out: dead, fled or down. The last enemy standing gives up at half HP, unless it's a Boss or mindless. |
-| **Initiative** | One 1d20 per kind of enemy, named or not, +2 for Elites and Bosses, heroes win ties. New ones act with their caller. |
+| **Initiative** | Each enemy rolls its own 1d20, +2 for Elites and Bosses, heroes win ties. New ones roll when they arrive. |
 | **Conditions** | A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either. |
 | **Tricky moments** | The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack. |
 

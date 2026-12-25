@@ -97,6 +97,6 @@ Characters level from 1 to 5. Level them up every 1–2 sessions: after a missio
 
 *For Players Too*
 
-**Action Points (AP):** what a hero spends on actions. 5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one. **Turn:** one hero's or enemy group's go. **Round:** everyone has had one turn. **Scene:** one place or situation, until the GM moves on. **Combat:** from Initiative until the fight ends; 1/combat abilities come back after every 5 rounds. **Mission:** one adventure with a goal. **Session:** one evening of play.
+**Action Points (AP):** what a hero spends on actions. 5 per round: it refills at the start of the hero's turn, and AP left over pays for reactions until the next one. **Turn:** one hero's or enemy's go. **Round:** everyone has had one turn. **Scene:** one place or situation, until the GM moves on. **Combat:** from Initiative until the fight ends; 1/combat abilities come back after every 5 rounds. **Mission:** one adventure with a goal. **Session:** one evening of play.
 
 **The promise:** learn in 10 minutes, play a mission in 2–3 hours, tactical enough to matter, light enough for new players. · Game Tables →
