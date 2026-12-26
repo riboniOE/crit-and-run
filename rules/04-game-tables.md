@@ -40,7 +40,7 @@ Look things up here during play: rulings for tricky moments, optional rules, wea
 
 **Pulp:** Hero Moment twice per session.
 
-**Grim:** no short rests; potions heal half.
+**Grim:** no short rests; healing items heal half.
 
 **Comedy:** at 0 HP you're flattened: pop up next round at 1 HP. A natural 1 is a cartoon mishap: Stunned, no damage.
 
@@ -61,10 +61,10 @@ Only weapons have a rarity, and they stay Light, Medium or Heavy. Most heroes us
 | Rarity | Benefits | Hero level | Cost |
 |---|---|---|---|
 | **Common** | None | 1–5 | Weapon price |
-| **Special** | 1 Special | 3–5 | +500 G |
-| **Legendary** | 1 Special + 1 Legendary | 5 | +5000 G, rarely sold |
+| **Special** | 1 Special | 3–5 | +500 coins |
+| **Legendary** | 1 Special + 1 Legendary | 5 | +5000 coins, rarely sold |
 
-No benefit drops an AP cost below 1. Legendary weapons are unique and named, like Northwind, a Legendary ice bow.
+No benefit drops an AP cost below 1. Legendary weapons are unique and named, like Northwind.
 
 | Legendary | Effect |
 |---|---|
@@ -82,15 +82,15 @@ Each Legendary benefit works once per session.
 
 *Same In Every Setting*
 
-**Starting kit (suggested):** each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold. Items are on Your Hero, rules on How To Play. No Heavy armor yet.
+**Starting kit (suggested):** each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 coins. Items are on Your Hero, rules on How To Play. No Heavy armor yet.
 
-**Higher-level start:** tick up to that level (+5 HP per new level). Take the starting kit, plus **Level 3–4:** 50 G and 1 Greater consumable, or **Level 5:** 150 G and 1 Special weapon.
+**Higher-level start:** tick up to that level (+5 HP per new level). Take the starting kit, plus **Level 3–4:** 50 coins + 1 Greater consumable, or **Level 5:** 150 coins + 1 Special weapon.
 
-**Crazy starts** (optional): each hero rolls 1d6. **1** Heirloom: a weapon, Special at level 3 · **2** Debt: +50 G, a collector comes later · **3** Pet: Advantage on one roll per scene · **4** Wanted: a bounty on you · **5** Secret map: one hidden route · **6** Lucky coin: 1 reroll per session.
+**Crazy starts** (optional): roll 1d6 each. **1** Heirloom: a weapon, Special at level 3 · **2** Debt: +50 coins, a collector comes later · **3** Pet: Advantage on one roll per scene · **4** Wanted: a bounty on you · **5** Secret map: one hidden route · **6** Lucky coin: 1 reroll per session.
 
-**Money:** three coins in every setting, always worth the same: **Gold** 1 · **Silver** 0.5 · **Bronze** 0.1 (2 Silver or 10 Bronze = 1 Gold). Other settings rename the coins, never their values.
+**Money:** every setting has three coins, always worth 1, 0.5 and 0.1 (names on Your Hero). “50 coins” means the coin worth 1.
 
-Prices are on Your Hero. A mission pays each hero about 50 G × their level. Used consumables never come back: heroes buy new ones at a market between missions.
+Prices are on Your Hero. A mission pays each hero about 50 coins × their level. Used consumables never come back: heroes buy new ones at a market between missions.
 
 ## Example rolls outside combat
 
@@ -98,12 +98,12 @@ Prices are on Your Hero. A mission pays each hero about 50 G × their level. Use
 
 **Climb a rough wall:** Body + Athletics *vs 10*
 
-**Pick a lock (with Lockpicks):** Reflex + Sleight of Hand *vs 15*
+**Pick a lock (with the right tool):** Reflex + Sleight of Hand *vs 15*
 
 **Spot an ambush:** Mind + Awareness *vs 15*
 
-**Recall an old legend:** Mind + Knowledge *vs 10*
+**Recall an old story:** Mind + Knowledge *vs 10*
 
 **Talk a wary guard down:** Social + Persuasion *vs 15*
 
-**Lie to a suspicious noble:** Social + Deception *vs their Insight*
+**Lie to a suspicious official:** Social + Deception *vs their Insight*

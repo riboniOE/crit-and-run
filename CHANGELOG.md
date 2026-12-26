@@ -2,6 +2,16 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.9 · 26 December 2026
+
+**The core pages fit every setting** (item 164). No rules or numbers changed, only words.
+
+- Prices and rewards on the core pages say "50 coins" instead of "50 G". Every setting still has three coins worth 1, 0.5 and 0.1, with its own names on Your Hero.
+- Shield: no Two-Handed weapons or weapons marked No shield. The Bow on Your Hero now has that mark. It never worked with a shield, and crossbows still do.
+- "Potions" are now "healing items", and "spells" are now "magic".
+- The examples fit any setting: a bar fight, an old story, a suspicious official. The magic bow Northwind is no longer called an ice bow.
+- The side tab with the setting's name sits a little lower, below the round corner of its frame.
+
 ## v1.5.8 · 26 December 2026
 
 **Setting content has its own look** (item 163). No rules changed.

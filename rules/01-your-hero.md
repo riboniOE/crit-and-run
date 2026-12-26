@@ -114,7 +114,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 |---|---|---|---|---|
 | ☐ Throwing knives ☐ Sling *Silent* | 2 | 1d4 | 3 | Light |
 | ☐ Hand crossbow *Reload* | 2 | 1d6 | 3 | Light |
-| ☐ Bow ☐ Javelin ☐ Crossbow *Reload* ☐ Throwing axe | 3 | 1d6+1 | 2 | Medium |
+| ☐ Bow *No shield* ☐ Javelin ☐ Crossbow *Reload* ☐ Throwing axe | 3 | 1d6+1 | 2 | Medium |
 | ☐ Longbow ☐ Heavy crossbow *Reload* *All Two-Handed* | 3 | 1d8+1 | 1 | Heavy |
 | ☐ **Bolas** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 | Light |
 | **Range:** Light & thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |

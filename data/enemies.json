@@ -9,7 +9,7 @@
   ],
   "rules": [
     {"id": "apAndWeapons", "name": "AP and weapons", "text": "Same AP costs as heroes: Light attacks 2, Medium and Heavy 3. Spare AP pays for Aim now or reactions later."},
-    {"id": "attack", "name": "Attack", "text": "1d20 + Attack vs the hero's Defense, for weapons and spells. Max Aim per attack: Light 3, Medium 2, Heavy 1."},
+    {"id": "attack", "name": "Attack", "text": "1d20 + Attack vs the hero's Defense, for weapons and magic. Max Aim per attack: Light 3, Medium 2, Heavy 1."},
     {"id": "dodge", "name": "Dodge", "text": "1d20 + (Defense − 10), free, but only against reactions."},
     {"id": "at0Hp", "name": "At 0 HP", "text": "Out: dead, fled or down. The last enemy standing gives up at half HP, unless it's a Boss or mindless.", "lastEnemy": {"givesUpAt": "half max HP", "except": ["boss", "mindless"]}},
     {"id": "initiative", "name": "Initiative", "text": "Each enemy rolls its own 1d20, +2 for Elites and Bosses, heroes win ties. New ones roll when they arrive."},

@@ -77,7 +77,7 @@
     "naturalOne": {"alwaysMisses": true, "melee": "you fall prone", "ranged": "the weapon jams (2 AP to clear and reload)", "magic": "a side effect (GM's call)", "text": "always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear and reload) · magic: a side effect (GM's call)."}
   },
   "damage": {"maxReduction": 3, "minimum": 1, "half": "armor first, then halve", "rounding": "down", "text": "Armor cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down."},
-  "armorLimits": {"text": "Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine)."},
+  "armorLimits": {"text": "Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or weapons marked No shield."},
   "conditions": [
     {"id": "burning", "name": "Burning", "effect": {"damageEachRound": 1, "at": "the end of each round, starting next round"}, "ends": "when it is put out", "text": "1 damage at the end of each round, starting next round, until put out"},
     {"id": "frozen", "name": "Frozen", "effect": {"changeZoneApExtra": 1}, "ends": "afterYourNextTurn", "text": "+1 AP to change zones"},
@@ -142,7 +142,7 @@
     "attributeMax": 5,
     "text": "+5 max HP, one class ability and one universal ability. A player may also swap one earlier ability for another in the same row and category. Attribute Growth can repeat, up to +5."
   },
-  "missionPay": {"goldPerLevel": 50, "text": "A mission pays each hero about 50 G × their level."},
+  "missionPay": {"goldPerLevel": 50, "text": "A mission pays each hero about 50 coins × their level."},
   "gm": {
     "criticalFailures": [
       {"id": "melee", "name": "Melee", "text": "Falls prone: 1 AP to stand up"},
@@ -185,14 +185,14 @@
     {"id": "nightmare", "name": "Nightmare", "text": "Sanity 5. Lose 1 to horror or a fallen ally; at 0, flee the scene."},
     {"id": "superHero", "name": "Super Hero", "text": "3 lives, full heal at 0 HP."},
     {"id": "pulp", "name": "Pulp", "text": "Hero Moment twice per session."},
-    {"id": "grim", "name": "Grim", "text": "no short rests; potions heal half."},
+    {"id": "grim", "name": "Grim", "text": "no short rests; healing items heal half."},
     {"id": "comedy", "name": "Comedy", "text": "at 0 HP you're flattened: pop up next round at 1 HP. A natural 1 is a cartoon mishap: Stunned, no damage."}
   ],
   "crazyStarts": {
     "die": "1d6",
     "table": [
       {"roll": 1, "text": "Heirloom: a weapon, Special at level 3"},
-      {"roll": 2, "text": "Debt: +50 G, a collector comes later"},
+      {"roll": 2, "text": "Debt: +50 coins, a collector comes later"},
       {"roll": 3, "text": "Pet: Advantage on one roll per scene"},
       {"roll": 4, "text": "Wanted: a bounty on you"},
       {"roll": 5, "text": "Secret map: one hidden route"},

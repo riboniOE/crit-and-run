@@ -41,7 +41,7 @@ Split each scene into a few zones that matter: rooms, rooftops, cover, a console
 - Nobody gets past a hero who holds a door. You may block a route or raise its cost.
 - **Reactions:** 1 AP saved from the creature's turn, 1 per round, none before its first turn. Changing zones lets each enemy in the zone attack. **Dodge** (Reflex + Dodge) equal to or above the roll, or a natural 20, cancels a hit, even a crit. It uses the hero's own reaction, except against reactions.
 
-Example: a tavern brawl seen from the hero (H), with the range you need for each zone.
+Example: a bar fight seen from the hero (H), with the range you need for each zone.
 
 **Bar** cover · H E · Adjacent · same zone · → · **Tables** difficult · E E · Short · 1 zone · → · **Stairs** climb · Medium · 2 zones · → · **Balcony** · E · Long · 3+ zones
 

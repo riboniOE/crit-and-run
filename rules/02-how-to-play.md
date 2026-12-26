@@ -42,7 +42,7 @@ Pick 2 to be Trained.
 
 ### 5 · Gear
 
-2 weapons, L/M armor, shield, 5 utility, ● + ●● consumable, 1d20 + 5 G
+2 weapons, L/M armor, shield, 5 utility, ● + ●● consumable, 1d20 + 5 coins
 
 ### 6 · Defense & HP
 
@@ -90,7 +90,7 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Armor** cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down.
 
-**Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or bows (crossbows are fine).
+**Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or weapons marked No shield.
 
 **Natural 20 or inside your Aim range:** automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts. **Natural 1:** always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear and reload) · magic: a side effect (GM's call). On a skill roll, a natural 20 works, plus a small bonus.
 
@@ -155,7 +155,7 @@ Each character benefits from one Morale Action per round. Different abilities ad
 
 **First Aid** (2 AP): Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4.
 
-Potions and healing abilities add to this.
+Healing items and abilities add to this.
 
 ## Consumable rules
 

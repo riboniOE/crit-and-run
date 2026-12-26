@@ -130,7 +130,7 @@
     "consumables": {"minor": 1, "regular": 1},
     "gold": "1d20 + 5",
     "extraByLevel": {"3": {"gold": 50, "consumables": {"greater": 1}}, "5": {"gold": 150, "specialWeapons": 1}},
-    "text": "each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 Gold."
+    "text": "each new hero picks 2 weapons (or 1 Heavy), Light or Medium armor, a shield, 5 utility items and 2 consumables (one Minor, one Regular), and starts with 1d20 + 5 coins."
   },
   "ammo": {"counted": false, "text": "No ammo to count"}
 }
