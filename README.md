@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.6.0** · **[Open the Medieval game (PDF, 10 pages)](pdf/Crit-and-Run-All-Books.pdf)** · **[Open the Cyberpunk game (PDF, 10 pages)](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf)** · [What changed](CHANGELOG.md)
+**Current version: v1.6.0** · **[Open the Medieval game (PDF, 10 pages)](pdf/Crit-and-Run-Medieval-All-Books.pdf)** · **[Open the Cyberpunk game (PDF, 10 pages)](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf)** · [What changed](CHANGELOG.md)
 
 ![The ten pages of the game](pdf/preview.jpg)
 
@@ -20,7 +20,7 @@ Click a picture to download the video.
 
 You need 3–5 players, a Game Master (GM) and four kinds of dice: d4, d6, d8 and d20.
 
-1. Print the [PDF](pdf/Crit-and-Run-All-Books.pdf), or open it on a tablet.
+1. Print the [PDF](pdf/Crit-and-Run-Medieval-All-Books.pdf), or open it on a tablet.
 2. Each player picks a hero from page 7, Starter Heroes. The numbers are already filled in.
 3. Put page 2, How To Play, on the table.
 4. The GM reads page 3, Run The Game, and page 9, First Mission.

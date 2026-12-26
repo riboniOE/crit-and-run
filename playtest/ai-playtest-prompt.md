@@ -1,6 +1,6 @@
 # AI playtest prompt
 
-Give the model [the PDF with all books](../pdf/Crit-and-Run-All-Books.pdf) and paste the prompt below.
+Give the model [the PDF with all books](../pdf/Crit-and-Run-Medieval-All-Books.pdf) and paste the prompt below.
 
 To test with more than one model, change the three SETTINGS lines, so each one plays a different game:
 

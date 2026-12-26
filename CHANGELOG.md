@@ -10,6 +10,7 @@ Item numbers point to the project's backlog.
 - Every number is the same as in Medieval. Classes, abilities, gear, enemies and heroes have new names and stories. Hacking replaces magic, and money is Creds, Halves and Bits.
 - The enemies include synths: artificial people, built to work, who ran away.
 - A new First Mission, The Robot Cat Job.
+- The PDF with all Medieval books is now called `Crit-and-Run-Medieval-All-Books.pdf`, like the Cyberpunk one.
 - For apps: `data/settings/cyberpunk.json` has the Cyberpunk names and texts, with the same ids. The other data files did not change.
 
 ## v1.5.9 · 26 December 2026
