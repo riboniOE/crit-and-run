@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the PDFs in pdf/ from the pages in design/, plus a preview picture. It stops if a page no longer fits on A4, or if text is cut off in a box.
+"""Makes the PDFs in pdf/ from the pages in design/, plus a preview picture for each setting. It stops if a page no longer fits on A4, or if text is cut off in a box.
 Usage: python3 tools/build_pdf.py [output folder]"""
 import os,re,shutil,sys,tempfile
 from playwright.sync_api import sync_playwright
@@ -11,6 +11,9 @@ BOOKS=[('Hero-Handbook',"Hero's Handbook",[('Main','Your Hero'),('Page2','How To
        ('Game-Master-Handbook',"Game Master's Handbook",[('GM1','Run The Game'),('GM2','Game Tables')]),
        ('Enemies-Handbook','Enemies Handbook',[('Monsters1','Build The Challenges'),('Monsters2','Bestiary')]),
        ('Compendium-Handbook','Compendium Handbook',[('Compendium1','Starter Heroes'),('Compendium2','Veteran Heroes'),('Compendium3','First Mission'),('Compendium4','First Playtest')])]
+# setting: how its pages start in design. Core pages are the same in every setting
+SETTINGS={'Cyberpunk':'Cyber'}
+CORE={'Page2','GM1','GM2'}
 def browser(p):
     path=os.environ.get('CHROME') or shutil.which('google-chrome') or shutil.which('chromium') or shutil.which('chrome')
     return p.chromium.launch(executable_path=path) if path else p.chromium.launch()
@@ -21,13 +24,14 @@ def page_html(name):
     m=re.sub(r'<script.*?</script>','',m,flags=re.S)
     for t in ('<x-dc>','</x-dc>','<helmet>','</helmet>'): m=m.replace(t,'')
     return m.replace('</style>','@page{size:794px 1123px;margin:0}html,body{margin:0}\n</style>',1)
-def main(out):
+def main(out,setting=None):
+    first=SETTINGS.get(setting,''); books=[(f,t,[(n if n in CORE else first+n,x) for n,x in l]) for f,t,l in BOOKS]; name_all=f'Crit-and-Run-{setting}-All-Books' if setting else 'Crit-and-Run-All-Books'
     os.makedirs(out,exist_ok=True); tmp=tempfile.mkdtemp()
     version=re.search(r'>(v\d[\d.]*)</span>',open(f'{DESIGN}/Main.dc.html',encoding='utf-8').read()).group(1)
     everything=PdfWriter(); n=0; shots=[]
     with sync_playwright() as p:
         b=browser(p); pg=b.new_page(viewport={'width':794,'height':1123},offline=True) # offline, so every page uses the fonts in design/assets
-        for file,title,pages in BOOKS:
+        for file,title,pages in books:
             book=PdfWriter()
             for name,_ in pages:
                 h=f'{tmp}/{name}.html'; open(h,'w',encoding='utf-8').write(page_html(name))
@@ -42,12 +46,14 @@ def main(out):
             top=everything.add_outline_item(title,n)
             for i,(_,t) in enumerate(pages): everything.add_outline_item(t,n+i,parent=top)
             n+=len(pages); label=file.replace('-',' ')
-            book.add_metadata({'/Title':f'Crit and Run {version} - {label}'}); book.write(f'{out}/Crit-and-Run-{file}.pdf')
-        everything.compress_identical_objects(); everything.add_metadata({'/Title':f'Crit and Run {version} - All Books'}); everything.write(f'{out}/Crit-and-Run-All-Books.pdf')
+            book.add_metadata({'/Title':f'Crit and Run {version} - {label}'})
+            if not setting: book.write(f'{out}/Crit-and-Run-{file}.pdf')
+        everything.compress_identical_objects(); everything.add_metadata({'/Title':f'Crit and Run {version} - {setting+" - " if setting else ""}All Books'}); everything.write(f'{out}/{name_all}.pdf')
         pg.set_viewport_size({'width':1990,'height':1140}); h=f'{tmp}/preview.html'
         open(h,'w').write('<body style="margin:0;padding:14px;background:#C9D6EA;display:grid;grid-template-columns:repeat(5,1fr);gap:14px">'+''.join(f'<img src="file://{s}" style="width:100%;display:block">' for s in shots))
-        pg.goto('file://'+h); pg.wait_for_timeout(500); pg.screenshot(path=f'{out}/preview.jpg',type='jpeg',quality=82,full_page=True); b.close()
-    assert len(PdfReader(f'{out}/Crit-and-Run-All-Books.pdf').pages)==n
-    shutil.rmtree(tmp); print(f'{version}: {n} pages, five PDFs and a preview in {out}')
+        pg.goto('file://'+h); pg.wait_for_timeout(500); pg.screenshot(path=f"{out}/preview{'-'+setting.lower() if setting else ''}.jpg",type='jpeg',quality=82,full_page=True); b.close()
+    assert len(PdfReader(f'{out}/{name_all}.pdf').pages)==n
+    shutil.rmtree(tmp); print(f'{version}: {n} pages, {"one PDF" if setting else "five PDFs"} and a preview for {setting or "Medieval"} in {out}')
 if __name__=='__main__' and any(x.startswith('-') for x in sys.argv[1:]): print(__doc__); sys.exit()
-if __name__=='__main__': main(os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else ROOT+'/pdf')
+if __name__=='__main__':
+    for s in (None,*SETTINGS): main(os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else ROOT+'/pdf',s)

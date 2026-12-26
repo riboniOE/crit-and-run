@@ -6,6 +6,7 @@ from playwright.sync_api import sync_playwright
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES=[('Main','01-your-hero'),('Page2','02-how-to-play'),('GM1','03-run-the-game'),('GM2','04-game-tables'),('Monsters1','05-build-the-challenges'),('Monsters2','06-bestiary'),
        ('Compendium1','07-starter-heroes'),('Compendium2','08-veteran-heroes'),('Compendium3','09-first-mission'),('Compendium4','10-first-playtest')]
+SETTINGS={'cyberpunk':'Cyber'}  # folder in rules: how its pages start in design. Core pages are only in rules itself
 JS=r'''()=>{
 const st=e=>getComputedStyle(e), sq=s=>s.replace(/[\s\u00a0]+/g,' ');
 const flex=e=>/flex|grid/.test(st(e).display), hidden=e=>st(e).display==='none';
@@ -17,7 +18,7 @@ const GREY='rgb(80, 103, 138)', SGf=e=>/^"?Space Grotesk/.test(st(e).fontFamily)
 // small titles inside boxes: written in the title font, not all in capitals
 function title(e){const x=nice(e.textContent); if(!x||x.length>130||!/[a-z]/.test(x)||e.querySelector('table,ul,ol')||e.closest('table')||[...e.querySelectorAll('*')].some(c=>st(c).display.includes('grid'))) return false; let sg=0,all=0,first=null;
   const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT); while(w.nextNode()){const n=w.currentNode; const L=n.data.trim().length; if(!L) continue; const f=SGf(n.parentElement); if(first===null)first=f; all+=L; if(f) sg+=L;}
-  const bg=st(e).backgroundColor; const dark=!/rgba\(0, 0, 0, 0\)|rgb\(255, 255, 255\)/.test(bg); return !!first&&(sg/all>0.8||(dark&&flex(e)&&sg/all>0.25)); }
+  const bg=st(e).backgroundColor; const dark=!/rgba\(0, 0, 0, 0\)|rgb\(255, 255, 255\)/.test(bg); return !!first&&(sg/all>0.8||(dark&&flex(e)&&sg/all>0.1)); }
 // small drawn shapes: checkboxes and AP circles
 const shape=e=>{ if(e.tagName!=='SPAN'||e.textContent.trim()) return null; const r=e.getBoundingClientRect(),c=st(e);
   if(r.width<4||r.width>24||r.height>24||Math.abs(r.width-r.height)>3) return null;
@@ -77,11 +78,11 @@ def clean(path):
     for t in ('<x-dc>','</x-dc>','<helmet>','</helmet>'): m=m.replace(t,'')
     return m
 def words(s): return sorted(re.findall(r"[^\W_]+",s.lower()))
-def main(src,out):
+def main(src,out,pages):
     os.makedirs(out,exist_ok=True); bad=0
     with sync_playwright() as p:
         b=browser(p); pg=b.new_page(viewport={'width':794,'height':1123})
-        for page,name in PAGES:
+        for page,name in pages:
             f=f'{src}/{page}.dc.html'
             if not os.path.exists(f): continue
             pg.set_content(clean(f)); md,plain=pg.evaluate(JS)
@@ -94,4 +95,5 @@ def main(src,out):
     print('text copy written to',out,'' if not bad else f'({bad} pages to check)')
 if __name__=='__main__' and any(x.startswith('-') for x in sys.argv[1:]): print(__doc__); sys.exit()
 if __name__=='__main__':
-    a=sys.argv[1:]; main(a[0] if a else ROOT+'/design', a[1] if len(a)>1 else ROOT+'/rules')
+    a=sys.argv[1:]; src=a[0] if a else ROOT+'/design'; out=a[1] if len(a)>1 else ROOT+'/rules'; main(src,out,PAGES)
+    for s,first in SETTINGS.items(): main(src,f'{out}/{s}',[(first+p,n) for p,n in PAGES])

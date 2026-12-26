@@ -11,6 +11,7 @@ The rules, the hero sheet, the items and the enemies as JSON files, for apps suc
 | `items.json` | Weapons, armor, consumables, utility items, prices, starting kit and special weapons |
 | `enemies.json` | Tiers, bestiary, Threat, encounters, boss traits and twists |
 | `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
+| `settings/cyberpunk.json` | The names and texts of the Cyberpunk setting |
 | `example.mjs` | Calculates those ten heroes in JavaScript |
 | `claude-code` | A Claude Code skill that brings new versions into your app |
 
@@ -34,6 +35,12 @@ The full rules are in the [rules](../rules) folder, one text file per page.
 | `trigger` | Costs no AP. You can use it when `when` happens |
 
 `limit` says how often, like `{"uses": 1, "per": "combat"}`, and `limits` in `rules.json` says when each one resets. With `shared`, the whole party (or each target, or each kind of enemy) shares the same use.
+
+## Settings
+
+The main files are the Medieval setting. A file in `settings` has only what is different in another setting. Every id and every number stays the same, so a saved hero works in both.
+
+To load Cyberpunk, read the main files first. Then go through `settings/cyberpunk.json`, which has the same file and list names. Copy the fields of each entry over the entry with the same `id`, or the same `roll`. Lists without `id` and `roll` (`bossFights`, `loot`) have the same order as in the main file.
 
 ## The hero sheet
 

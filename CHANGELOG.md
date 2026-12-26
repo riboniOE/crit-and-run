@@ -2,6 +2,16 @@
 
 Item numbers point to the project's backlog.
 
+## v1.6.0 · 26 December 2026
+
+**A second setting: Cyberpunk.** No rules or numbers changed.
+
+- Seven new pages with a pink frame: Your Hero, Build The Challenges, Bestiary, Starter Heroes, Veteran Heroes, First Mission and First Playtest. Together with the three core pages they make a full book of 10 pages.
+- Every number is the same as in Medieval. Classes, abilities, gear, enemies and heroes have new names and stories. Hacking replaces magic, and money is Creds, Halves and Bits.
+- The enemies include synths: artificial people, built to work, who ran away.
+- A new First Mission, The Robot Cat Job.
+- For apps: `data/settings/cyberpunk.json` has the Cyberpunk names and texts, with the same ids. The other data files did not change.
+
 ## v1.5.9 · 26 December 2026
 
 **The core pages fit every setting** (item 164). No rules or numbers changed, only words.

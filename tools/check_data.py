@@ -2,28 +2,40 @@
 """Checks that data/ says the same as the printed pages (the text copies in rules/).
 It compares every text and number, checks that all ids exist, and calculates the ten ready-made heroes from the data alone.
 Usage: python3 tools/check_data.py            check everything
-       python3 tools/check_data.py --format   write the files again in the standard layout, one line per entry"""
-import json,os,re,sys
+       python3 tools/check_data.py --format   write the files again in the standard layout, one line per entry
+       python3 tools/check_data.py --setting cyberpunk   check only the pages and data of one setting. Without it, every setting is checked too"""
+import json,os,re,subprocess,sys
+from layout import dump
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); FILES=['system','rules','sheet','abilities','items','enemies','heroes']
 if any(a in('-h','--help') for a in sys.argv[1:]): print(__doc__); sys.exit()
 D={f:json.load(open(f'{ROOT}/data/{f}.json',encoding='utf-8')) for f in FILES}
 problems=[]
+SETTING=sys.argv[sys.argv.index('--setting')+1] if '--setting' in sys.argv else None; SETTINGS=sorted(f[:-5] for f in os.listdir(ROOT+'/data/settings'))
 def same(where,page,data,hint=''):
     if page!=data: problems.append(f'{where}: the page says {page!r}, the data says {data!r}.{" "+hint if hint else ""}')
 
 # ---------- layout of the files
-def dump(o,ind=0):
-    pad='  '*ind; one=json.dumps(o,ensure_ascii=False)
-    if isinstance(o,dict) and (ind==0 or (len(one)>150 and any(isinstance(v,(dict,list)) for v in o.values()))):
-        return '{\n'+',\n'.join(f'{pad}  {json.dumps(k)}: {dump(v,ind+1)}' for k,v in o.items())+f'\n{pad}}}'
-    if isinstance(o,list) and o and isinstance(o[0],dict): return '[\n'+',\n'.join(f'{pad}  {json.dumps(x,ensure_ascii=False)}' for x in o)+f'\n{pad}]'
-    return one
 if '--format' in sys.argv:
+    for s in SETTINGS: f=f'{ROOT}/data/settings/{s}.json'; o=json.load(open(f,encoding='utf-8')); open(f,'w',encoding='utf-8').write(dump(o)+'\n')
     for f in FILES: open(f'{ROOT}/data/{f}.json','w',encoding='utf-8').write(dump(D[f])+'\n')
+
+# ---------- a setting: its names and texts replace the ones of the same id, roll or place in the list
+if SETTING:
+    X=json.load(open(f'{ROOT}/data/settings/{SETTING}.json',encoding='utf-8'))
+    for f,lists in X.items():
+        if f in('id','name'): continue
+        for name,new in lists.items():
+            old=D[f][name]; key=next((k for k in('id','roll') if k in new[0]),None)
+            if key is None and len(old)!=len(new): problems.append(f'{SETTING}.json, {name}: needs {len(old)} entries, has {len(new)}')
+            for i,x in enumerate(new):
+                y=old[i] if key is None else next((y for y in old if y[key]==x[key]),None)
+                if y is None: problems.append(f'{SETTING}.json, {name}: {x[key]!r} does not exist'); continue
+                y.update(x)
+C=D['items']['money'][0]['short']
 
 # ---------- read the pages
 def plain(s): return re.sub(r'\s+',' ',s.replace('**','').replace('*','').replace('\u00a0',' ')).strip()
-PAGE={f[:2]:open(f'{ROOT}/rules/{f}',encoding='utf-8').read() for f in sorted(os.listdir(ROOT+'/rules'))}
+PAGE={f[:2]:open(f'{d}/{f}',encoding='utf-8').read() for d in [ROOT+'/rules']+([f'{ROOT}/rules/{SETTING}'] if SETTING else []) for f in sorted(os.listdir(d)) if f.endswith('.md')}
 def tables(p):
     out=[];cur=None
     for line in PAGE[p].split('\n'):
@@ -88,20 +100,20 @@ for t in T['01']:
                 if not w: problems.append(f'items.json: the weapon {x.strip()!r} is missing'); continue
                 printed[w['name']]=1; k='items.json, '+w['name']; d=w['damage']+(f"+{w['damageBonus']}" if w['damageBonus'] else '')
                 same(k,(num(r[1]),r[2],num(r[3]),r[4]),(w['ap'],d,w['aimMax'],w['type'].capitalize())); same(k+' critFrom',20-w['aimMax'],w['critFrom'])
-                same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
-                same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x else None,w.get('ignoresArmor'))
+                same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] or r[4]=='Heavy' and 'All Heavy weapons: Two-Handed' in everything else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
+                same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x or 'Shock hammer & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Shock hammer') else None,w.get('ignoresArmor'))
 same('items.json, weapons',len(printed),len(I['weapons']))
-prices={k.lower():int(v) for k,v in re.findall(r'(Light|Medium|Heavy) (\d+) G',PAGE['01'])}
-for w in I['weapons']: same(f"items.json, price of {w['name']}",1 if w['name']=='Bolas' else prices[w['type']],w['cost'])
+prices={k.lower():int(v) for k,v in re.findall(r'(Light|Medium|Heavy) (\d+) '+C,PAGE['01'])}
+for w in I['weapons']: same(f"items.json, price of {w['name']}",1 if w['id']=='bolas' else prices[w['type']],w['cost'])
 for r,a in zip(table('01','Armor')[1:],I['armor']):
     same('items.json, armor',(r[0].replace('☐ ',''),r[1].lower(),r[2],num(r[3])),(a['name'],a['type'],a['text'],a['cost']))
     m=a['modifiers'][0]; same('items.json, '+a['name'],r[2],f"−{m['add']} damage" if m['stat']=='armor' else f"+{m['add']} Defense")
 cons=re.findall(r'- ☐ \*\*(.+?)\.\*\* (.+?) (●+)$',PAGE['01'],re.M); dots={g['id']:g['dots'] for g in I['consumableGrades']}
-same('items.json, consumables',[(a,b,len(c)) for a,b,c in cons],[(c['name'],c['text'],dots[c['grade']]) for c in I['consumables']],'Check the effect too.')
+same('items.json, consumables',[(a,b,len(c)) for a,b,c in cons],sorted((c['name'],c['text'],dots[c['grade']]) for c in I['consumables']),'Check the effect too.')
 for c in I['consumables']:
     d=re.search(r'\d+d\d+',c['text'])
     if d: same('items.json, dice of '+c['name'],d.group(),c['effect'].get('heal') or c['effect'].get('damage'))
-same('items.json, grades',re.findall(r'●+ (Minor|Regular|Greater) (\d+) G',PAGE['01']),[(g['name'],str(g['cost'])) for g in I['consumableGrades']])
+same('items.json, grades',re.findall(r'●+ (Minor|Regular|Greater) (\d+) '+C,PAGE['01']),[(g['name'],str(g['cost'])) for g in I['consumableGrades']])
 same('items.json, utility items',re.findall(r'^- ☐ ([^*\n]+)$',PAGE['01'],re.M),[x['name'] for x in I['utility']])
 for p,first,l in (('04','Special benefit',I['specialBenefits']),('04','Legendary',I['legendaryBenefits'])): same('items.json, '+first,[tuple(r) for r in next(t for t in T[p] if t[0][0]==first and t[0][1]=='Effect')[1:]],[(x['name'],x['text']) for x in l])
 
@@ -141,7 +153,7 @@ for x in N['encounters']+N['bossFights']:
     for g in x['enemies']:
         e=ID.get(g['enemy'])
         if not e: problems.append(f"enemies.json: {g['enemy']!r} is not in the bestiary"); continue
-        total+=e['threat']*g['count']; n=e['name']; n=n if g['count']==1 else {'Wolf':'Wolves','Harpy':'Harpies'}.get(n,n+'s'); names.append((f"{g['count']} " if g['count']>1 else '')+n)
+        total+=e['threat']*g['count']; n=e['name']; n=n if g['count']==1 else {'Wolf':'Wolves','Harpy':'Harpies','Marksman':'Marksmen'}.get(n,n+'s'); names.append((f"{g['count']} " if g['count']>1 else '')+n)
     same('enemies.json, '+x.get('name','boss fight'),x['text'],' + '.join(names))
     if 'threat' in x: same('enemies.json, Threat of '+x['text'],total,x['threat'])
     elif not 10<=total<=12: problems.append(f"enemies.json: {x['name']} costs {total} Threat, not about 12")
@@ -209,9 +221,15 @@ for h in D['heroes']['heroes']:
         elif n.lower() not in card: problems.append(f"heroes.json, {h['name']}: {n} is not on the printed card")
 
 # ---------- 8. version
-page=re.search(r'>v(\d[\d.]*)</span>',open(ROOT+'/design/Main.dc.html',encoding='utf-8').read()).group(1); log=re.search(r'^## v([\d.]+)',open(ROOT+'/CHANGELOG.md',encoding='utf-8').read(),re.M).group(1)
+page=re.search(r'>v(\d[\d.]*)</span>',open(f"{ROOT}/design/{'Cyber' if SETTING=='cyberpunk' else ''}Main.dc.html",encoding='utf-8').read()).group(1); log=re.search(r'^## v([\d.]+)',open(ROOT+'/CHANGELOG.md',encoding='utf-8').read(),re.M).group(1)
 same('system.json, version',page,D['system']['version']); same('CHANGELOG.md, newest version',page,log)
 for f in FILES:
     if open(f'{ROOT}/data/{f}.json',encoding='utf-8').read()!=dump(D[f])+'\n': problems.append(f'{f}.json: run "python3 tools/check_data.py --format" to restore the layout')
-if problems: print(f'{len(problems)} problems:\n- '+'\n- '.join(problems)); sys.exit(1)
-print(f"OK. The data matches the pages of v{page}: {texts} texts, {cells} abilities, {len(I['weapons'])} weapons, {len(I['consumables'])} consumables, {len(E)} enemies, and all {len(D['heroes']['heroes'])} heroes calculate to their printed cards.")
+if not SETTING:
+    for s in SETTINGS:
+        f=f'{ROOT}/data/settings/{s}.json'
+        if open(f,encoding='utf-8').read()!=dump(json.load(open(f,encoding='utf-8')))+'\n': problems.append(f'{s}.json: run "python3 tools/check_data.py --format" to restore the layout')
+if SETTING: problems=[p for p in problems if 'to restore the layout' not in p]
+if problems: print(f'{SETTING or "Medieval"}: '+f'{len(problems)} problems:\n- '+'\n- '.join(problems)); sys.exit(1)
+print(f"{SETTING or 'Medieval'}: OK. The data matches the pages of v{page}: {texts} texts, {cells} abilities, {len(I['weapons'])} weapons, {len(I['consumables'])} consumables, {len(E)} enemies, and all {len(D['heroes']['heroes'])} heroes calculate to their printed cards.")
+if not SETTING: sys.exit(max((subprocess.run([sys.executable,__file__,'--setting',s]).returncode for s in SETTINGS),default=0))
