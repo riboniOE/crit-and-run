@@ -14,7 +14,7 @@ A tabletop RPG for people who have never played one: learn it in 10 minutes, pla
 
 **[For players](video/Crit-and-Run-Player-Tutorial.mp4?raw=true)** (2:39) · **[For Game Masters](video/Crit-and-Run-Game-Master-Tutorial.mp4?raw=true)** (2:24)
 
-Click a picture to download the video. Both show v1.5.6.
+Click a picture to download the video.
 
 ## Play your first mission
 

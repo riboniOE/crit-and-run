@@ -9,6 +9,7 @@ Item numbers point to the project's backlog.
 - Everything that belongs to the Medieval pack is inside an orange frame, with orange table headers and a side tab that says "Medieval". Core rules look the same as before.
 - Your Hero and Build The Challenges have both kinds, so they now say Core and Medieval at the top. Only the class abilities, the gear, the random encounters and the boss fights are framed.
 - A new setting pack only needs its own color and name.
+- The two tutorial videos no longer show a version number, so they stay right until a rule they show changes.
 
 ## v1.5.7 · 25 December 2026
 
