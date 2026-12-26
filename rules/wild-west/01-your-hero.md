@@ -114,7 +114,8 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 |---|---|---|---|---|
 | ☐ Throwing knives ☐ Slingshot *Silent* | 2 | 1d4 | 3 | Light |
 | ☐ Derringer *Reload* | 2 | 1d6 | 3 | Light |
-| ☐ Repeater *No shield* ☐ Revolver ☐ Carbine *Reload* ☐ Coach gun | 3 | 1d6+1 | 2 | Medium |
+| ☐ Repeater *No shield* ☐ Revolver ☐ Carbine *Reload* | 3 | 1d6+1 | 2 | Medium |
+| ☐ Coach gun *Burst, Reload* | 3 | 1d6 | 2 | Medium |
 | ☐ Long rifle ☐ Buffalo rifle *Reload* | 3 | 1d8+1 | 1 | Heavy |
 | ☐ **Lasso** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 | Light |
 | **Range:** Light, Revolver & Coach gun Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Reload ignores 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |

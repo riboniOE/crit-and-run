@@ -38,12 +38,14 @@ The full rules are in the [rules](../rules) folder, one text file per page.
 
 ## Settings
 
-The main files are the Medieval setting. A file in `settings` has only what is different in another setting. Every id and every number stays the same, so a saved hero works in all of them.
+The main files are the Medieval setting. A file in `settings` has only what is different in another setting. Every id stays the same, and so do the numbers, except for one gun in each setting (below). When a hero changes setting, load the weapon numbers again.
 
 To load a setting, read the main files first. Then go through its file, such as `settings/cyberpunk.json`, which has the same file and list names. Copy the fields of each entry over the entry with the same `id`, or the same `roll`. Lists without `id` and `roll` (`bossFights`, `loot`) have the same order as in the main file.
 
-Three settings have something special:
+Some settings have something special:
 
+- **Every setting in this folder:** one gun has the tag `burst` and hits everyone in the zone, allies too. It is `throwingAxe` in Cyberpunk, Wild West and Outer Space, `crossbow` in Buccaneering, and `heavyCrossbow` in Folclore. Its entry has its own numbers, and a ready-made hero who carries it has a new `expected`.
+- **Folclore:** `heavyCrossbow` is a Medium weapon that fills one slot, not two. A hero who picks a second weapon there carries too much in the other settings.
 - **Wild West and Outer Space:** the enemies `bandit` and `townGuard` have guns. They attack at Short range, as their `text` says, and `townGuard` loses the tag `reach`.
 - **Folclore:** the enemies `harpy`, `troll` and `minotaur` have a `peacefulEnd`. Below half HP, a hero can pay its `ap` and roll its `skill` against its `difficulty` to end the fight with that enemy. If your app doesn't know this field, show its `text`.
 - **Wild West and Folclore:** write the sign before the number, like $15 and R$15.

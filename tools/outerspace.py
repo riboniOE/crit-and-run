@@ -1,5 +1,5 @@
 """Writes the seven Outer Space pages, made from the Medieval pages in design/, and data/settings/outer-space.json.
-Every number is copied from Medieval. One thing plays differently: Raiders and Station guards have ray guns, so they can hit from the next zone.
+Every number is copied from Medieval, except the Scatter gun, which has Burst (see BURST_GUN in cyberpunk.py). One more thing plays differently: Raiders and Station guards have ray guns, so they can hit from the next zone.
 Test that in the simulator with guns=1. The script stops if a Medieval text it needs to replace is no longer there.
 It overwrites changes made by hand in those pages.
 Usage: python3 tools/outerspace.py"""
@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Energy Wall','Brutal Strike':'Meteor Strike','Counter Attac
 WEAPONS={'Dagger':'Laser knife','Club':'Wrench','Handaxe':'Hull cutter','Shortsword':'Claw glove','Sword':'Laser sword','Axe':'Laser axe','Spear':'Energy spear','Staff':'Gravity staff','Mace':'Magnet mace',
  'Rapier':'Needle blade','Flail':'Comet flail','Greataxe':'Asteroid drill','Greatsword':'Giant laser sword','Halberd':'Docking hook','Throwing knives':'Throwing discs','Sling':'Dart gun','Hand crossbow':'Pocket laser',
  'Bolas':'Tangle orbs','Bow':'Laser rifle','Javelin':'Ray gun','Crossbow':'Plasma rifle','Throwing axe':'Scatter gun','Longbow':'Long laser','Heavy crossbow':'Plasma cannon'}
+BURST='Scatter gun'  # the one gun with Burst
 ARMOR={'Leather':'Flight jacket','Chain mail':'Space suit','Plate':'Battle suit','Shield':'Energy shield'}
 UTIL={'Alchemy kit':'Chem set','Backpack':'Cargo pack','Grapnel':'Magnet hook',"Healer's kit":'Med scanner','Holy symbol':'Star crystal','Lantern':'Glow orb','Lockpicks':'Lock scrambler','Ration (Day)':'Space paste (Day)','Rope':'Tether',
  'Spellbook':'Thinking cap','Spyglass':'Star scope','Tinderbox':'Lighter','Tool kit':'Tool kit','Torch':'Flare','Waterskin':'Flask'}
@@ -93,7 +94,7 @@ def your_hero():
     t=t.replace('margin-left: 0"><span class="cb">','margin-left: 1px"><span class="cb">').replace('flex-direction: column; gap: 6px">','flex-direction: column; gap: 4px">')
     t=sub(t,' <span style="font-size: 8.5px; color: #50678A">No shield</span>','')
     t=t.replace('class="t sk" style="font-size: 10px"','class="t sk" style="font-size: 9.6px"')
-    gear=gear[:i]+t+gear[j:]; gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
+    gear=K.burst_row(gear[:i]+t+gear[j:],BURST); gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
     gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, Ray gun &amp; Scatter gun Short · other Medium Medium · Heavy Long · Laser rifle: no shield · All Heavy: Two-Handed · Comet flail &amp; Reload ignore 1 armor')
     i=gear.index('Armor</th>'); t=gear[i:]; gear=gear[:i].replace('width: 33%">','width: 41%">')
     x,y=t.split('</table>',1)
@@ -150,7 +151,7 @@ def heroes():
             c=c.replace('2 AP, 1/combat: −2 damage per hit this combat','2 AP, 1/combat: −2 damage per hit')
             staff='Gravity staff</b> '+C.SM('ignores 1 armor')
             if staff in c: c=sub(c,staff,staff.replace('Gravity staff','Staff'))
-            cards.append(re.sub(r'\b(\d+) G</b>',r'\1 S</b>',c).replace('Energy spear, Reach: as','Energy spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn').replace('only your first hit adds the +3','the first hit adds +3').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('>magic · Health','>mind magic · Health').replace('zone: 2d4 + Frozen','2d4 + Frozen'))
+            cards.append(K.burst_card(re.sub(r'\b(\d+) G</b>',r'\1 S</b>',c).replace('Energy spear, Reach: as','Energy spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn').replace('only your first hit adds the +3','the first hit adds +3').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('>magic · Health','>mind magic · Health').replace('zone: 2d4 + Frozen','2d4 + Frozen'),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True),ok=('Bows',))  # Count Velo bows politely
 
 VET=('10','14')  # rounds, from the simulator: vet aid=6 bess=1

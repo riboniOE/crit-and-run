@@ -101,7 +101,7 @@ for t in T['01']:
                 if not w: problems.append(f'items.json: the weapon {x.strip()!r} is missing'); continue
                 printed[w['name']]=1; k='items.json, '+w['name']; d=w['damage']+(f"+{w['damageBonus']}" if w['damageBonus'] else '')
                 same(k,(num(r[1]),r[2],num(r[3]),r[4]),(w['ap'],d,w['aimMax'],w['type'].capitalize())); same(k+' critFrom',20-w['aimMax'],w['critFrom'])
-                same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] or r[4]=='Heavy' and re.search('All Heavy( weapons)?: Two-Handed',everything) else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
+                same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload','Burst') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] or r[4]=='Heavy' and re.search('All Heavy( weapons)?: Two-Handed',everything) else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
                 same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x or 'Shock hammer & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Shock hammer') or 'Reload ignores 1 armor' in everything and 'Reload' in x or 'Coconut & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Coconut on a rope') or 'Comet flail & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Comet flail') else None,w.get('ignoresArmor'))
 same('items.json, weapons',len(printed),len(I['weapons']))
 prices={k.lower():int(v) for k,v in re.findall(r'(Light|Medium|Heavy) '+PRICE,PAGE['01'])}

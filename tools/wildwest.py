@@ -1,5 +1,5 @@
 """Writes the seven Wild West pages, made from the Medieval pages in design/, and data/settings/wild-west.json.
-Every number is copied from Medieval. One thing plays differently: Outlaws and Deputies have revolvers, so they can hit from the next zone.
+Every number is copied from Medieval, except the Coach gun, which has Burst (see BURST_GUN in cyberpunk.py). One more thing plays differently: Outlaws and Deputies have revolvers, so they can hit from the next zone.
 Test that in the simulator with guns=1. The script stops if a Medieval text it needs to replace is no longer there.
 It overwrites changes made by hand in those pages.
 Usage: python3 tools/wildwest.py"""
@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Stand Behind Me','Brutal Strike':'Haymaker','Counter Attack
 WEAPONS={'Dagger':'Boot knife','Club':'Billy club','Handaxe':'Hatchet','Shortsword':'Bowie knife','Sword':'Saber','Axe':'Wood axe','Spear':'Pitchfork','Staff':'Walking cane','Mace':'Branding iron',
  'Rapier':'Bullwhip','Flail':'Pickaxe','Greataxe':'Sledgehammer','Greatsword':'Two-man saw','Halberd':'Scythe','Throwing knives':'Throwing knives','Sling':'Slingshot','Hand crossbow':'Derringer',
  'Bolas':'Lasso','Bow':'Repeater','Javelin':'Revolver','Crossbow':'Carbine','Throwing axe':'Coach gun','Longbow':'Long rifle','Heavy crossbow':'Buffalo rifle'}
+BURST='Coach gun'  # the one gun with Burst
 ARMOR={'Leather':'Leather duster','Chain mail':'Iron vest','Plate':'Boilerplate suit','Shield':'Stove lid'}
 UTIL={'Alchemy kit':'Tonic kit','Backpack':'Saddlebag','Grapnel':'Grapnel',"Healer's kit":"Doctor's bag",'Holy symbol':'Lucky horseshoe','Lantern':'Oil lantern','Lockpicks':'Lockpicks','Ration (Day)':'Jerky (Day)','Rope':'Rope',
  'Spellbook':'Trick deck','Spyglass':'Spyglass','Tinderbox':'Matches','Tool kit':'Tool kit','Torch':'Torch','Waterskin':'Canteen'}
@@ -91,7 +92,7 @@ def your_hero():
     t=sub(t,iron,''); t=sub(t,'ignores 1 armor</span></span>','ignores 1 armor</span></span>'+iron)
     t=t.replace('margin-left: 0"><span class="cb">','margin-left: 3px"><span class="cb">').replace('flex-direction: column; gap: 6px">','flex-direction: column; gap: 4px">')
     t=t.replace('class="t sk" style="font-size: 10px"','class="t sk" style="font-size: 9.6px"')
-    gear=gear[:i]+t+gear[j:]; gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
+    gear=K.burst_row(gear[:i]+t+gear[j:],BURST); gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
     gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, Revolver &amp; Coach gun Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Reload ignores 1 armor')
     i=gear.index('Armor</th>'); t=gear[i:]; gear=gear[:i].replace('width: 33%">','width: 39%">')
     x,y=t.split('</table>',1)
@@ -146,7 +147,7 @@ def heroes():
             c=c.replace('2 AP, 1/combat: −2 damage per hit this combat','2 AP, 1/combat: −2 damage per hit')
             cane='Walking cane</b> '+C.SM('ignores 1 armor')
             if cane in c: c=sub(c,cane,cane.replace('Walking cane','Cane'))
-            cards.append(re.sub(r'\b(\d+) G</b>',r'$\1</b>',c).replace('Pitchfork, Reach: as','Pitchfork: as').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'))
+            cards.append(K.burst_card(re.sub(r'\b(\d+) G</b>',r'$\1</b>',c).replace('Pitchfork, Reach: as','Pitchfork: as').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True))
 
 VET=('10','15')  # rounds, from the simulator: vet aid=6 bess=1

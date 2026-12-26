@@ -112,7 +112,7 @@ Body +1 · Reflex 0 · Mind 0 · Social +1 · Defense 11 · Armor −2 · Dodge 
 | Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
 | **Shock spear** | 3 | **1d20 + 3** | 1d6 + 2 | Adjacent | 2 |
-| **Shotgun** | 3 | **1d20** | 1d6 + 1 | Short | 2 |
+| **Shotgun** *Burst* | 3 | **1d20** | 1d6 | Short | 2 |
 
 Shock spear: as a reaction, attack an enemy that enters your zone
 
@@ -137,6 +137,8 @@ Shock spear: as a reaction, attack an enemy that enters your zone
 Combat vest (−2 Stealth), riot shield, backpack, zoom lens, flare, filter flask, ration bar · **15 C**
 
 ☐ Charm Spray *+2 Social, one roll* · ☐ Medgel *heal 2d6*
+
+Shotgun: hits the whole zone, allies too; ignores 1 armor; Reload (1 AP)
 
 **Your turn, 5 AP:** Crew Up (2) + shock spear (3) · Crew Up (2) + Morale Action (3): on a success, one ally gets +5 on their next roll
 

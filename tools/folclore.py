@@ -1,5 +1,5 @@
 """Writes the seven Folclore (Brazilian folklore) pages, made from the Medieval pages in design/, and data/settings/folclore.json.
-Every number is copied from Medieval, so the balance is the same. Only names and stories change.
+Every number is copied from Medieval, except the Rocket tube, which has Burst and is Medium, not Heavy (see BURST_GUN in cyberpunk.py).
 The script stops if a Medieval text it needs to replace is no longer there. It overwrites changes made by hand in those pages.
 Saci, Curupira, Caipora and Iara are neighbors, never enemies: keep them out of FOES.
 Usage: python3 tools/folclore.py"""
@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Circle the Herd','Brutal Strike':'Bull Kick','Counter Attac
 WEAPONS={'Dagger':'Pocket knife','Club':'Rolling pin','Handaxe':'Hatchet','Shortsword':'Machete','Sword':'Cane cutter','Axe':'Wood axe','Spear':'Fishing spear','Staff':'Walking stick','Mace':'Frying pan',
  'Rapier':'Umbrella','Flail':'Coconut on a rope','Greataxe':'Giant pestle','Greatsword':'Canoe paddle','Halberd':'Greasy pole','Throwing knives':'Spinning tops','Sling':'Slingshot','Hand crossbow':'Firecracker',
  'Bolas':'Boleadeira','Bow':'Bow','Javelin':'Harpoon','Crossbow':'Bottle rocket','Throwing axe':'Horseshoe','Longbow':'Longbow','Heavy crossbow':'Rocket tube'}
+BURST='Rocket tube'  # the one gun with Burst
 ARMOR={'Leather':'Cowhide coat','Chain mail':'Tin vest','Plate':'Iron-pot suit','Shield':'Washboard'}
 UTIL={'Alchemy kit':'Herb kit','Backpack':'Straw basket','Grapnel':'Grapnel',"Healer's kit":'Home remedies','Holy symbol':'Garlic braid','Lantern':'Oil lamp','Lockpicks':'Hairpins','Ration (Day)':'Cheese bread (Day)','Rope':'Rope',
  'Spellbook':'Book of tales','Spyglass':'Spyglass','Tinderbox':'Matches','Tool kit':'Tool kit','Torch':'Torch','Waterskin':'Gourd'}
@@ -95,8 +96,8 @@ def your_hero():
     t=sub(t,pan,''); t=sub(t,' <span style="font-size: 8.5px; color: #50678A">ignores 1 armor</span></span>','</span>'+pan)
     t=t.replace('margin-left: 0"><span class="cb">','margin-left: 3px"><span class="cb">').replace('flex-direction: column; gap: 6px">','flex-direction: column; gap: 4px">')
     t=t.replace('class="t sk" style="font-size: 10px"','class="t sk" style="font-size: 9.6px"')
-    gear=gear[:i]+t+gear[j:]; gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
-    gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, Harpoon &amp; Horseshoe Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Coconut &amp; Reload ignore 1 armor')
+    gear=K.burst_row(gear[:i]+t+gear[j:],BURST); gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
+    gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, Harpoon, Horseshoe &amp; Rocket tube Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Coconut &amp; Reload ignore 1 armor')
     i=gear.index('Armor</th>'); t=gear[i:]; gear=gear[:i].replace('width: 33%">','width: 39%">')
     x,y=t.split('</table>',1)
     for o,n in (('width: 20%','width: 19%'),('width: 29%','width: 25%'),('width: 18%','width: 17%')): x=sub(x,o,n)
@@ -159,7 +160,7 @@ def heroes():
             cane='Walking stick</b> '+C.SM('ignores 1 armor')
             if cane in c: c=sub(c,cane,cane.replace('Walking stick','Stick'))
             c=c.replace('First Aid (2) + bottle rocket (3), next turn Reload (1) first','First Aid (2) + rocket (3), Reload (1) next turn').replace('Ice Pop (2) + bottle rocket','Ice Pop (2) + rocket')
-            cards.append(re.sub(r'\b(\d+) G</b>',r'R$\1</b>',c).replace('Fishing spear, Reach: as','Fishing spear: as').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'))
+            cards.append(K.burst_card(re.sub(r'\b(\d+) G</b>',r'R$\1</b>',c).replace('Fishing spear, Reach: as','Fishing spear: as').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True))
 
 VET=('9','14')  # rounds, from the simulator: vet aid=6

@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.8.0** · [What changed](CHANGELOG.md)
+**Current version: v1.8.1** · [What changed](CHANGELOG.md)
 
 **Open a game (PDF, 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf)
 
@@ -41,7 +41,7 @@ Pages marked **Core** work in any setting. Everything inside a colored frame wit
 
 ## Cyberpunk
 
-The same rules and numbers in a big city, with hackers, robots and synths. You need only [this PDF](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf): it has the three core pages too, and the page numbers above are the same.
+The same rules in a big city, with hackers, robots and synths. The numbers are the same too, but the Shotgun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf): it has the three core pages too, and the page numbers above are the same.
 
 ![The ten pages of the Cyberpunk game](pdf/preview-cyberpunk.jpg)
 
@@ -49,7 +49,7 @@ Read it here: [Your Hero](rules/cyberpunk/01-your-hero.md) · [Build The Challen
 
 ## Wild West
 
-The same rules on a frontier where every tall tale is true, with gunslingers, stage magicians and jackalopes. The numbers are the same too, but Outlaws and Deputies carry revolvers. You need only [this PDF](pdf/Crit-and-Run-Wild-West-All-Books.pdf), and the page numbers above are the same.
+The same rules on a frontier where every tall tale is true, with gunslingers, stage magicians and jackalopes. The numbers are the same too, but Outlaws and Deputies carry revolvers, and the Coach gun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Wild-West-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Wild West game](pdf/preview-wild-west.jpg)
 
@@ -57,7 +57,7 @@ Read it here: [Your Hero](rules/wild-west/01-your-hero.md) · [Build The Challen
 
 ## Buccaneering
 
-The same rules and numbers at sea, with sirens, a ghost ship and a very rude parrot. You need only [this PDF](pdf/Crit-and-Run-Buccaneering-All-Books.pdf), and the page numbers above are the same.
+The same rules at sea, with sirens, a ghost ship and a very rude parrot. The numbers are the same too, but the Blunderbuss hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Buccaneering-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Buccaneering game](pdf/preview-buccaneering.jpg)
 
@@ -65,7 +65,7 @@ Read it here: [Your Hero](rules/buccaneering/01-your-hero.md) · [Build The Chal
 
 ## Outer Space
 
-The same rules among the stars, with laser swords, mind magic and an old ship. The numbers are the same too, but Raiders and Station guards carry ray guns. You need only [this PDF](pdf/Crit-and-Run-Outer-Space-All-Books.pdf), and the page numbers above are the same.
+The same rules among the stars, with laser swords, mind magic and an old ship. The numbers are the same too, but Raiders and Station guards carry ray guns, and the Scatter gun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Outer-Space-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Outer Space game](pdf/preview-outer-space.jpg)
 
@@ -73,7 +73,7 @@ Read it here: [Your Hero](rules/outer-space/01-your-hero.md) · [Build The Chall
 
 ## Folclore
 
-The same rules and numbers in a Brazilian town full of legends, with tricksters, tall tales and Saci. Three of its enemies have a peaceful way out of the fight. You need only [this PDF](pdf/Crit-and-Run-Folclore-All-Books.pdf), and the page numbers above are the same.
+The same rules in a Brazilian town full of legends, with tricksters, tall tales and Saci. The numbers are the same too, but the Rocket tube hits a whole zone. Three of its enemies have a peaceful way out of the fight. You need only [this PDF](pdf/Crit-and-Run-Folclore-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Folclore game](pdf/preview-folclore.jpg)
 

@@ -62,7 +62,7 @@
       {"id": "bow", "name": "Repeater"},
       {"id": "javelin", "name": "Revolver"},
       {"id": "crossbow", "name": "Carbine"},
-      {"id": "throwingAxe", "name": "Coach gun"},
+      {"id": "throwingAxe", "name": "Coach gun", "damageBonus": 0, "tags": ["reload", "burst"], "ignoresArmor": 1},
       {"id": "longbow", "name": "Long rifle"},
       {"id": "heavyCrossbow", "name": "Buffalo rifle"},
       {"id": "bolas", "name": "Lasso"}
@@ -175,7 +175,7 @@
       {"id": "brunna", "name": "Big Dolores", "title": "Brawler", "tagline": "Ended four bar fights. Started five."},
       {"id": "nix", "name": "Dusty Malone", "title": "Gunslinger", "tagline": "Fastest draw in town. It's a small town."},
       {"id": "mira", "name": "Madame Zuzu", "title": "Conjurer", "tagline": "Nothing up my sleeve. Check the hat."},
-      {"id": "tomas", "name": "Amos Bell", "title": "Sheriff", "tagline": "Swore to protect this town and its pies."},
+      {"id": "tomas", "name": "Amos Bell", "title": "Sheriff", "tagline": "Swore to protect this town and its pies.", "expected": {"attributes": {"body": 1, "reflex": 0, "mind": 0, "social": 1}, "defense": 11, "armor": 2, "maxHp": 21, "dodge": 0, "initiative": 0, "firstAid": 0, "attacks": [{"id": "spear", "ap": 3, "toHit": 3, "damage": "1d6", "damageBonus": 2, "range": "adjacent", "aimMax": 2, "critFrom": 18}, {"id": "throwingAxe", "ap": 3, "toHit": 0, "damage": "1d6", "damageBonus": 0, "range": "short", "aimMax": 2, "critFrom": 18}]}},
       {"id": "gerda", "name": "Cricket Whitlock", "title": "Inventor", "tagline": "It only exploded twice."},
       {"id": "silvain", "name": "Whip Calloway", "role": "Gunslinger + Brawler", "tagline": "Can take your hat off from across the bar."},
       {"id": "marn", "name": "Doc Barrow", "title": "Frontier Doctor", "role": "Brawler + Inventor + Conjurer", "tagline": "Heals you first. Asks questions later."},

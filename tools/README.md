@@ -57,6 +57,7 @@ g++ -O3 -std=c++17 -o fight_sim fight_sim.cpp
 | `abil L=3` | How much each ability of one level helps |
 | `foe L=1` | Which enemies are harder or easier than their Threat says |
 | `wpn` | The weapons against each other |
+| `burst` | The guns with Burst against other guns. `ally=1.5` lets heroes also shoot a zone with allies in it, and `self=1` spares the shooter |
 
 Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6. For Wild West and Outer Space, `guns=1` gives their guns to Outlaws, Deputies, Raiders and Station guards, and `bess=1` plays the last fight of their First Missions (with `scene3` or `vet`). For Folclore, `calm=2` lets heroes with a Trained skill use the peaceful way out (`calm=4` for Expert).
 

@@ -115,9 +115,10 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | ☐ Spinning tops ☐ Slingshot *Silent* | 2 | 1d4 | 3 | Light |
 | ☐ Firecracker *Reload* | 2 | 1d6 | 3 | Light |
 | ☐ Bow *No shield* ☐ Harpoon ☐ Bottle rocket *Reload* ☐ Horseshoe | 3 | 1d6+1 | 2 | Medium |
-| ☐ Longbow ☐ Rocket tube *Reload* | 3 | 1d8+1 | 1 | Heavy |
+| ☐ Rocket tube *Burst, Reload* | 3 | 1d6 | 2 | Medium |
+| ☐ Longbow | 3 | 1d8+1 | 1 | Heavy |
 | ☐ **Boleadeira** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 | Light |
-| **Range:** Light, Harpoon & Horseshoe Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Coconut & Reload ignore 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |
+| **Range:** Light, Harpoon, Horseshoe & Rocket tube Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Coconut & Reload ignore 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |
 
 | Armor | Type | Effect | Cost |
 |---|---|---|---|

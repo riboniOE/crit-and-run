@@ -1,4 +1,4 @@
-// Crit & Run fight simulator, for the v1.8.0 rules. Every number comes from the printed pages.
+// Crit & Run fight simulator, for the v1.8.1 rules. Every number comes from the printed pages.
 #include <functional>
 #include <cmath>
 #include <cstdio>
@@ -15,7 +15,7 @@ static inline uint64_t rn(){uint64_t a=S[0],b=S[1];S[0]=b;a^=a<<23;S[1]=a^b^(a>>
 static inline int d(int n){return (int)((rn()>>11)%n)+1;}
 static int dice(int n,int s){int t=0;for(int i=0;i<n;i++)t+=d(s);return t;}
 
-struct Wpn{const char*n;int ap,ds,db,aim;int range;bool reflex,ign1,reload,twoH,magic;bool light;};
+struct Wpn{const char*n;int ap,ds,db,aim;int range;bool reflex,ign1,reload,twoH,magic;bool light;bool burst=false;};
 // name AP die bonus aim range reflex ign1 reload twoH magic light
 static Wpn DAGGER ={"dagger",2,4,0,3,0,false,false,false,false,false,true};
 static Wpn SWORD  ={"sword",3,6,1,2,0,false,false,false,false,false,false};
@@ -28,6 +28,9 @@ static Wpn BOW    ={"bow",3,6,1,2,2,true,false,false,true,false,false};
 static Wpn XBOW   ={"crossbow",3,6,1,2,2,true,true,true,false,false,false};
 static Wpn LONGBOW={"longbow",3,8,1,1,3,true,false,false,true,false,false};
 static Wpn HXBOW  ={"heavy xbow",3,8,1,1,3,true,true,true,true,false,false};
+// Burst: hits everyone in the zone, allies too. The Shotgun of Cyberpunk and its cousins (see "burst" in commands.h)
+static Wpn SHOTGUN={"shotgun",3,6,0,2,1,true,false,true,false,false,false,true};
+static Wpn SMG    ={"SMG",3,6,1,2,1,true,false,false,false,false,false};
 static Wpn FIREBOLT={"fire bolt",3,6,1,2,2,false,false,false,false,true,false};
 
 enum Sp{RAT=1,WOLF,SPIDER,BOAR,SNAKE,BEAR,BANDIT,CULT,GUARD,ARCHER,HMAGE,MERC,ASSN,KNIGHT,SKEL,ZOMB,GHOUL,GHOST,WRAITH,GOB,SHAMAN,ORC,HARPY,OGRE,TROLL,MINO,BKING,NECRO,DRAGON,HAG,BAT,PLAIN};
@@ -35,15 +38,15 @@ struct Hero{ // build
   const char*n;int body,refl,mind,soc;int skAtk;int wm;Wpn w;int armor;bool shield;int hpB;int med;int insight;
   bool shieldWall,backstab,rally,brutal,counter,charge,lastStand,healWave,arcane,storm,evasion,assassin,battlefield,toughness,fastMove,firstAider;
   int potions; bool fbMind; int dodgeSk; int bombs; int minor; int morale; bool quickFix; bool fbExtra; bool inspire,apRush,secondWind,precision,ironHealth,general,heroic,exploit,tacAware,reach,command,quickRec,quickRec1,fieldExpert,motiv,shadowStep;
- int wmd=0;int wmAim=0; bool hider=false;int stealth=0;int lvl=0;int greater=0;};
+ int wmd=0;int wmAim=0; bool hider=false;int stealth=0;int lvl=0;int greater=0;const Wpn*side=nullptr;/*second weapon of a hero with a Burst gun*/};
 struct U{
   bool hero;int sp;int tier;int grp;int hp,mx,def,arm;int atk,ds,db;int wap,aim,range;bool light,ign1,magic,reflexW,reload;
   int apMax,ap;bool react;bool acted;int zone;bool in,down,dead;
   bool prone;int pois,stun,froz,burn,ghoul,grap,armHurt;bool fresh; // *_ = remaining flag cleared after next turn
   bool blessed;bool used1,used2,used3,phase;int bonusAP;int nextRoll;int jam;bool loaded;
-  int potions;int minor;int fixUsed;bool toughUsed,brutalUsed,evasUsed,assUsed,lastUsed,arcOn,arcUsed,stormUsed;Hero*h;int extraReact;bool hidden;int attr;int nAtk;int burnAge;int downAge;bool fiery;bool inspUsed,rushUsed,windUsed,precUsed,ironUsed,heroUsed,fieldUsed,stepUsed;int exposed;bool fireHit;int shout;bool batHid;int relent;bool held;bool hHid;bool venom,pushy,coward,leader,mover;int quickOnce;bool advNext;
+  int potions;int minor;int fixUsed;bool toughUsed,brutalUsed,evasUsed,assUsed,lastUsed,arcOn,arcUsed,stormUsed;Hero*h;int extraReact;bool hidden;int attr;int nAtk;int burnAge;int downAge;bool fiery;bool inspUsed,rushUsed,windUsed,precUsed,ironUsed,heroUsed,fieldUsed,stepUsed;int exposed;bool fireHit;int shout;bool batHid;int relent;bool held;bool hHid;bool venom,pushy,coward,leader,mover;int quickOnce;bool advNext;bool burst,gunLoaded;
 };
-struct Opt{bool guns=false;/*Wild West: Outlaws (Bandit) and Deputies (Town guard) shoot at Short range*/int calm=0;/*Folclore: below half HP, 2 AP and a roll vs 15 end the fight of a Harpy, Troll or Minotaur (Matinta Pereira, Mapinguari, Mula sem cabeça). The number is the bonus for training*/bool kindInit=false;/*true: one Initiative roll per kind of enemy, the rule until v1.5.6*/bool lastQuits=true,bombHalf=true,standFirst=false,dodge20=false,flashStun=false,allDice=false,cover0=false;int reloadAP=2,swD=4,rallyN=1;int cmdR=9;int hwR=0;int called=0;int sw=0;bool hwOnce=false;int lairEvery=1;int lairDie=6;int dragArm=3;int dragHP=0;int adv=0;int perLvl=0;int L=1;int hb1=3,hb4=5;bool useRow=false;int row[6]={3,6,10,14,20,30};int refr=0;int potN=1,potD=6,minN=1,minD=4,grN=1,grD=8;int potAt=4;int qfN=1;int inspN=1;int swN=1;int aidN=1;int hw=2;int shamN=1;int phN=1;int bombN=1;int wmDmg=0;int brN=1;int prec=2;int trollH=2;int base=10;int phHalf=0;int dist=1;int foeTarget=0;/*0 random 1 lowest hp*/bool foeAim=false;bool stackWall=false;bool symbol=true;int burnMode=0;/*0 printed: conditions end after next turn, lair before burn;1 burn first*/bool downTargeted=false;bool noPotion=false;bool noFirstAid=false;bool healerOnly=true;int maxR=40;bool heavyFix=false;int cover=0;bool lightOnce=false;int slowAdd=0;int smallMove=2;bool ghostHalf=false;int dodge=0;int bomb=0;/*1 one target 2 whole zone*/bool kite=false;bool burnFix=false;bool putRoll=false;bool downGrace=false;bool foeDodge=false;bool bombBurn=false;bool wallAll=false;int aidSpare=0;int surprise=0;bool specials=false;int swarm=1;int swarmCap=99;bool guardOnce=false;int guardMax=99;int assn=0;int wraith=0;bool dodgeCrit=false;bool heroReach=false;int tough=0;bool cmd=false;bool pool=false;int insp=0;int inspDie=6;int qr=2;int bandit=0;bool noPush=false;bool gobSwarm=false;int endRule=0;double hpMul=1;double dmgMul=1;int waveAt=0;int waveHeal=0;bool waveRefresh=false;bool lull=true;int foeDmgCut=0;int heroHP=0;int foeDmgAdd=0;int focus=0;int capHP=0;int capTough=0;int bolasMode=0;int hide=0;int found=0;bool groshGrudge=false;int expl=1;bool smart=false;int halfUp=0;int twist=0;int twistN=0;bool spread=false;int maxZ=99;};
+struct Opt{bool guns=false;/*Wild West: Outlaws (Bandit) and Deputies (Town guard) shoot at Short range*/int calm=0;/*Folclore: below half HP, 2 AP and a roll vs 15 end the fight of a Harpy, Troll or Minotaur (Matinta Pereira, Mapinguari, Mula sem cabeça). The number is the bonus for training*/bool kindInit=false;/*true: one Initiative roll per kind of enemy, the rule until v1.5.6*/bool lastQuits=true,bombHalf=true,standFirst=false,dodge20=false,flashStun=false,allDice=false,cover0=false;int reloadAP=2,swD=4,rallyN=1;int cmdR=9;int hwR=0;int called=0;int sw=0;bool hwOnce=false;int lairEvery=1;int lairDie=6;int dragArm=3;int dragHP=0;int adv=0;int perLvl=0;int L=1;int hb1=3,hb4=5;bool useRow=false;int row[6]={3,6,10,14,20,30};int refr=0;int potN=1,potD=6,minN=1,minD=4,grN=1,grD=8;int potAt=4;int qfN=1;int inspN=1;int swN=1;int aidN=1;int hw=2;int shamN=1;int phN=1;int bombN=1;int wmDmg=0;int brN=1;int prec=2;int trollH=2;int base=10;int phHalf=0;int dist=1;int foeTarget=0;/*0 random 1 lowest hp*/bool foeAim=false;bool stackWall=false;bool symbol=true;int burnMode=0;/*0 printed: conditions end after next turn, lair before burn;1 burn first*/bool downTargeted=false;bool noPotion=false;bool noFirstAid=false;bool healerOnly=true;int maxR=40;bool heavyFix=false;int cover=0;bool lightOnce=false;int slowAdd=0;int smallMove=2;bool ghostHalf=false;int dodge=0;int bomb=0;/*1 one target 2 whole zone*/bool kite=false;bool burnFix=false;bool putRoll=false;bool downGrace=false;bool foeDodge=false;bool bombBurn=false;bool wallAll=false;int aidSpare=0;int surprise=0;bool specials=false;int swarm=1;int swarmCap=99;bool guardOnce=false;int guardMax=99;int assn=0;int wraith=0;bool dodgeCrit=false;bool heroReach=false;int tough=0;bool cmd=false;bool pool=false;int insp=0;int inspDie=6;int qr=2;int bandit=0;bool noPush=false;bool gobSwarm=false;int endRule=0;double hpMul=1;double dmgMul=1;int waveAt=0;int waveHeal=0;bool waveRefresh=false;bool lull=true;int foeDmgCut=0;int heroHP=0;int foeDmgAdd=0;int focus=0;int capHP=0;int capTough=0;int bolasMode=0;int hide=0;int found=0;bool groshGrudge=false;int expl=1;bool smart=false;int halfUp=0;int twist=0;int twistN=0;bool spread=false;int maxZ=99;double hitAllies=0;/*Burst: 0 = never shoots a zone with an ally in it. Above 0: does it when the enemies there are worth this many times the allies*/bool spareSelf=false;/*Burst in your own zone doesn't hit you*/};
 struct Res{long n=0,win=0,tpk=0,deaths=0,downs=0,fightsDown=0,rounds=0,timeouts=0;double hpLeft=0;long pot=0,rolls=0,turns=0,burnDeaths=0,noTurn=0,noFoe=0,one=0,two=0;};
 static Opt O;static int curR=0;static long R0=0;static vector<vector<struct U>> WV;static size_t wi=0;static int gPool=0;static int ratOn[64];static vector<U> V;static long gRolls,gPot,gBurnDeaths;static int gDowns;static long gAid=0;
 
@@ -69,7 +72,7 @@ static int heroMax(const Hero*h){int b=h->hpB;return O.base+h->body+O.perLvl*(h-
 static U mkHero(Hero*h){U u;memset(&u,0,sizeof u);u.hero=true;u.h=h;u.in=true;u.loaded=true;u.zone=0;
   u.mx=u.hp=heroMax(h);u.def=10+h->refl+(h->shield?1:0);u.arm=h->armor;
   int at=h->w.magic?h->mind:h->w.reflex?h->refl:h->body;u.attr=h->w.magic?(h->fbMind?h->mind:0):at;u.atk=at+h->skAtk+h->wm;u.ds=h->w.ds;u.db=h->w.db+(h->w.magic?(h->fbMind?h->mind:0):at)+h->wmd+(O.wmDmg?h->wm:0);
-  u.wap=h->w.ap;u.fixUsed=0;u.aim=h->w.aim+h->wmAim;u.range=h->w.range;u.light=h->w.light;u.ign1=h->w.ign1;u.magic=h->w.magic;u.reflexW=h->w.reflex;u.reload=h->w.reload;u.apMax=5;u.potions=O.noPotion?0:h->potions;u.minor=O.noPotion?0:h->minor;return u;}
+  u.wap=h->w.ap;u.fixUsed=0;u.aim=h->w.aim+h->wmAim;u.range=h->w.range;u.light=h->w.light;u.ign1=h->w.ign1;u.magic=h->w.magic;u.reflexW=h->w.reflex;u.reload=h->w.reload;u.burst=h->w.burst;u.apMax=5;u.potions=O.noPotion?0:h->potions;u.minor=O.noPotion?0:h->minor;return u;}
 
 static int auraDef(const U&t){ // Shield Wall / Formation
   int b=0;for(auto&o:V){if(&o==&t||!o.in||o.down||o.zone!=t.zone||o.hero!=t.hero)continue;
@@ -94,10 +97,11 @@ static void drop(U&t,bool dot){
   if(t.h->ironHealth&&!t.ironUsed){t.ironUsed=true;t.hp=max(1,t.mx/2);return;}
   t.hp=0;t.down=true;t.downAge=curR;t.prone=true;gDowns++;}
 static int armorOf(const U&t,const U*src){int a=t.arm;if(t.arcOn)a+=2;if(a>3)a=3;if(src&&src->ign1&&a>0)a--;return a;}
+static struct{bool on;int r1,r2,d1,d2;}SH; // a Burst shot: one attack roll and one damage roll for everyone in the zone
 static bool strike(U&a,U&t,int aimN,bool reaction){ // returns hit
   if(!t.in)return false;gRolls++;
   int up=0,dn=0;if(O.adv){if(t.prone&&a.range==0&&!a.magic)up=1;if(a.hidden||(a.hero&&a.hHid))up=1;if(a.hero&&a.advNext){up=1;a.advNext=false;}if(a.armHurt)dn=1;if(O.cover0&&!a.hero&&a.range>0&&t.zone==0)dn=1;}
-  int roll=d(20);if(up!=dn){int r2=d(20);roll=up?max(roll,r2):min(roll,r2);}int th=20-aimN;
+  int roll=SH.on?SH.r1:d(20);if(up!=dn){int r2=SH.on?SH.r2:d(20);roll=up?max(roll,r2):min(roll,r2);}int th=20-aimN;
   int mod=a.atk+a.nextRoll;a.nextRoll=0;
   if(a.pois&&(!a.hero||(!a.reflexW&&!a.magic)))mod-=2; if(a.armHurt&&!O.adv)mod-=2;
   if(!a.hero&&a.sp==RAT){int n=0;if(O.swarm==2){int k=0;for(auto&o:V)if(o.hero&&o.in&&!o.down&&o.zone==t.zone)k++;for(auto&o:V)if(&o!=&a&&!o.hero&&o.in&&o.sp==RAT&&o.zone==t.zone)n++;n=k?n/k:0;}else for(auto&o:V)if(&o!=&a&&!o.hero&&o.in&&o.sp==RAT&&o.zone==t.zone)n++;mod+=min(n,O.swarmCap);}
@@ -119,7 +123,7 @@ static bool strike(U&a,U&t,int aimN,bool reaction){ // returns hit
   if(t.hero&&t.h->evasion&&!t.evasUsed&&t.react&&t.ap>=1&&t.acted&&!t.down&&(crit||t.hp<=6)){t.evasUsed=true;t.react=false;t.ap--;return false;}
   int assX=0;if(!a.hero&&a.sp==ASSN&&!a.used1){a.used1=true;if(O.assn==4||O.assn==6)assX=d(4);else if(O.assn!=2&&O.assn!=5&&O.assn!=9)crit=true;}
   bool twice=false;if(a.hero&&a.h->assassin&&!a.assUsed){a.assUsed=true;crit=true;twice=true;}
-  a.nAtk++;int dm=dice(crit?2:1,a.ds)+a.db+assX;if(O.lightOnce&&a.hero&&a.wap==2&&a.nAtk>1)dm-=a.attr;if(twice)dm*=2; if(a.pois&&a.hero&&!a.reflexW&&!a.magic)dm-=2;
+  a.nAtk++;int dm=(SH.on?SH.d1+(crit?SH.d2:0):dice(crit?2:1,a.ds))+a.db+assX;if(O.lightOnce&&a.hero&&a.wap==2&&a.nAtk>1)dm-=a.attr;if(twice)dm*=2; if(a.pois&&a.hero&&!a.reflexW&&!a.magic)dm-=2;
   if(a.hero&&a.h->backstab){bool f=false;for(auto&o:V)if(&o!=&a&&o.hero&&o.in&&!o.down&&o.zone==t.zone)f=true;if(f)dm++;}
   if(a.hero&&a.h->brutal&&!a.brutalUsed&&t.hp>dm-armorOf(t,&a)){a.brutalUsed=true;dm+=dice(O.brN*(O.allDice&&crit?2:1),6);}
   if(a.hero&&a.h->precision&&!a.precUsed&&t.hp>dm-armorOf(t,&a)){a.precUsed=true;dm+=O.prec;}
@@ -162,6 +166,27 @@ static U* pickFoe(U&u){if(O.bolasMode==3&&u.hero&&u.h->w.n[0]=='b'&&u.h->w.n[1]=
 static int nearestZone(U&u,bool wantHero){int bz=-99,bd=99;for(auto&t:V){if(t.hero!=wantHero||!t.in||(t.hero&&t.down)||t.hidden||(t.hero&&t.hHid&&!O.found))continue;if(!wantHero&&!hurtable(u,t)&&!O.symbol&&!O.ghostHalf)continue;int dz=abs(t.zone-u.zone);if(dz<bd){bd=dz;bz=t.zone;}}return bz;}
 static void condStart(U&u){u.ap=u.apMax+u.bonusAP;u.bonusAP=0;if(u.stun)u.ap-=2;if(u.ghoul==2)u.ap-=2;else if(u.ghoul==1)u.ap-=1;if(u.ap<0)u.ap=0;}
 static void condEnd(U&u){u.pois=u.stun=u.froz=u.ghoul=u.grap=u.armHurt=0;if(O.burnMode<2&&!O.burnFix)u.burn=0;}
+static void equip(U&u,const Wpn&w){const Hero&h=*u.h;bool was=u.burst;if(was)u.gunLoaded=u.loaded;int at=w.reflex?h.refl:h.body;u.attr=at;u.atk=at+h.skAtk+h.wm;u.ds=w.ds;u.db=w.db+at+h.wmd+(O.wmDmg?h.wm:0);
+  u.wap=w.ap;u.aim=w.aim;u.range=w.range;u.light=w.light;u.ign1=w.ign1;u.reflexW=w.reflex;u.reload=w.reload;u.burst=w.burst;u.loaded=w.burst?u.gunLoaded:true;}
+static int burstZone(const U&u,int range,int*foes=nullptr){ // the best zone to shoot, or -99
+  int bz=-99;double bs=0;for(int z=u.zone-range;z<=u.zone+range;z++){double s=0,a=0;int n=0;for(auto&t:V){if(!t.in||t.zone!=z)continue;if(!t.hero){if(!t.hidden&&!t.batHid){s+=min(5,t.hp);n++;}}else if(&t!=&u||!O.spareSelf)a+=t.down?99:5;}
+    if(a>0&&(O.hitAllies<=0||s<a*O.hitAllies))continue;s-=a;if(s>bs){bs=s;bz=z;if(foes)*foes=n;}}return bz;}
+static bool burstTurn(U&u){ // true: the turn is over. false: go on with the weapon in hand
+  Hero&h=*u.h;int n=0,g=0;
+  if(!u.burst){if(burstZone(u,h.w.range,&n)==-99||n<2||u.ap<5+(u.gunLoaded?0:1))return false;u.ap-=2;equip(u,h.w);}
+  while(g++<8&&anyFoe()){
+    if(u.jam){if(u.ap<2)break;u.ap-=2;u.jam=0;u.loaded=true;}
+    int z=burstZone(u,u.range);
+    if(z==-99){int nz=nearestZone(u,false);if(nz==-99)break;int c=2+(h.armor>=3?1:0)+(u.froz?1:0)+(u.prone?1:0);bool far=abs(nz-u.zone)>u.range,ally=false;for(auto&o:V)if(o.hero&&&o!=&u&&o.in&&o.zone==u.zone)ally=true;
+      if(far||(nz==u.zone&&!ally&&u.ap>=c+u.wap+(u.loaded?0:1))){if(u.grap||u.ap<c)break;u.ap-=c;u.prone=false;leave(u,u.zone+(far&&nz>u.zone?1:-1));if(u.down||!u.in)return true;continue;} // closer, or one step back from the enemies
+      if(h.side&&u.ap>=2){u.ap-=2;equip(u,*h.side);return false;}break;}
+    if(!u.loaded){if(u.ap<O.reloadAP)break;u.ap-=O.reloadAP;u.loaded=true;}
+    if(u.ap<u.wap)break;int aim=min(u.aim,max(0,u.ap-u.wap-O.reloadAP));u.ap-=aim+u.wap;
+    int nr=u.nextRoll;bool av=u.advNext,hi=u.hHid;SH={true,d(20),d(20),d(u.ds),d(u.ds)};gRolls++;
+    for(size_t i=0,m=V.size();i<m;i++){U&t=V[i];if(!t.in||t.zone!=z||t.hidden||t.batHid||(&t==&u&&O.spareSelf))continue;u.nextRoll=nr;u.advNext=av;u.hHid=hi;SH.on=true;strike(u,t,aim,false);gRolls--;SH.on=false;}
+    u.nextRoll=0;u.advNext=u.hHid=false;u.loaded=false;if(!u.in||u.down)return true;}
+  if(!u.loaded&&!u.jam&&u.ap>=O.reloadAP){u.ap-=O.reloadAP;u.loaded=true;}
+  return true;}
 static void doTurnHero(U&u,bool last){
   Hero&h=*u.h;  if(!last)condStart(u);else u.ap=5;
   if(!last&&h.apRush&&!u.rushUsed){u.rushUsed=true;u.ap+=2;}
@@ -198,6 +223,7 @@ static void doTurnHero(U&u,bool last){
     if(bc>=(O.bomb==2?2:1)){u.used3=true;u.ap-=2;gRolls++;int ro=d(20);int left=O.bomb==1?1:99;for(size_t i=0;i<V.size();i++){U&t=V[i];if(t.hero||!t.in||t.hidden||t.zone!=bz||left<=0)continue;left--;if(O.bombHalf&&h.bombs!=3&&!(ro!=1&&(ro==20||ro+u.atk>=t.def+auraDef(t)))){hurt(t,max(1,max(1,dice(O.bombN,h.bombs==2?6:4)-min(3,t.arm))/2),false,h.bombs==2,false,&u);continue;}if(ro!=1&&(ro==20||ro+u.atk>=t.def+auraDef(t))){if(h.bombs==3){if(O.flashStun)t.stun=1;else t.ghoul=1;continue;}int dm=dice(O.bombN,h.bombs==2?6:4);dm=max(1,dm-min(3,t.arm));bool fire=h.bombs==2;if(!fire)t.froz=2;else if(O.bombBurn&&!t.burn){t.burn=1;t.burnAge=curR;}hurt(t,dm,false,fire,false,&u);}}}}
   if(O.kite&&u.range>=2&&!last){int nd=99,nz=0;for(auto&t:V)if(!t.hero&&t.in&&!t.hidden){int dz=abs(t.zone-u.zone);if(dz<nd){nd=dz;nz=t.zone;}}if(nd<=1&&u.ap>=2+u.wap&&!u.grap&&u.zone>-O.maxZ){u.ap-=2;leave(u,u.zone-1);if(u.down||!u.in)return;}}
   if(O.calm&&!last)for(auto&t:V)if(!t.hero&&t.in&&!t.hidden&&t.hp*2<t.mx&&(t.sp==HARPY||t.sp==TROLL||t.sp==MINO)&&abs(t.zone-u.zone)<=(t.sp==MINO?0:1))while(t.in&&u.ap>=2){u.ap-=2;gRolls++;if(d(20)+(t.sp==MINO?h.body:h.soc)+O.calm>=15)t.in=false;}
+  if(h.w.burst&&burstTurn(u)){condEnd(u);return;}
   // move if needed
   U*t=pickFoe(u);bool charged=false;int guard=0;
   while(!t&&guard++<4){int z=nearestZone(u,false);if(z==-99)break;if(z==u.zone){break;}

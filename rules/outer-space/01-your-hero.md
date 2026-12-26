@@ -114,7 +114,8 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 |---|---|---|---|---|
 | ☐ Throwing discs ☐ Dart gun *Silent* | 2 | 1d4 | 3 | Light |
 | ☐ Pocket laser *Reload* | 2 | 1d6 | 3 | Light |
-| ☐ Laser rifle ☐ Ray gun ☐ Plasma rifle *Reload* ☐ Scatter gun | 3 | 1d6+1 | 2 | Medium |
+| ☐ Laser rifle ☐ Ray gun ☐ Plasma rifle *Reload* | 3 | 1d6+1 | 2 | Medium |
+| ☐ Scatter gun *Burst, Reload* | 3 | 1d6 | 2 | Medium |
 | ☐ Long laser ☐ Plasma cannon *Reload* | 3 | 1d8+1 | 1 | Heavy |
 | ☐ **Tangle orbs** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 | Light |
 | **Range:** Light, Ray gun & Scatter gun Short · other Medium Medium · Heavy Long · Laser rifle: no shield · All Heavy: Two-Handed · Comet flail & Reload ignore 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |

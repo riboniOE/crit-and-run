@@ -114,7 +114,8 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 |---|---|---|---|---|
 | ☐ Throwing stars ☐ Silenced pistol *Silent* | 2 | 1d4 | 3 | Light |
 | ☐ Magnum *Reload* | 2 | 1d6 | 3 | Light |
-| ☐ Assault rifle *No shield* ☐ SMG ☐ Rail carbine *Reload* ☐ Shotgun | 3 | 1d6+1 | 2 | Medium |
+| ☐ Assault rifle *No shield* ☐ SMG ☐ Rail carbine *Reload* | 3 | 1d6+1 | 2 | Medium |
+| ☐ Shotgun *Burst, Reload* | 3 | 1d6 | 2 | Medium |
 | ☐ Sniper rifle ☐ Railgun *Reload* | 3 | 1d8+1 | 1 | Heavy |
 | ☐ **Snare gun** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 | Light |
 | **Range:** Light, SMG & Shotgun Short · other Medium weapons Medium · Heavy Long · All Heavy weapons: Two-Handed · Shock hammer & Reload guns ignore 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |

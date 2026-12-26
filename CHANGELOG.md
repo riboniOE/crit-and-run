@@ -2,6 +2,17 @@
 
 Item numbers point to the project's backlog.
 
+## v1.8.1 · 26 December 2026
+
+**Five guns have Burst** (item 171), one in each setting except Medieval. They hit everyone in the zone, allies too. The core rules did not change.
+
+- **Cyberpunk:** Shotgun · **Wild West:** Coach gun · **Outer Space:** Scatter gun · **Buccaneering:** Blunderbuss · **Folclore:** Rocket tube.
+- All five have the same numbers: Medium, 3 AP, 1d6 damage, Max Aim 2, Short range and Reload. They ignore 1 armor, like every gun with Reload.
+- The Rocket tube was Heavy. A Heavy weapon is the only one you can carry, so the hero had nothing to use when friends stood next to the enemies. Now it is Medium, works with a shield and costs R$15.
+- In the simulator, one hero with a Burst gun does about as well as with another Medium gun in a Hard fight, and better against a crowd of Minions.
+- The cards of Vic Encore, Amos Bell, Bram Okoro and Tilly Tarbucket show the new numbers.
+- For apps: in each file of `data/settings`, the gun has its new numbers, and so does `expected` of the hero who carries it. Load the weapon numbers of saved heroes again.
+
 ## v1.8.0 · 26 December 2026
 
 **Three new settings: Buccaneering, Outer Space and Folclore** (items 168–170). The core rules did not change.

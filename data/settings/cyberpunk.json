@@ -63,7 +63,7 @@
       {"id": "bow", "name": "Assault rifle"},
       {"id": "javelin", "name": "SMG"},
       {"id": "crossbow", "name": "Rail carbine"},
-      {"id": "throwingAxe", "name": "Shotgun"},
+      {"id": "throwingAxe", "name": "Shotgun", "damageBonus": 0, "tags": ["reload", "burst"], "ignoresArmor": 1},
       {"id": "longbow", "name": "Sniper rifle"},
       {"id": "heavyCrossbow", "name": "Railgun"},
       {"id": "bolas", "name": "Snare gun"}
@@ -180,7 +180,7 @@
       {"id": "brunna", "name": "Tank Moreno", "title": "Enforcer"},
       {"id": "nix", "name": "Pixel", "title": "Infiltrator", "tagline": "It was unlocked when I finished with it."},
       {"id": "mira", "name": "Ada Static", "title": "Hacker", "role": "hacking", "tagline": "Has your password. Is disappointed by it."},
-      {"id": "tomas", "name": "Vic Encore", "title": "Handler"},
+      {"id": "tomas", "name": "Vic Encore", "title": "Handler", "expected": {"attributes": {"body": 1, "reflex": 0, "mind": 0, "social": 1}, "defense": 11, "armor": 2, "maxHp": 21, "dodge": 0, "initiative": 0, "firstAid": 0, "attacks": [{"id": "spear", "ap": 3, "toHit": 3, "damage": "1d6", "damageBonus": 2, "range": "adjacent", "aimMax": 2, "critFrom": 18}, {"id": "throwingAxe", "ap": 3, "toHit": 0, "damage": "1d6", "damageBonus": 0, "range": "short", "aimMax": 2, "critFrom": 18}]}},
       {"id": "gerda", "name": "Bolt Okafor", "title": "Engineer", "tagline": "Fixed it. It also makes coffee now."},
       {"id": "silvain", "name": "Silk", "role": "Infiltrator + Enforcer", "tagline": "Cuts the tension. And the power cables."},
       {"id": "marn", "name": "Doc Marrow", "title": "Street Medic", "role": "Enforcer + Engineer + Hacker", "tagline": "Heals you, then sends the bill."},

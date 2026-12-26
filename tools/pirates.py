@@ -1,5 +1,5 @@
 """Writes the seven Buccaneering (pirate) pages, made from the Medieval pages in design/, and data/settings/buccaneering.json.
-Every number is copied from Medieval, so the balance is the same. Only names and stories change.
+Every number is copied from Medieval, except the Blunderbuss, which has Burst (see BURST_GUN in cyberpunk.py).
 The script stops if a Medieval text it needs to replace is no longer there. It overwrites changes made by hand in those pages.
 Usage: python3 tools/pirates.py"""
 import re,sys
@@ -21,6 +21,7 @@ ABIL={'Shield Wall':'Hold the Deck','Brutal Strike':'Broadside','Counter Attack'
 WEAPONS={'Dagger':'Dirk','Club':'Belaying pin','Handaxe':'Hook hand','Shortsword':'Gutting knife','Sword':'Cutlass','Axe':'Boarding axe','Spear':'Boat hook','Staff':'Oar','Mace':'Frying pan',
  'Rapier':'Rapier','Flail':'Ball and chain','Greataxe':'Anchor','Greatsword':'Frozen swordfish','Halberd':'Boarding pike','Throwing knives':'Throwing knives','Sling':'Blowpipe','Hand crossbow':'Flintlock',
  'Bolas':'Fishing net','Bow':'Brace of pistols','Javelin':'Harpoon','Crossbow':'Blunderbuss','Throwing axe':'Cannonball','Longbow':'Giant slingshot','Heavy crossbow':'Musket'}
+BURST='Blunderbuss'  # the one gun with Burst
 ARMOR={'Leather':"Captain's coat",'Chain mail':'Chain shirt','Plate':'Diving suit','Shield':"Ship's wheel"}
 UTIL={'Alchemy kit':'Powder kit','Backpack':'Sea bag','Grapnel':'Grapnel',"Healer's kit":"Surgeon's bag",'Holy symbol':'Blessed compass','Lantern':"Ship's lantern",'Lockpicks':'Lockpicks','Ration (Day)':'Hardtack (Day)','Rope':'Rope',
  'Spellbook':'Tide book','Spyglass':'Spyglass','Tinderbox':'Tinderbox','Tool kit':'Tool kit','Torch':'Torch','Waterskin':'Water flask'}
@@ -92,8 +93,8 @@ def your_hero():
     t=t.replace(' <span style="white-space: nowrap; margin-left: 3px; font-size: 8.5px; color: #50678A">All Two-Handed</span>','')
     t=t.replace('margin-left: 0"><span class="cb">','margin-left: 1px"><span class="cb">').replace('flex-direction: column; gap: 6px">','flex-direction: column; gap: 4px">')
     t=t.replace('class="t sk" style="font-size: 10px"','class="t sk" style="font-size: 9.6px"')
-    gear=gear[:i]+t+gear[j:]; gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
-    gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, Harpoon &amp; Cannonball Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Brace of pistols: no shield · Reload ignores 1 armor')
+    gear=K.burst_row(gear[:i]+t+gear[j:],BURST); gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 8px')
+    gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, Harpoon, Cannonball &amp; Blunderbuss Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Brace of pistols: no shield · Reload ignores 1 armor')
     i=gear.index('Armor</th>'); t=gear[i:]; gear=gear[:i].replace('width: 33%">','width: 39%">')
     x,y=t.split('</table>',1)
     for o,n in (('width: 20%','width: 19%'),('width: 29%','width: 25%'),('width: 18%','width: 17%')): x=sub(x,o,n)
@@ -146,7 +147,7 @@ def heroes():
             c=C.card(b); n,tag=HEROES[b['h']['name']]
             c=words(sub(c,C.E(b['h']['tag']),'@TAG@'),m).replace('@TAG@',C.E(tag))
             c=c.replace('2 AP, 1/combat: −2 damage per hit this combat','2 AP, 1/combat: −2 damage per hit')
-            cards.append(re.sub(r'\b(\d+) G</b>',r'\1 D</b>',c).replace('Boat hook, Reach: as','Boat hook: as').replace(', next turn Reload (1) first',', Reload next turn').replace('or Right Back at Ye a miss','or Right Back at Ye').replace('Ball and chain</b> '+C.SM('ignores 1 armor'),'Ball and chain</b>').replace('Ball and chain (3) + Quick Fix (2)','Ball and chain (3) + Quick Fix (2) · The ball and chain ignores 1 armor').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'))
+            cards.append(K.burst_card(re.sub(r'\b(\d+) G</b>',r'\1 D</b>',c).replace('Boat hook, Reach: as','Boat hook: as').replace(', next turn Reload (1) first',', Reload next turn').replace('or Right Back at Ye a miss','or Right Back at Ye').replace('Ball and chain</b> '+C.SM('ignores 1 armor'),'Ball and chain</b>').replace('Ball and chain (3) + Quick Fix (2)','Ball and chain (3) + Quick Fix (2) · The ball and chain ignores 1 armor').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True))
 
 VET=('9','14')  # rounds, from the simulator: vet aid=6

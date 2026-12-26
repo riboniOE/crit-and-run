@@ -63,7 +63,7 @@
       {"id": "javelin", "name": "Harpoon"},
       {"id": "crossbow", "name": "Bottle rocket"},
       {"id": "throwingAxe", "name": "Horseshoe"},
-      {"id": "heavyCrossbow", "name": "Rocket tube"},
+      {"id": "heavyCrossbow", "name": "Rocket tube", "type": "medium", "damage": "1d6", "damageBonus": 0, "aimMax": 2, "critFrom": 18, "range": "short", "tags": ["reload", "burst"], "slots": 1, "withShield": true, "cost": 15},
       {"id": "bolas", "name": "Boleadeira"}
     ],
     "armor": [

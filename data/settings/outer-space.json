@@ -63,7 +63,7 @@
       {"id": "bow", "name": "Laser rifle"},
       {"id": "javelin", "name": "Ray gun"},
       {"id": "crossbow", "name": "Plasma rifle"},
-      {"id": "throwingAxe", "name": "Scatter gun"},
+      {"id": "throwingAxe", "name": "Scatter gun", "damageBonus": 0, "tags": ["reload", "burst"], "ignoresArmor": 1},
       {"id": "longbow", "name": "Long laser"},
       {"id": "heavyCrossbow", "name": "Plasma cannon"},
       {"id": "bolas", "name": "Tangle orbs"}
@@ -182,7 +182,7 @@
       {"id": "brunna", "name": "Orla Ironmoon", "title": "Star Knight", "tagline": "Brought a shield to a laser fight. Won."},
       {"id": "nix", "name": "Zip Calder", "title": "Smuggler", "tagline": "It was missing when I got here."},
       {"id": "mira", "name": "Luma Vey", "title": "Psychic", "role": "mind magic", "tagline": "Knows what you think. Would rather not."},
-      {"id": "tomas", "name": "Bram Okoro", "title": "Captain", "tagline": "Never lost a ship. Misplaced two."},
+      {"id": "tomas", "name": "Bram Okoro", "title": "Captain", "tagline": "Never lost a ship. Misplaced two.", "expected": {"attributes": {"body": 1, "reflex": 0, "mind": 0, "social": 1}, "defense": 11, "armor": 2, "maxHp": 21, "dodge": 0, "initiative": 0, "firstAid": 0, "attacks": [{"id": "spear", "ap": 3, "toHit": 3, "damage": "1d6", "damageBonus": 2, "range": "adjacent", "aimMax": 2, "critFrom": 18}, {"id": "throwingAxe", "ap": 3, "toHit": 0, "damage": "1d6", "damageBonus": 0, "range": "short", "aimMax": 2, "critFrom": 18}]}},
       {"id": "gerda", "name": "Pim Gasket", "title": "Mechanic", "tagline": "That's not smoke. It's extra steam."},
       {"id": "silvain", "name": "Count Velo", "role": "Smuggler + Star Knight", "tagline": "Bows first. Wins second."},
       {"id": "marn", "name": "Nurse Tanaka", "title": "Ship's Medic", "role": "Star Knight + Mechanic + Psychic", "tagline": "This will sting. Mostly them."},

@@ -114,7 +114,7 @@ Body +1 · Reflex 0 · Mind 0 · Social +1 · Defense 11 · Armor −2 · Dodge 
 | Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
 | **Pitchfork** | 3 | **1d20 + 3** | 1d6 + 2 | Adjacent | 2 |
-| **Coach gun** | 3 | **1d20** | 1d6 + 1 | Short | 2 |
+| **Coach gun** *Burst* | 3 | **1d20** | 1d6 | Short | 2 |
 
 Pitchfork: as a reaction, attack an enemy that enters your zone
 
@@ -139,6 +139,8 @@ Pitchfork: as a reaction, attack an enemy that enters your zone
 Iron vest (−2 Stealth), stove lid, saddlebag, spyglass, torch, canteen, jerky · **$15**
 
 ☐ Sarsaparilla *+2 Social, one roll* · ☐ Doc's Tonic *heal 2d6*
+
+Coach gun: hits the whole zone, allies too; ignores 1 armor; Reload (1 AP)
 
 **Your turn, 5 AP:** Posse Up (2) + pitchfork (3) · Posse Up (2) + Morale Action (3): on a success, one ally gets +5 on their next roll
 

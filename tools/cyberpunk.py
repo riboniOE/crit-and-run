@@ -1,5 +1,5 @@
 """Writes the seven Cyberpunk pages, made from the Medieval pages in design/, and data/settings/cyberpunk.json.
-Every number is copied from Medieval, so the balance is the same. Only names and stories change.
+Every number is copied from Medieval, except one gun: the Shotgun has Burst (see BURST_GUN). Test it in the simulator with the command burst.
 The script stops if a Medieval text it needs to replace is no longer there.
 It overwrites changes made by hand in those pages.
 Usage: python3 tools/cyberpunk.py"""
@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Human Barricade','Brutal Strike':'Power Strike','Counter At
 WEAPONS={'Dagger':'Switchblade','Club':'Baton','Handaxe':'Hatchet','Shortsword':'Machete','Sword':'Katana','Axe':'Fire axe','Spear':'Shock spear','Staff':'Steel pipe','Mace':'Power fist',
  'Rapier':'Monowire','Flail':'Shock hammer','Greataxe':'Chainsaw','Greatsword':'Plasma blade','Halberd':'Arc glaive','Throwing knives':'Throwing stars','Sling':'Silenced pistol','Hand crossbow':'Magnum',
  'Bolas':'Snare gun','Bow':'Assault rifle','Javelin':'SMG','Crossbow':'Rail carbine','Throwing axe':'Shotgun','Longbow':'Sniper rifle','Heavy crossbow':'Railgun'}
+BURST='Shotgun'  # the one gun with Burst
 ARMOR={'Leather':'Armored jacket','Chain mail':'Combat vest','Plate':'Exosuit','Shield':'Riot shield'}
 UTIL={'Alchemy kit':'Chem kit','Backpack':'Backpack','Grapnel':'Grapnel',"Healer's kit":'Medkit','Holy symbol':'EMP tuner','Lantern':'Headlamp','Lockpicks':'Lock decoder','Ration (Day)':'Ration bar','Rope':'Cable',
  'Spellbook':'Cyberdeck','Spyglass':'Zoom lens','Tinderbox':'Lighter','Tool kit':'Tool kit','Torch':'Flare','Waterskin':'Filter flask'}
@@ -82,6 +83,26 @@ def save(f,s,ok=()):  # ok: words on the list below that are right on this page
     left=sorted(set(re.findall(r"\b(?:Medieval|medieval|[Gg]oblins?|[Oo]rcs?|[Pp]otions?|[Ss]pells?|[Bb]ows?|[Cc]rossbows?|[Dd]aggers?|[Bb]andits?|Grosh|[Cc]ake|Gold|Silver|Bronze|\d+ G|"+'|'.join(n.split()[0] for n in HEROES)+r")\b",re.sub(r'<script.*?</script>|<style>.*?</style>','',s,flags=re.S))))
     left=[x for x in left if x not in ok]; assert not left,f'{f}: still Medieval: {left}'
     open(f'{D}/{f}.dc.html','w',encoding='utf-8').write(s)
+# The Burst gun of a setting: Medium, Short range, 1d6 without the +1. Like every gun with Reload, it ignores 1 armor. The other settings use these functions too
+BURST_GUN={'type':'medium','ap':3,'damage':'1d6','damageBonus':0,'aimMax':2,'critFrom':18,'range':'short','tags':['reload','burst'],'slots':1,'withShield':True,'cost':15,'ignoresArmor':1}
+def burst_row(t,gun):
+    """Your Hero: takes the gun out of its row and gives it a row of its own, below the other Medium weapons"""
+    r=re.compile(r' <span style="white-space: nowrap; margin-left: \d(?:px)?"><span class="cb"></span>'+re.escape(gun)+r'(?: <span style="font-size: 8\.5px; color: #50678A">Reload</span>)?</span>')
+    assert len(r.findall(t))==1,gun; t=r.sub('',t)
+    i=t.index('>Ranged <span'); a=t.index('<tr>',t.rindex('</tr>',i,t.index('1d6+1',i))); b=t.index('</tr>',a)+5; row=t[a:b]; assert '>Medium</td>' in row and row.count('1d6+1')==1
+    new=re.sub(r'^<tr><td>.*?</td>',lambda _:f'<tr><td><span style="white-space: nowrap"><span class="cb"></span>{gun} <span style="font-size: 8.5px; color: #50678A">Burst, Reload</span></span></td>',row).replace('1d6+1','1d6')
+    t=t[:b]+'\n'+new+t[b:]
+    t,n=re.subn(r'class="t sk" style="font-size: (9\.\d)px"',r'class="t sk" style="font-size: \1px; line-height: 1.22"',t); assert n==2  # room for the new row
+    return t.replace('<div style="display: flex; flex-direction: column; gap: 6px">\n<table class="t sk" style="font-size: 9','<div style="display: flex; flex-direction: column; gap: 4px">\n<table class="t sk" style="font-size: 9')
+def burst_card(c,gun):
+    """a hero's card with the gun on it"""
+    r=re.compile(rf'<td><b>{re.escape(gun)}</b></td>(<td>3</td><td><b>[^<]*</b></td>)<td>1d6 \+ 1</td><td>(?:Short|Medium)</td>')
+    if not r.search(c): return c
+    c=r.sub(lambda m:f'<td><b>{gun}</b> {C.SM("Burst")}</td>{m.group(1)}<td>1d6</td><td>Short</td>',c); own=f'{gun}: Reload (1 AP) after each shot; ignores 1 armor'
+    note=f'{gun}: hits the whole zone, allies too; ignores 1 armor; Reload (1 AP)'
+    if own in c: return sub(c,f'<p style="color: #50678A">{own}',f'<p style="color: #50678A; font-size: 9.5px; white-space: nowrap">{note}')
+    end='</div>\n</div>\n</div>\n<div style="background: #E8F1FF; padding: 2px 8px'  # a second weapon: at the end of the gear, where the card has room
+    return sub(c,end,f'<p style="color: #50678A; font-size: 9.5px">{note}</p>'+end)
 read=lambda f: open(f'{D}/{f}.dc.html',encoding='utf-8').read()
 
 def your_hero():
@@ -107,7 +128,7 @@ def your_hero():
     fist=' <span style="white-space: nowrap; margin-left: 3px"><span class="cb"></span>Power fist</span>'
     t=sub(t,fist,''); t=sub(t,' <span style="font-size: 8.5px; color: #50678A">ignores 1 armor</span></span>','</span>'+fist)
     t=t.replace('white-space: nowrap; margin-left: 3px"><span class="cb">','white-space: nowrap; margin-left: 1px"><span class="cb">').replace('class="t sk" style="font-size: 10px"','class="t sk" style="font-size: 9.8px"')
-    gear=gear[:i]+t+gear[j:]
+    gear=burst_row(gear[:i]+t+gear[j:],BURST)
     gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, SMG &amp; Shotgun Short · other Medium weapons Medium · Heavy Long · All Heavy weapons: Two-Handed · Shock hammer &amp; Reload guns ignore 1 armor')
     i=gear.index('Armor</th>'); t=gear[i:]; gear=gear[:i].replace('width: 33%">','width: 39%">')+gear[i:]
     gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 10px')
@@ -162,7 +183,7 @@ def heroes():
             if tag: c=sub(c,C.E(b['h']['tag']),'@TAG@')
             c=words(c,m); c=c.replace('@TAG@',C.E(tag or '')); h=' <span style="font-size: 8.5px; color: #50678A">ignores 1 armor</span>'
             if 'Shock hammer</b>'+h in c: c=sub(sub(c,'Shock hammer</b>'+h,'Shock hammer</b>'),'Shock hammer (3) + Quick Fix (2)','Shock hammer (3) + Quick Fix (2) · The hammer ignores 1 armor')
-            c=c.replace('>magic · Health','>hacking · Health').replace('Shock spear, Reach: as','Shock spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn'); cards.append(re.sub(r'\b(\d+) G</b>',r'\1 C</b>',c))
+            c=c.replace('>magic · Health','>hacking · Health').replace('Shock spear, Reach: as','Shock spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn'); cards.append(burst_card(re.sub(r'\b(\d+) G</b>',r'\1 C</b>',c),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True))
 
 def mission():
@@ -251,7 +272,7 @@ def playtest():
     save('CyberCompendium4',paint(s,True))
 COINS={'Gold':('Creds','C'),'Silver':('Halves','H'),'Bronze':('Bits','B')}
 def write_data(id,abil_text,class_role,money,loot,hero_role=lambda r:r,X=None):
-    """data/settings/<id>.json: only the names and texts that are different from Medieval, with the same ids. X is the module with the setting's names"""
+    """data/settings/<id>.json: only what is different from Medieval, with the same ids. X is the module with the setting's names"""
     from layout import dump
     X=X or sys.modules[__name__]
     J=lambda f: json.load(open(f'{ROOT}/data/{f}.json',encoding='utf-8'))
@@ -268,14 +289,16 @@ def write_data(id,abil_text,class_role,money,loot,hero_role=lambda r:r,X=None):
         t=x['text']
         for a,b in abil_text: t=t.replace(a,b)
         abil.append({**x,'name':X.ABIL[x['name']],'text':t})
-    weapons=[{**x,'name':X.WEAPONS[x['name']],**({'text':'uses Reflex'} if x['id']=='rapier' else {})} for x in I['weapons']]
+    weapons=[{**x,'name':X.WEAPONS[x['name']],**({'text':'uses Reflex'} if x['id']=='rapier' else {}),**(BURST_GUN if X.WEAPONS[x['name']]==X.BURST else {})} for x in I['weapons']]
     foes=[]
     for x in N['bestiary']:
         n,_,w,sp=X.FOES[x['name']]; kind=w.split(' · ') if w else None
         foes.append({**x,'name':n,'weapon':kind[0] if w else x['weapon'],'tags':[t.strip().lower() for t in kind[1].split(',')[1:]] if w else x['tags'],'text':sp or x['text']})
     m=foe_words(X.FOES); people=[]; hw=X.hero_words()
     for x in H['heroes']:
-        n,tag=X.HEROES[x['name']]; people.append({**x,'name':n,'title':words(x['title'],hw),'role':hero_role(words(x['role'],hw)),'tagline':tag or x['tagline']})
+        n,tag=X.HEROES[x['name']]; gun={w['id'] for w in weapons if w['name']==X.BURST}  # the numbers on the card of a hero who carries the Burst gun
+        attacks=[{**a,'damageBonus':a['damageBonus']-1,'range':'short'} if a['id'] in gun else a for a in x['expected']['attacks']]
+        people.append({**x,'expected':{**x['expected'],'attacks':attacks},'name':n,'title':words(x['title'],hw),'role':hero_role(words(x['role'],hw)),'tagline':tag or x['tagline']})
     out={'id':id,'name':X.NAME,
      'abilities':{'classes':changed(A['classes'],[{**x,'name':X.CLASSES[x['name']],'role':class_role(x['role'])} for x in A['classes']]),'class':changed(A['class'],abil)},
      'items':{'money':changed(I['money'],[{**x,'name':money[x['name']][0],'short':money[x['name']][1]} for x in I['money']]),'weapons':changed(I['weapons'],weapons),'armor':named(I['armor'],X.ARMOR),'consumables':named(I['consumables'],X.CONS),'utility':named(I['utility'],X.UTIL)},
