@@ -11,7 +11,7 @@ The rules, the hero sheet, the items and the enemies as JSON files, for apps suc
 | `items.json` | Weapons, armor, consumables, utility items, prices, starting kit and special weapons |
 | `enemies.json` | Tiers, bestiary, Threat, encounters, boss traits and twists |
 | `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
-| `settings/cyberpunk.json` | The names and texts of the Cyberpunk setting |
+| `settings/cyberpunk.json`, `settings/wild-west.json` | The names and texts of the Cyberpunk and Wild West settings |
 | `example.mjs` | Calculates those ten heroes in JavaScript |
 | `claude-code` | A Claude Code skill that brings new versions into your app |
 
@@ -38,9 +38,11 @@ The full rules are in the [rules](../rules) folder, one text file per page.
 
 ## Settings
 
-The main files are the Medieval setting. A file in `settings` has only what is different in another setting. Every id and every number stays the same, so a saved hero works in both.
+The main files are the Medieval setting. A file in `settings` has only what is different in another setting. Every id and every number stays the same, so a saved hero works in all of them.
 
-To load Cyberpunk, read the main files first. Then go through `settings/cyberpunk.json`, which has the same file and list names. Copy the fields of each entry over the entry with the same `id`, or the same `roll`. Lists without `id` and `roll` (`bossFights`, `loot`) have the same order as in the main file.
+To load a setting, read the main files first. Then go through its file, such as `settings/cyberpunk.json`, which has the same file and list names. Copy the fields of each entry over the entry with the same `id`, or the same `roll`. Lists without `id` and `roll` (`bossFights`, `loot`) have the same order as in the main file.
+
+In Wild West, write the `$` before the number, like $15. Its Outlaws and Deputies (`bandit` and `townGuard`) attack at Short range, as their `text` says, and Deputies lose the tag `reach`.
 
 ## The hero sheet
 

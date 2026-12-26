@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.6.0** · **[Open the Medieval game (PDF, 10 pages)](pdf/Crit-and-Run-Medieval-All-Books.pdf)** · **[Open the Cyberpunk game (PDF, 10 pages)](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf)** · [What changed](CHANGELOG.md)
+**Current version: v1.7.0** · **[Open the Medieval game (PDF, 10 pages)](pdf/Crit-and-Run-Medieval-All-Books.pdf)** · **[Open the Cyberpunk game (PDF, 10 pages)](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf)** · **[Open the Wild West game (PDF, 10 pages)](pdf/Crit-and-Run-Wild-West-All-Books.pdf)** · [What changed](CHANGELOG.md)
 
 ![The ten pages of the game](pdf/preview.jpg)
 
@@ -35,7 +35,7 @@ You need 3–5 players, a Game Master (GM) and four kinds of dice: d4, d6, d8 an
 | **Enemies Handbook** | [2 pages](pdf/Crit-and-Run-Enemies-Handbook.pdf) | [Build The Challenges](rules/05-build-the-challenges.md) · [Bestiary](rules/06-bestiary.md) |
 | **Compendium Handbook** | [4 pages](pdf/Crit-and-Run-Compendium-Handbook.pdf) | [Starter Heroes](rules/07-starter-heroes.md) · [Veteran Heroes](rules/08-veteran-heroes.md) · [First Mission](rules/09-first-mission.md) · [First Playtest](rules/10-first-playtest.md) |
 
-Pages marked **Core** work in any setting. Everything inside a colored frame with a side tab belongs to one setting: orange for **Medieval**, pink for **Cyberpunk**. Some pages have both.
+Pages marked **Core** work in any setting. Everything inside a colored frame with a side tab belongs to one setting: orange for **Medieval**, pink for **Cyberpunk**, green for **Wild West**. Some pages have both.
 
 ## Cyberpunk
 
@@ -44,6 +44,14 @@ The same rules and numbers in a big city, with hackers, robots and synths. You n
 ![The ten pages of the Cyberpunk game](pdf/preview-cyberpunk.jpg)
 
 Read it here: [Your Hero](rules/cyberpunk/01-your-hero.md) · [Build The Challenges](rules/cyberpunk/05-build-the-challenges.md) · [Bestiary](rules/cyberpunk/06-bestiary.md) · [Starter Heroes](rules/cyberpunk/07-starter-heroes.md) · [Veteran Heroes](rules/cyberpunk/08-veteran-heroes.md) · [First Mission](rules/cyberpunk/09-first-mission.md) · [First Playtest](rules/cyberpunk/10-first-playtest.md)
+
+## Wild West
+
+The same rules on a frontier where every tall tale is true, with gunslingers, stage magicians and jackalopes. The numbers are the same too, but Outlaws and Deputies carry revolvers. You need only [this PDF](pdf/Crit-and-Run-Wild-West-All-Books.pdf), and the page numbers above are the same.
+
+![The ten pages of the Wild West game](pdf/preview-wild-west.jpg)
+
+Read it here: [Your Hero](rules/wild-west/01-your-hero.md) · [Build The Challenges](rules/wild-west/05-build-the-challenges.md) · [Bestiary](rules/wild-west/06-bestiary.md) · [Starter Heroes](rules/wild-west/07-starter-heroes.md) · [Veteran Heroes](rules/wild-west/08-veteran-heroes.md) · [First Mission](rules/wild-west/09-first-mission.md) · [First Playtest](rules/wild-west/10-first-playtest.md)
 
 ## What's in this repo
 

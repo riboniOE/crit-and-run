@@ -12,7 +12,7 @@ BOOKS=[('Hero-Handbook',"Hero's Handbook",[('Main','Your Hero'),('Page2','How To
        ('Enemies-Handbook','Enemies Handbook',[('Monsters1','Build The Challenges'),('Monsters2','Bestiary')]),
        ('Compendium-Handbook','Compendium Handbook',[('Compendium1','Starter Heroes'),('Compendium2','Veteran Heroes'),('Compendium3','First Mission'),('Compendium4','First Playtest')])]
 # setting: how its pages start in design. Core pages are the same in every setting
-SETTINGS={'Cyberpunk':'Cyber'}
+SETTINGS={'Cyberpunk':'Cyber','Wild-West':'West'}
 CORE={'Page2','GM1','GM2'}
 def browser(p):
     path=os.environ.get('CHROME') or shutil.which('google-chrome') or shutil.which('chromium') or shutil.which('chrome')
@@ -48,7 +48,7 @@ def main(out,setting=None):
             n+=len(pages); label=file.replace('-',' ')
             book.add_metadata({'/Title':f'Crit and Run {version} - {label}'})
             if not setting: book.write(f'{out}/Crit-and-Run-{file}.pdf')
-        everything.compress_identical_objects(); everything.add_metadata({'/Title':f'Crit and Run {version} - {setting or "Medieval"} - All Books'}); everything.write(f'{out}/{name_all}.pdf')
+        everything.compress_identical_objects(); everything.add_metadata({'/Title':f'Crit and Run {version} - {(setting or "Medieval").replace("-"," ")} - All Books'}); everything.write(f'{out}/{name_all}.pdf')
         pg.set_viewport_size({'width':1990,'height':1140}); h=f'{tmp}/preview.html'
         open(h,'w').write('<body style="margin:0;padding:14px;background:#C9D6EA;display:grid;grid-template-columns:repeat(5,1fr);gap:14px">'+''.join(f'<img src="file://{s}" style="width:100%;display:block">' for s in shots))
         pg.goto('file://'+h); pg.wait_for_timeout(500); pg.screenshot(path=f"{out}/preview{'-'+setting.lower() if setting else ''}.jpg",type='jpeg',quality=82,full_page=True); b.close()

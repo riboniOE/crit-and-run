@@ -4,10 +4,11 @@ You only need this folder to change the game. Players and GMs can ignore it.
 
 | File | What it does |
 |---|---|
-| `build_pdf.py` | Makes the five PDFs and the preview picture from the pages in `design`. It stops if a page no longer fits on A4 or if text is cut off in a box. |
+| `build_pdf.py` | Makes the PDFs and the preview pictures from the pages in `design`. It stops if a page no longer fits on A4 or if text is cut off in a box. |
 | `rules_text.py` | Updates the text copy in `rules` from the pages in `design`. |
 | `check_data.py` | Checks that the files in `data` say the same as the pages, and calculates the ten ready-made heroes from them. |
 | `cyberpunk.py` | Writes the seven Cyberpunk pages and `data/settings/cyberpunk.json` from the Medieval pages and data. It overwrites changes made by hand in them, and stops if a Medieval text it replaces has changed. |
+| `wildwest.py` | The same for the seven Wild West pages and `data/settings/wild-west.json`. |
 | `layout.py` | The layout of the files in `data`, used by the other scripts. |
 | `heroes.py` | The ten ready-made heroes. It calculates every number from the rules and stops if a hero breaks one. |
 | `compendium.py` | Writes the four Compendium pages in `design`, with the numbers from `heroes.py`. It overwrites changes made by hand in those pages. |
@@ -18,7 +19,7 @@ You only need this folder to change the game. Players and GMs can ignore it.
 ## Add a new version
 
 1. Copy the changed pages from Claude Design to `design`.
-2. If a Medieval page changed, run `python3 tools/cyberpunk.py` and copy the Cyberpunk pages back to Claude Design. If you changed a Cyberpunk page by hand, make the same change in `cyberpunk.py` first.
+2. If a Medieval page changed, run `python3 tools/cyberpunk.py` and `python3 tools/wildwest.py`, and copy the Cyberpunk and Wild West pages back to Claude Design. If you changed one of those pages by hand, make the same change in its script first.
 3. Run `python3 tools/build_pdf.py` and `python3 tools/rules_text.py`.
 4. Add the version to `CHANGELOG.md`, and update the number in `README.md` and `data/system.json`. The videos show no version number. They only need a new version when a rule they show changes.
 5. Run `python3 tools/check_data.py`. It lists every entry in `data` that no longer matches the pages. Fix them until it says OK.
@@ -54,6 +55,6 @@ g++ -O3 -std=c++17 -o fight_sim fight_sim.cpp
 | `foe L=1` | Which enemies are harder or easier than their Threat says |
 | `wpn` | The weapons against each other |
 
-Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6.
+Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6. For Wild West, `guns=1` gives Outlaws and Deputies their revolvers, and `bess=1` plays the last fight of its First Mission (with `scene3` or `vet`).
 
 `second_sim.cpp` is a simpler simulator, written on its own. If both give the same numbers, the results can be trusted.

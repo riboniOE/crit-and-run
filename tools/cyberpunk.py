@@ -3,7 +3,7 @@ Every number is copied from Medieval, so the balance is the same. Only names and
 The script stops if a Medieval text it needs to replace is no longer there.
 It overwrites changes made by hand in those pages.
 Usage: python3 tools/cyberpunk.py"""
-import json,os,re
+import json,os,re,sys
 import compendium as C
 from heroes import B
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D=ROOT+'/design'
@@ -250,38 +250,45 @@ def playtest():
     s=words(s,{'Mira':'Ada','Nix':'Pixel','Brunna':'Tank','Tomas':'Vic','Gerda':'Bolt','Orc':'Brute','orc':'brute','Archer':'Marksman','Shield Wall':'Human Barricade'})
     save('CyberCompendium4',paint(s,True))
 COINS={'Gold':('Creds','C'),'Silver':('Halves','H'),'Bronze':('Bits','B')}
-def data():
-    """data/settings/cyberpunk.json: only the names and texts that are different from Medieval, with the same ids"""
+def write_data(id,abil_text,class_role,money,loot,hero_role=lambda r:r,X=None):
+    """data/settings/<id>.json: only the names and texts that are different from Medieval, with the same ids. X is the module with the setting's names"""
     from layout import dump
+    X=X or sys.modules[__name__]
     J=lambda f: json.load(open(f'{ROOT}/data/{f}.json',encoding='utf-8'))
     I,A,N,H=J('items'),J('abilities'),J('enemies'),J('heroes')
     def changed(old,new):
         out=[]
         for a,b in zip(old,new):
-            d={k:v for k,v in b.items() if v!=a[k]}
+            d={k:v for k,v in b.items() if v!=a.get(k)}
             if d: out.append({**{k:a[k] for k in ('id','roll') if k in a},**d})
         return out
     named=lambda l,m: changed(l,[{**x,'name':m[x['name']]} for x in l])
     abil=[]
     for x in A['class']:
         t=x['text']
-        for a,b in (("+1 damage when Hidden or an ally is in the target's zone","Hidden, or an ally in the target's zone: +1 damage"),('3 AP magic attack','3 AP hack'),('an extra Rally','an extra Crew Up'),('one Fire Bolt on','one Overheat on'),('Speak mind to mind','Talk mind to mind')): t=t.replace(a,b)
-        abil.append({**x,'name':ABIL[x['name']],'text':t})
-    weapons=[{**x,'name':WEAPONS[x['name']],**({'text':'uses Reflex'} if x['id']=='rapier' else {})} for x in I['weapons']]
+        for a,b in abil_text: t=t.replace(a,b)
+        abil.append({**x,'name':X.ABIL[x['name']],'text':t})
+    weapons=[{**x,'name':X.WEAPONS[x['name']],**({'text':'uses Reflex'} if x['id']=='rapier' else {})} for x in I['weapons']]
     foes=[]
     for x in N['bestiary']:
-        n,_,w,sp=FOES[x['name']]; foes.append({**x,'name':n,'weapon':w.split(' · ')[0] if w else x['weapon'],'text':sp or x['text']})
-    m={}
-    for k,v in FOES.items(): m[k]=v[0]; m[{'Wolf':'Wolves','Harpy':'Harpies','Mercenary':'Mercenaries'}.get(k,k+'s')]=v[1]
-    people=[]; hw=hero_words()
+        n,_,w,sp=X.FOES[x['name']]; kind=w.split(' · ') if w else None
+        foes.append({**x,'name':n,'weapon':kind[0] if w else x['weapon'],'tags':[t.strip().lower() for t in kind[1].split(',')[1:]] if w else x['tags'],'text':sp or x['text']})
+    m=foe_words(X.FOES); people=[]; hw=X.hero_words()
     for x in H['heroes']:
-        n,tag=HEROES[x['name']]; people.append({**x,'name':n,'title':words(x['title'],hw),'role':words(x['role'],hw).replace('magic','hacking'),'tagline':tag or x['tagline']})
-    out={'id':'cyberpunk','name':NAME,
-     'abilities':{'classes':changed(A['classes'],[{**x,'name':CLASSES[x['name']],'role':x['role'].replace('magic','hacking = magic')} for x in A['classes']]),'class':changed(A['class'],abil)},
-     'items':{'money':changed(I['money'],[{**x,'name':COINS[x['name']][0],'short':COINS[x['name']][1]} for x in I['money']]),'weapons':changed(I['weapons'],weapons),'armor':named(I['armor'],ARMOR),'consumables':named(I['consumables'],CONS),'utility':named(I['utility'],UTIL)},
-     'enemies':{'bestiary':changed(N['bestiary'],foes),'encounters':changed(N['encounters'],[{**x,'name':ENC[x['name']],'text':words(x['text'],m)} for x in N['encounters']]),
-      'bossFights':[{'text':words(x['text'],m)} for x in N['bossFights']],'loot':[{'text':words(x['text'],{k:v[0] for k,v in COINS.items()})} for x in N['loot']]},
+        n,tag=X.HEROES[x['name']]; people.append({**x,'name':n,'title':words(x['title'],hw),'role':hero_role(words(x['role'],hw)),'tagline':tag or x['tagline']})
+    out={'id':id,'name':X.NAME,
+     'abilities':{'classes':changed(A['classes'],[{**x,'name':X.CLASSES[x['name']],'role':class_role(x['role'])} for x in A['classes']]),'class':changed(A['class'],abil)},
+     'items':{'money':changed(I['money'],[{**x,'name':money[x['name']][0],'short':money[x['name']][1]} for x in I['money']]),'weapons':changed(I['weapons'],weapons),'armor':named(I['armor'],X.ARMOR),'consumables':named(I['consumables'],X.CONS),'utility':named(I['utility'],X.UTIL)},
+     'enemies':{'bestiary':changed(N['bestiary'],foes),'encounters':changed(N['encounters'],[{**x,'name':X.ENC[x['name']],'text':words(x['text'],m)} for x in N['encounters']]),
+      'bossFights':[{'text':words(x['text'],m)} for x in N['bossFights']],'loot':[{'text':loot(x['text'])} for x in N['loot']]},
      'heroes':{'heroes':changed(H['heroes'],people)}}
-    os.makedirs(ROOT+'/data/settings',exist_ok=True); open(ROOT+'/data/settings/cyberpunk.json','w',encoding='utf-8').write(dump(out)+'\n')
+    os.makedirs(ROOT+'/data/settings',exist_ok=True); open(f'{ROOT}/data/settings/{id}.json','w',encoding='utf-8').write(dump(out)+'\n')
+def foe_words(foes):
+    m={}
+    for k,v in foes.items(): m[k]=v[0]; m[{'Wolf':'Wolves','Harpy':'Harpies','Mercenary':'Mercenaries'}.get(k,k+'s')]=v[1]
+    return m
+def data():
+    write_data('cyberpunk',(("+1 damage when Hidden or an ally is in the target's zone","Hidden, or an ally in the target's zone: +1 damage"),('3 AP magic attack','3 AP hack'),('an extra Rally','an extra Crew Up'),('one Fire Bolt on','one Overheat on'),('Speak mind to mind','Talk mind to mind')),
+     lambda r:r.replace('magic','hacking = magic'),COINS,lambda t:words(t,{k:v[0] for k,v in COINS.items()}),lambda r:r.replace('magic','hacking'))
 if __name__=='__main__':
     your_hero(); challenges(); bestiary(); heroes(); mission(); playtest(); data(); print('Seven Cyberpunk pages and data/settings/cyberpunk.json written')

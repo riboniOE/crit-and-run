@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES=[('Main','01-your-hero'),('Page2','02-how-to-play'),('GM1','03-run-the-game'),('GM2','04-game-tables'),('Monsters1','05-build-the-challenges'),('Monsters2','06-bestiary'),
        ('Compendium1','07-starter-heroes'),('Compendium2','08-veteran-heroes'),('Compendium3','09-first-mission'),('Compendium4','10-first-playtest')]
-SETTINGS={'cyberpunk':'Cyber'}  # folder in rules: how its pages start in design. Core pages are only in rules itself
+SETTINGS={'cyberpunk':'Cyber','wild-west':'West'}  # folder in rules: how its pages start in design. Core pages are only in rules itself
 JS=r'''()=>{
 const st=e=>getComputedStyle(e), sq=s=>s.replace(/[\s\u00a0]+/g,' ');
 const flex=e=>/flex|grid/.test(st(e).display), hidden=e=>st(e).display==='none';

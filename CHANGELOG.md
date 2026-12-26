@@ -2,6 +2,16 @@
 
 Item numbers point to the project's backlog.
 
+## v1.7.0 · 26 December 2026
+
+**A third setting: Wild West** (item 167). The rules did not change.
+
+- Seven new pages with a green frame: Your Hero, Build The Challenges, Bestiary, Starter Heroes, Veteran Heroes, First Mission and First Playtest. Together with the three core pages they make a full book of 10 pages.
+- The numbers are the same as in Medieval. Classes, abilities, gear, enemies and heroes have new names and stories. Money is Dollars, Halves and Dimes.
+- One difference: Outlaws and Deputies carry revolvers, so they attack at Short range. Deputies have no Reach. In the simulator, heroes usually end a fight with a little less HP, so the Threat stays the same.
+- A new First Mission, The Noon That Never Came.
+- For apps: `data/settings/wild-west.json` has the Wild West names and texts, with the same ids. The other data files did not change.
+
 ## v1.6.0 · 26 December 2026
 
 **A second setting: Cyberpunk.** No rules or numbers changed.
