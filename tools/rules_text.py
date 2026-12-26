@@ -46,7 +46,7 @@ const hasBlock=e=>[...e.children].some(c=>!hidden(c)&&(blocky(c)||hasBlock(c)));
 const heavy=e=>e.matches('table,ul,ol,h1,h2,h3')||!!e.querySelector('table,ul,ol,h1,h2,h3');
 function blocks(e){
   if(e.nodeType===3){const x=nice(e.data);return x?[x]:[];} if(e.nodeType!==1||hidden(e)) return [];
-  const t=e.tagName; if(/^(IMG|SCRIPT|STYLE)$/.test(t)) return []; if(t==='TABLE') return e.rows.length?table(e):[];
+  const t=e.tagName; if(/^(IMG|SCRIPT|STYLE)$/.test(t)) return []; if(e.matches('.mod>.tab')) return ['*'+nice(e.textContent)+':*']; /* the side tab of a module frame */ if(t==='TABLE') return e.rows.length?table(e):[];
   if(/^H[123]$/.test(t)){const k=[...e.children].filter(c=>c.textContent.trim()); const n=e.querySelector('.nt');
     if(n){const c=e.cloneNode(true);c.querySelector('.nt').remove();const a=cap(nice(c.textContent)),d=nice(n.textContent);return ['## '+a+(d?'\n\n*'+d+'*':'')];}
     if(flex(e)&&k.length>1){const d=k.slice(1).map(x=>nice(x.textContent)).filter(Boolean).join(' · ');return ['## '+cap(nice(k[0].textContent))+(d?'\n\n*'+d+'*':'')];}
@@ -62,7 +62,7 @@ function blocks(e){
     const col=/column/.test(st(e).flexDirection)&&st(e).display.includes('flex');
     if(!col&&(sum.length<=170||p.every(x=>x.length<=46))) return sum?[sum]:[];}
   const out=[]; let run=''; const flush=()=>{const x=para(run);if(x&&!/^[☐·\s]+$/.test(x))out.push(x);run='';};
-  for(const c of e.childNodes){ if(c.nodeType===3||(c.nodeType===1&&!blocky(c)&&!hasBlock(c)&&!flex(e))) run+=inl(c); else {flush();out.push(...blocks(c));} } flush(); return out; }
+  for(const c of e.childNodes){ if(c.nodeType===3||(c.nodeType===1&&!blocky(c)&&!hasBlock(c)&&!flex(e))) run+=inl(c); else {flush();out.push(...blocks(c));} } flush(); if(e.matches('.mod')&&e.nextElementSibling) out.push('*Core:*'); return out; }
 const q=document.querySelector('.qq')||document.body; const out=[]; let ver=''; const hd=q.querySelector('header');
 if(hd){const img=hd.querySelector('img'); const all=[...hd.querySelectorAll('span')].map(s=>s.textContent.trim()).filter(Boolean); ver=all.find(x=>/^v\d[\d.]*$/.test(x))||''; const tags=all.filter(x=>x!==ver);  // the version stays out, so only rule changes show up
   const title=[...hd.querySelectorAll('p,h1,h2,div')].filter(x=>!x.querySelector('img')&&!x.querySelector('p,div,h1')).map(x=>nice(x.textContent)).filter(x=>x&&!all.includes(x)).sort((a,b)=>b.length-a.length)[0]||nice(hd.textContent);
@@ -85,8 +85,8 @@ def main(src,out):
             f=f'{src}/{page}.dc.html'
             if not os.path.exists(f): continue
             pg.set_content(clean(f)); md,plain=pg.evaluate(JS)
-            open(f'{out}/{name}.md','w',encoding='utf-8').write(md)
-            a,c=words(plain),words(md)
+            open(f'{out}/{name}.md','w',encoding='utf-8').write(re.sub(r'^(\*(\w+)\*)\n\n\*\2:\*$',r'\1',md,count=1,flags=re.M))  # a page with one label says it once
+            a,c=words(plain),words(md.replace('*Core:*',''))
             if a!=c:
                 from collections import Counter
                 d1,d2=Counter(a)-Counter(c),Counter(c)-Counter(a); bad+=1; print(name,'CHECK missing',dict(d1),'extra',dict(d2))

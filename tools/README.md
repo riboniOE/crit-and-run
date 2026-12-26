@@ -27,6 +27,10 @@ git tag v1.5.2
 git push origin v1.5.2
 ```
 
+## Mark setting content
+
+Put content of a setting pack in `<div class="mod">`, with `<span class="tab">Medieval</span>` as its first line. A new pack changes the name in the tab and two colors in the page style: `--m` (frame and headers) and `--mp` (light fill). Choose a light color for `--m`, because the text on it is dark.
+
 ## Test the fights
 
 ```

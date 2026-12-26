@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.5.7** · **[Open the game (PDF, 10 pages)](pdf/Crit-and-Run-All-Books.pdf)** · [What changed](CHANGELOG.md)
+**Current version: v1.5.8** · **[Open the game (PDF, 10 pages)](pdf/Crit-and-Run-All-Books.pdf)** · [What changed](CHANGELOG.md)
 
 ![The ten pages of the game](pdf/preview.jpg)
 
@@ -35,7 +35,7 @@ You need 3–5 players, a Game Master (GM) and four kinds of dice: d4, d6, d8 an
 | **Enemies Handbook** | [2 pages](pdf/Crit-and-Run-Enemies-Handbook.pdf) | [Build The Challenges](rules/05-build-the-challenges.md) · [Bestiary](rules/06-bestiary.md) |
 | **Compendium Handbook** | [4 pages](pdf/Crit-and-Run-Compendium-Handbook.pdf) | [Starter Heroes](rules/07-starter-heroes.md) · [Veteran Heroes](rules/08-veteran-heroes.md) · [First Mission](rules/09-first-mission.md) · [First Playtest](rules/10-first-playtest.md) |
 
-Pages marked **Core** work in any setting. Pages marked **Medieval** belong to the first setting pack.
+Pages marked **Core** work in any setting. Everything inside an orange frame with a **Medieval** side tab belongs to the first setting pack. Some pages have both.
 
 ## What's in this repo
 

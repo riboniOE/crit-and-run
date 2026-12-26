@@ -2,6 +2,14 @@
 
 Item numbers point to the project's backlog.
 
+## v1.5.8 · 26 December 2026
+
+**Setting content has its own look** (item 163). No rules changed.
+
+- Everything that belongs to the Medieval pack is inside an orange frame, with orange table headers and a side tab that says "Medieval". Core rules look the same as before.
+- Your Hero and Build The Challenges have both kinds, so they now say Core and Medieval at the top. Only the class abilities, the gear, the random encounters and the boss fights are framed.
+- A new setting pack only needs its own color and name.
+
 ## v1.5.7 · 25 December 2026
 
 **Every enemy rolls its own Initiative** (item 162). One roll for each kind of enemy did not work well.

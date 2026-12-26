@@ -29,7 +29,12 @@ body{margin:0;background:#fff}
 .ht{width:100%;border-collapse:separate;border-spacing:0;font-size:10px}
 .ht th{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:9.5px;text-transform:uppercase;letter-spacing:.03em;color:#50678A;text-align:left;padding:0 4px 1px 0;border-bottom:1.5px solid #007AFA;white-space:nowrap}
 .ht td{padding:1px 4px 1px 0;border-bottom:1px solid #C9D6EA;white-space:nowrap}
-.ht tr:last-child td{border-bottom:none}'''
+.ht tr:last-child td{border-bottom:none}
+.mod{--m:#FFB020;--mp:#FFF3D9;position:relative;outline:2.5px solid var(--m);outline-offset:4px;border-radius:2px;display:flex;flex-direction:column;gap:5px}
+.mod>.tab{position:absolute;left:calc(100% + 5px);top:-5px;width:15px;height:78px;background:var(--m);color:#01132D;font:700 9.5px/15px 'Space Grotesk',sans-serif;letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;text-align:center;border-radius:0 4px 4px 0;white-space:nowrap}
+.qq .mod h2{border-bottom-color:var(--m)}
+.mod .t thead th{background:var(--m);color:#01132D}
+.mod .t tbody th{background:var(--mp)}'''
 def page(title,head,body,flag='Medieval'):
     fl=('color: #01132D; background: #FFB020; border: 1.2px solid #FFB020' if flag=='Medieval' else 'color: #ffffff; background: #01132D; border: 1.2px solid #01132D')
     return f'''<!doctype html>
@@ -46,15 +51,17 @@ def page(title,head,body,flag='Medieval'):
 {STYLE}
 </style>
 </helmet>
-<div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
+<div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 10px 40px 22px; line-height: 1.33; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.7</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.5.8</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
 <p style="{SG}; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Compendium Handbook ·</b>&nbsp;{title}</p>
 </header>
 
+<div class="mod" style="flex: 1 1 auto; margin-top: 5px"><span class="tab">{flag}</span>
 {head}
 {body}
+</div>
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{{"$preview":{{"width":794,"height":1123}}}}'>
@@ -305,7 +312,7 @@ def playtest():
 </tbody>
 </table>
 <div style="display: flex; flex-direction: column; gap: 5px">
-<p style="{SG}; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; background: #01132D; color: #ffffff; padding: 3px 7px">After the game, ask the players</p>
+<p style="{SG}; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; background: #FFB020; color: #01132D; padding: 3px 7px">After the game, ask the players</p>
 <div><p>What felt harder than it should?</p>{LINE}{LINE}</div>
 <div><p>Which ability or item did you forget?</p>{LINE}</div>
 <div><p>What made the table laugh?</p>{LINE}</div>

@@ -32,8 +32,8 @@ def main(out):
             for name,_ in pages:
                 h=f'{tmp}/{name}.html'; open(h,'w',encoding='utf-8').write(page_html(name))
                 pg.goto('file://'+h); pg.evaluate('document.fonts.ready.then(()=>1)'); pg.wait_for_timeout(700)
-                high,last=pg.evaluate("(()=>{const q=document.querySelector('.qq');return [q.scrollHeight,Math.max(...[...q.querySelectorAll('*')].map(e=>e.getBoundingClientRect().bottom))]})()")
-                assert high<=1123 and last<=1108,f'{name} is too long: the last line ends at {last:.0f} px, the limit is 1108'
+                high,last=pg.evaluate("(()=>{const q=document.querySelector('.qq');return [q.scrollHeight,Math.max(...[...q.querySelectorAll('*')].map(e=>e.getBoundingClientRect().bottom+(e.classList.contains('mod')?6.5:0)))]})()")
+                assert high<=1123 and last<=1108,f'{name} is too long: the last line or frame ends at {last:.0f} px, the limit is 1108'
                 cut=pg.evaluate("[...document.querySelectorAll('.qq *')].filter(e=>/hidden|clip/.test(getComputedStyle(e).overflowY)&&e.clientHeight>0&&e.scrollHeight>e.clientHeight+1).map(e=>e.innerText.slice(0,40).replace(/\\s+/g,' '))")
                 assert not cut,f'{name}: text is cut off at the bottom of the box "{cut[0]}..."'
                 pg.pdf(path=f'{tmp}/{name}.pdf',width='794px',height='1123px',print_background=True,margin=dict(top='0',right='0',bottom='0',left='0'),page_ranges='1')

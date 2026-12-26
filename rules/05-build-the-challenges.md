@@ -1,6 +1,6 @@
 # Enemies Handbook · Build The Challenges
 
-*Medieval*
+*Core · Medieval*
 
 GM ONLY
 
@@ -89,6 +89,8 @@ Spread enemy attacks: if they all pick on one hero, that hero will drop.
 **3. One special:** a short twist, like the bestiary's. Bosses get 2 Boss traits instead.
 
 **4. Want:** what it fights for. Fleeing, bargaining (Social vs 15) and surrender are good endings.
+
+*Medieval:*
 
 ## Random encounters
 
