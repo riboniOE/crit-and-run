@@ -61,7 +61,7 @@
       {"id": "handCrossbow", "name": "Flintlock"},
       {"id": "bow", "name": "Brace of pistols"},
       {"id": "javelin", "name": "Harpoon"},
-      {"id": "crossbow", "name": "Blunderbuss"},
+      {"id": "crossbow", "name": "Blunderbuss", "tags": ["reload", "burst"]},
       {"id": "throwingAxe", "name": "Cannonball"},
       {"id": "longbow", "name": "Giant slingshot"},
       {"id": "heavyCrossbow", "name": "Musket"},

@@ -117,7 +117,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | ☐ Brace of pistols ☐ Harpoon ☐ Blunderbuss *Reload* ☐ Cannonball | 3 | 1d6+1 | 2 | Medium |
 | ☐ Giant slingshot ☐ Musket *Reload* | 3 | 1d8+1 | 1 | Heavy |
 | ☐ **Fishing net** *· hit: prone, can't change zones next turn* | 2 | 1d2 | 3 | Light |
-| **Range:** Light, Harpoon & Cannonball Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Brace of pistols: no shield · Reload ignores 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |
+| **Range:** Light, Harpoon & Cannonball Short · other Medium Medium · Heavy Long · All Heavy: Two-Handed · Brace of pistols: no shield · Blunderbuss: Burst · Reload ignores 1 armor · 1d2: odd 1, even 2 · **Crit:** on a 20, 1 lower per Aim · **Light:** attribute to damage once a turn |  |  |  |  |
 
 | Armor | Type | Effect | Cost |
 |---|---|---|---|

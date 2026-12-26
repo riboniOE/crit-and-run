@@ -63,7 +63,7 @@
       {"id": "bow", "name": "Laser rifle"},
       {"id": "javelin", "name": "Ray gun"},
       {"id": "crossbow", "name": "Plasma rifle"},
-      {"id": "throwingAxe", "name": "Scatter gun"},
+      {"id": "throwingAxe", "name": "Scatter gun", "tags": ["burst"]},
       {"id": "longbow", "name": "Long laser"},
       {"id": "heavyCrossbow", "name": "Plasma cannon"},
       {"id": "bolas", "name": "Tangle orbs"}

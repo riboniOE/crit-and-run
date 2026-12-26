@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Energy Wall','Brutal Strike':'Meteor Strike','Counter Attac
 WEAPONS={'Dagger':'Laser knife','Club':'Wrench','Handaxe':'Hull cutter','Shortsword':'Claw glove','Sword':'Laser sword','Axe':'Laser axe','Spear':'Energy spear','Staff':'Gravity staff','Mace':'Magnet mace',
  'Rapier':'Needle blade','Flail':'Comet flail','Greataxe':'Asteroid drill','Greatsword':'Giant laser sword','Halberd':'Docking hook','Throwing knives':'Throwing discs','Sling':'Dart gun','Hand crossbow':'Pocket laser',
  'Bolas':'Tangle orbs','Bow':'Laser rifle','Javelin':'Ray gun','Crossbow':'Plasma rifle','Throwing axe':'Scatter gun','Longbow':'Long laser','Heavy crossbow':'Plasma cannon'}
+BURST='Scatter gun'  # the weapon with the tag Burst in this setting
 ARMOR={'Leather':'Flight jacket','Chain mail':'Space suit','Plate':'Battle suit','Shield':'Energy shield'}
 UTIL={'Alchemy kit':'Chem set','Backpack':'Cargo pack','Grapnel':'Magnet hook',"Healer's kit":'Med scanner','Holy symbol':'Star crystal','Lantern':'Glow orb','Lockpicks':'Lock scrambler','Ration (Day)':'Space paste (Day)','Rope':'Tether',
  'Spellbook':'Thinking cap','Spyglass':'Star scope','Tinderbox':'Lighter','Tool kit':'Tool kit','Torch':'Flare','Waterskin':'Flask'}
@@ -85,7 +86,7 @@ def your_hero():
     for k,v in COINS.items(): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=stars(gear); gear=sub(gear,'5 Bronze each','5 Comets each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
-    t=words(gear[i:j],WEAPONS); t=sub(t,'attack and damage with Reflex','uses Reflex')
+    t=words(gear[i:j],WEAPONS); t=sub(t,'attack and damage with Reflex','uses Reflex'); t=K.burst_tag(t,BURST)
     t=t.replace('white-space: nowrap; margin-left: 3px"><span class="cb">','white-space: nowrap; margin-left: 1px"><span class="cb">')
     t=t.replace(' <span style="white-space: nowrap; margin-left: 3px; font-size: 8.5px; color: #50678A">All Two-Handed</span>','')
     mace=' <span style="white-space: nowrap; margin-left: 1px"><span class="cb"></span>Magnet mace</span>'
@@ -150,7 +151,7 @@ def heroes():
             c=c.replace('2 AP, 1/combat: −2 damage per hit this combat','2 AP, 1/combat: −2 damage per hit')
             staff='Gravity staff</b> '+C.SM('ignores 1 armor')
             if staff in c: c=sub(c,staff,staff.replace('Gravity staff','Staff'))
-            cards.append(re.sub(r'\b(\d+) G</b>',r'\1 S</b>',c).replace('Energy spear, Reach: as','Energy spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn').replace('only your first hit adds the +3','the first hit adds +3').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('>magic · Health','>mind magic · Health').replace('zone: 2d4 + Frozen','2d4 + Frozen'))
+            cards.append(K.burst_note(re.sub(r'\b(\d+) G</b>',r'\1 S</b>',c).replace('Energy spear, Reach: as','Energy spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn').replace('only your first hit adds the +3','the first hit adds +3').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('>magic · Health','>mind magic · Health').replace('zone: 2d4 + Frozen','2d4 + Frozen'),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True),ok=('Bows',))  # Count Velo bows politely
 
 VET=('10','14')  # rounds, from the simulator: vet aid=6 bess=1

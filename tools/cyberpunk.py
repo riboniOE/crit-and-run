@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Human Barricade','Brutal Strike':'Power Strike','Counter At
 WEAPONS={'Dagger':'Switchblade','Club':'Baton','Handaxe':'Hatchet','Shortsword':'Machete','Sword':'Katana','Axe':'Fire axe','Spear':'Shock spear','Staff':'Steel pipe','Mace':'Power fist',
  'Rapier':'Monowire','Flail':'Shock hammer','Greataxe':'Chainsaw','Greatsword':'Plasma blade','Halberd':'Arc glaive','Throwing knives':'Throwing stars','Sling':'Silenced pistol','Hand crossbow':'Magnum',
  'Bolas':'Snare gun','Bow':'Assault rifle','Javelin':'SMG','Crossbow':'Rail carbine','Throwing axe':'Shotgun','Longbow':'Sniper rifle','Heavy crossbow':'Railgun'}
+BURST='Shotgun'  # the weapon with the tag Burst in this setting
 ARMOR={'Leather':'Armored jacket','Chain mail':'Combat vest','Plate':'Exosuit','Shield':'Riot shield'}
 UTIL={'Alchemy kit':'Chem kit','Backpack':'Backpack','Grapnel':'Grapnel',"Healer's kit":'Medkit','Holy symbol':'EMP tuner','Lantern':'Headlamp','Lockpicks':'Lock decoder','Ration (Day)':'Ration bar','Rope':'Cable',
  'Spellbook':'Cyberdeck','Spyglass':'Zoom lens','Tinderbox':'Lighter','Tool kit':'Tool kit','Torch':'Flare','Waterskin':'Filter flask'}
@@ -102,13 +103,13 @@ def your_hero():
     for k,v in (('Gold','Creds'),('Silver','Halves'),('Bronze','Bits')): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=re.sub(r'(\d+) G\b',r'\1 C',gear); gear=sub(gear,'5 Bronze each','5 Bits each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
-    t=gear[i:j]; t=words(t,WEAPONS); t=sub(t,'attack and damage with Reflex','uses Reflex')
+    t=gear[i:j]; t=words(t,WEAPONS); t=sub(t,'attack and damage with Reflex','uses Reflex'); t=burst_tag(t,BURST); t=sub(t,' <span style="font-size: 8.5px; color: #50678A">No shield</span>','')
     t=t.replace(' <span style="white-space: nowrap; margin-left: 3px; font-size: 8.5px; color: #50678A">All Two-Handed</span>','')
     fist=' <span style="white-space: nowrap; margin-left: 3px"><span class="cb"></span>Power fist</span>'
     t=sub(t,fist,''); t=sub(t,' <span style="font-size: 8.5px; color: #50678A">ignores 1 armor</span></span>','</span>'+fist)
     t=t.replace('white-space: nowrap; margin-left: 3px"><span class="cb">','white-space: nowrap; margin-left: 1px"><span class="cb">').replace('class="t sk" style="font-size: 10px"','class="t sk" style="font-size: 9.8px"')
     gear=gear[:i]+t+gear[j:]
-    gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, SMG &amp; Shotgun Short · other Medium weapons Medium · Heavy Long · All Heavy weapons: Two-Handed · Shock hammer &amp; Reload guns ignore 1 armor')
+    gear=sub(gear,'Light &amp; thrown Short · Medium Medium · Heavy Long · Crossbows ignore 1 armor','Light, SMG &amp; Shotgun Short · other Medium weapons Medium · Heavy Long · All Heavy weapons: Two-Handed · Assault rifle: no shield · Shock hammer &amp; Reload guns ignore 1 armor')
     i=gear.index('Armor</th>'); t=gear[i:]; gear=gear[:i].replace('width: 33%">','width: 39%">')+gear[i:]
     gear=sub(gear,'minmax(0, 1fr) 246px; gap: 10px','minmax(0, 1fr) 238px; gap: 10px')
     b=t.index('</table>'); x=t[:b]
@@ -142,6 +143,15 @@ def bestiary():
     s=sub(s,'1d6 Silver','1d6 Halves'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Creds'); s=sub(s,'2d6 Gold +','2d6 Creds +'); s=sub(s,'5d6 Gold,','5d6 Creds,')
     save('CyberMonsters2',paint(s,True))
 
+def burst_tag(t,weapon):
+    """Prints Burst after the weapon in the table of Your Hero."""
+    new,n=re.subn(rf'(</span>{weapon})(?: (<span style="[^"]*">)Reload</span>)?</span>',lambda m:f'{m.group(1)} {m.group(2) or SMALL}{"Reload, " if m.group(2) else ""}Burst</span></span>',t)
+    assert n==1,f'{weapon} is not in the table'; return new
+def burst_note(card,weapon):
+    """Prints Burst after the weapon on the card of a hero who carries it."""
+    return card.replace(f'<b>{weapon}</b>',f'<b>{weapon}</b> {SMALL}Burst</span>')
+SMALL='<span style="font-size: 8.5px; color: #50678A">'
+
 def hero_words():
     m={}
     for x in (ABIL,WEAPONS,CONS): m.update(x)
@@ -162,7 +172,7 @@ def heroes():
             if tag: c=sub(c,C.E(b['h']['tag']),'@TAG@')
             c=words(c,m); c=c.replace('@TAG@',C.E(tag or '')); h=' <span style="font-size: 8.5px; color: #50678A">ignores 1 armor</span>'
             if 'Shock hammer</b>'+h in c: c=sub(sub(c,'Shock hammer</b>'+h,'Shock hammer</b>'),'Shock hammer (3) + Quick Fix (2)','Shock hammer (3) + Quick Fix (2) · The hammer ignores 1 armor')
-            c=c.replace('>magic · Health','>hacking · Health').replace('Shock spear, Reach: as','Shock spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn'); cards.append(re.sub(r'\b(\d+) G</b>',r'\1 C</b>',c))
+            c=c.replace('>magic · Health','>hacking · Health').replace('Shock spear, Reach: as','Shock spear: as').replace(', next turn Reload (1) first',', Reload (1) next turn'); cards.append(burst_note(re.sub(r'\b(\d+) G</b>',r'\1 C</b>',c),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True))
 
 def mission():
@@ -268,7 +278,7 @@ def write_data(id,abil_text,class_role,money,loot,hero_role=lambda r:r,X=None):
         t=x['text']
         for a,b in abil_text: t=t.replace(a,b)
         abil.append({**x,'name':X.ABIL[x['name']],'text':t})
-    weapons=[{**x,'name':X.WEAPONS[x['name']],**({'text':'uses Reflex'} if x['id']=='rapier' else {})} for x in I['weapons']]
+    weapons=[{**x,'name':X.WEAPONS[x['name']],**({'text':'uses Reflex'} if x['id']=='rapier' else {}),**({'tags':x['tags']+['burst']} if X.WEAPONS[x['name']]==X.BURST else {})} for x in I['weapons']]
     foes=[]
     for x in N['bestiary']:
         n,_,w,sp=X.FOES[x['name']]; kind=w.split(' · ') if w else None

@@ -62,7 +62,7 @@
       {"id": "bow", "name": "Repeater"},
       {"id": "javelin", "name": "Revolver"},
       {"id": "crossbow", "name": "Carbine"},
-      {"id": "throwingAxe", "name": "Coach gun"},
+      {"id": "throwingAxe", "name": "Coach gun", "tags": ["burst"]},
       {"id": "longbow", "name": "Long rifle"},
       {"id": "heavyCrossbow", "name": "Buffalo rifle"},
       {"id": "bolas", "name": "Lasso"}

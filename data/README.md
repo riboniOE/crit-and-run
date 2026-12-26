@@ -42,8 +42,9 @@ The main files are the Medieval setting. A file in `settings` has only what is d
 
 To load a setting, read the main files first. Then go through its file, such as `settings/cyberpunk.json`, which has the same file and list names. Copy the fields of each entry over the entry with the same `id`, or the same `roll`. Lists without `id` and `roll` (`bossFights`, `loot`) have the same order as in the main file.
 
-Three settings have something special:
+Some settings have something special:
 
+- **Every setting in this folder** has one weapon with the tag `burst`: the Shotgun, the Coach gun, the Blunderbuss, the Scatter gun and the Rocket tube. Its `tags` replace the ones of the main file. No Medieval weapon has it.
 - **Wild West and Outer Space:** the enemies `bandit` and `townGuard` have guns. They attack at Short range, as their `text` says, and `townGuard` loses the tag `reach`.
 - **Folclore:** the enemies `harpy`, `troll` and `minotaur` have a `peacefulEnd`. Below half HP, a hero can pay its `ap` and roll its `skill` against its `difficulty` to end the fight with that enemy. If your app doesn't know this field, show its `text`.
 - **Wild West and Folclore:** write the sign before the number, like $15 and R$15.

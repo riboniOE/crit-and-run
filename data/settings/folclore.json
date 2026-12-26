@@ -63,7 +63,7 @@
       {"id": "javelin", "name": "Harpoon"},
       {"id": "crossbow", "name": "Bottle rocket"},
       {"id": "throwingAxe", "name": "Horseshoe"},
-      {"id": "heavyCrossbow", "name": "Rocket tube"},
+      {"id": "heavyCrossbow", "name": "Rocket tube", "tags": ["reload", "twoHanded", "burst"]},
       {"id": "bolas", "name": "Boleadeira"}
     ],
     "armor": [

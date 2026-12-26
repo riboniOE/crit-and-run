@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.8.0** · [What changed](CHANGELOG.md)
+**Current version: v1.9.0** · [What changed](CHANGELOG.md)
 
 **Open a game (PDF, 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf)
 

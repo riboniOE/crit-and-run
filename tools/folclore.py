@@ -19,6 +19,7 @@ ABIL={'Shield Wall':'Circle the Herd','Brutal Strike':'Bull Kick','Counter Attac
 WEAPONS={'Dagger':'Pocket knife','Club':'Rolling pin','Handaxe':'Hatchet','Shortsword':'Machete','Sword':'Cane cutter','Axe':'Wood axe','Spear':'Fishing spear','Staff':'Walking stick','Mace':'Frying pan',
  'Rapier':'Umbrella','Flail':'Coconut on a rope','Greataxe':'Giant pestle','Greatsword':'Canoe paddle','Halberd':'Greasy pole','Throwing knives':'Spinning tops','Sling':'Slingshot','Hand crossbow':'Firecracker',
  'Bolas':'Boleadeira','Bow':'Bow','Javelin':'Harpoon','Crossbow':'Bottle rocket','Throwing axe':'Horseshoe','Longbow':'Longbow','Heavy crossbow':'Rocket tube'}
+BURST='Rocket tube'  # the weapon with the tag Burst in this setting
 ARMOR={'Leather':'Cowhide coat','Chain mail':'Tin vest','Plate':'Iron-pot suit','Shield':'Washboard'}
 UTIL={'Alchemy kit':'Herb kit','Backpack':'Straw basket','Grapnel':'Grapnel',"Healer's kit":'Home remedies','Holy symbol':'Garlic braid','Lantern':'Oil lamp','Lockpicks':'Hairpins','Ration (Day)':'Cheese bread (Day)','Rope':'Rope',
  'Spellbook':'Book of tales','Spyglass':'Spyglass','Tinderbox':'Matches','Tool kit':'Tool kit','Torch':'Torch','Waterskin':'Gourd'}
@@ -88,7 +89,7 @@ def your_hero():
     for k,v in COINS.items(): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=reais(gear); gear=sub(gear,'5 Bronze each','50 centavos each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
-    t=words(gear[i:j],WEAPONS); t=sub(t,'attack and damage with Reflex','uses Reflex')
+    t=words(gear[i:j],WEAPONS); t=sub(t,'attack and damage with Reflex','uses Reflex'); t=K.burst_tag(t,BURST)
     t=t.replace('white-space: nowrap; margin-left: 3px"><span class="cb">','white-space: nowrap; margin-left: 1px"><span class="cb">')
     t=t.replace(' <span style="white-space: nowrap; margin-left: 3px; font-size: 8.5px; color: #50678A">All Two-Handed</span>','')
     pan=' <span style="white-space: nowrap; margin-left: 1px"><span class="cb"></span>Frying pan</span>'
@@ -159,7 +160,7 @@ def heroes():
             cane='Walking stick</b> '+C.SM('ignores 1 armor')
             if cane in c: c=sub(c,cane,cane.replace('Walking stick','Stick'))
             c=c.replace('First Aid (2) + bottle rocket (3), next turn Reload (1) first','First Aid (2) + rocket (3), Reload (1) next turn').replace('Ice Pop (2) + bottle rocket','Ice Pop (2) + rocket')
-            cards.append(re.sub(r'\b(\d+) G</b>',r'R$\1</b>',c).replace('Fishing spear, Reach: as','Fishing spear: as').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'))
+            cards.append(K.burst_note(re.sub(r'\b(\d+) G</b>',r'R$\1</b>',c).replace('Fishing spear, Reach: as','Fishing spear: as').replace('+2 Mind, one roll','+2 Mind, 1 roll').replace('zone: 2d4 + Frozen','2d4 + Frozen'),BURST))
         save(f,paint(C.page(title,C.band(lab,txt),'\n'.join(cards)),True))
 
 VET=('9','14')  # rounds, from the simulator: vet aid=6

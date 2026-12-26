@@ -2,6 +2,16 @@
 
 Item numbers point to the project's backlog.
 
+## v1.9.0 · 26 December 2026
+
+**Five weapons have Burst.** The tag was explained in How To Play, but no weapon had it. Burst hits the whole zone, allies too.
+
+- One weapon in each new setting: the **Shotgun** (Cyberpunk), the **Coach gun** (Wild West), the **Blunderbuss** (Buccaneering), the **Scatter gun** (Outer Space) and the **Rocket tube** (Folclore). No Medieval weapon has it.
+- Damage, AP, range and price stay the same.
+- The Starter Heroes who carry one of these weapons have the word Burst on their cards.
+- On three Your Hero pages, some small words moved to the line below the weapons, so everything still fits.
+- For apps: in the files of `data/settings`, these five weapons have their own `tags`. They replace the tags of the weapon with the same id. The other data files did not change.
+
 ## v1.8.0 · 26 December 2026
 
 **Three new settings: Buccaneering, Outer Space and Folclore** (items 168–170). The core rules did not change.

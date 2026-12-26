@@ -146,7 +146,7 @@ Body 0 · Reflex 0 · Mind +2 · Social 0 · Defense 11 · Armor −2 · Dodge 0
 
 | Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
-| **Blunderbuss** | 3 | **1d20 + 2** | 1d6 + 1 | Medium | 2 |
+| **Blunderbuss** *Burst* | 3 | **1d20 + 2** | 1d6 + 1 | Medium | 2 |
 | **Dirk** | 2 | **1d20** | 1d4 | Adjacent | 3 |
 
 Blunderbuss: Reload (1 AP) after each shot; ignores 1 armor

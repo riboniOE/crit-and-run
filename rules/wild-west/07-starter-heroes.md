@@ -114,7 +114,7 @@ Body +1 · Reflex 0 · Mind 0 · Social +1 · Defense 11 · Armor −2 · Dodge 
 | Attack | AP | To hit | Damage | Range | Max Aim |
 |---|---|---|---|---|---|
 | **Pitchfork** | 3 | **1d20 + 3** | 1d6 + 2 | Adjacent | 2 |
-| **Coach gun** | 3 | **1d20** | 1d6 + 1 | Short | 2 |
+| **Coach gun** *Burst* | 3 | **1d20** | 1d6 + 1 | Short | 2 |
 
 Pitchfork: as a reaction, attack an enemy that enters your zone
 
