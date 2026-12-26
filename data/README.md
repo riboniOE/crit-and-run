@@ -11,7 +11,7 @@ The rules, the hero sheet, the items and the enemies as JSON files, for apps suc
 | `items.json` | Weapons, armor, consumables, utility items, prices, starting kit and special weapons |
 | `enemies.json` | Tiers, bestiary, Threat, encounters, boss traits and twists |
 | `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
-| `settings/cyberpunk.json`, `settings/wild-west.json` | The names and texts of the Cyberpunk and Wild West settings |
+| `settings` | One file for each other setting, with its names and texts: `cyberpunk.json`, `wild-west.json`, `buccaneering.json`, `outer-space.json` and `folclore.json` |
 | `example.mjs` | Calculates those ten heroes in JavaScript |
 | `claude-code` | A Claude Code skill that brings new versions into your app |
 
@@ -42,7 +42,11 @@ The main files are the Medieval setting. A file in `settings` has only what is d
 
 To load a setting, read the main files first. Then go through its file, such as `settings/cyberpunk.json`, which has the same file and list names. Copy the fields of each entry over the entry with the same `id`, or the same `roll`. Lists without `id` and `roll` (`bossFights`, `loot`) have the same order as in the main file.
 
-In Wild West, write the `$` before the number, like $15. Its Outlaws and Deputies (`bandit` and `townGuard`) attack at Short range, as their `text` says, and Deputies lose the tag `reach`.
+Three settings have something special:
+
+- **Wild West and Outer Space:** the enemies `bandit` and `townGuard` have guns. They attack at Short range, as their `text` says, and `townGuard` loses the tag `reach`.
+- **Folclore:** the enemies `harpy`, `troll` and `minotaur` have a `peacefulEnd`. Below half HP, a hero can pay its `ap` and roll its `skill` against its `difficulty` to end the fight with that enemy. If your app doesn't know this field, show its `text`.
+- **Wild West and Folclore:** write the sign before the number, like $15 and R$15.
 
 ## The hero sheet
 

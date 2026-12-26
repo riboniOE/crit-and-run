@@ -78,9 +78,9 @@ def paint(s,everything):
     else:
         i=s.rindex('<div class="mod"'); s=s[:i]+s[i:].replace('#FFB020',M).replace('#FFF3D9',MP)
     return s
-def save(f,s):
+def save(f,s,ok=()):  # ok: words on the list below that are right on this page
     left=sorted(set(re.findall(r"\b(?:Medieval|medieval|[Gg]oblins?|[Oo]rcs?|[Pp]otions?|[Ss]pells?|[Bb]ows?|[Cc]rossbows?|[Dd]aggers?|[Bb]andits?|Grosh|[Cc]ake|Gold|Silver|Bronze|\d+ G|"+'|'.join(n.split()[0] for n in HEROES)+r")\b",re.sub(r'<script.*?</script>|<style>.*?</style>','',s,flags=re.S))))
-    assert not left,f'{f}: still Medieval: {left}'
+    left=[x for x in left if x not in ok]; assert not left,f'{f}: still Medieval: {left}'
     open(f'{D}/{f}.dc.html','w',encoding='utf-8').write(s)
 read=lambda f: open(f'{D}/{f}.dc.html',encoding='utf-8').read()
 

@@ -2,6 +2,18 @@
 
 Item numbers point to the project's backlog.
 
+## v1.8.0 · 26 December 2026
+
+**Three new settings: Buccaneering, Outer Space and Folclore** (items 168–170). The core rules did not change.
+
+Each one has seven new pages, and with the three core pages they make a full book of 10 pages. The hero numbers and enemy tiers are the same as in Medieval. Classes, abilities, gear, enemies and heroes have new names and stories.
+
+- **Buccaneering** (turquoise frame): pirates, sirens and a ghost ship. Money is Doubloons, Pieces and Coppers. First Mission: The Parrot Who Knew Too Much.
+- **Outer Space** (violet frame): laser swords, mind magic and an old ship. Money is Stars, Moons and Comets. Raiders and Station guards carry ray guns, so they attack at Short range, and Station guards have no Reach. First Mission: The Last Parking Spot.
+- **Folclore** (coral frame): a Brazilian town full of legends. Money is Reais, with coins of 50 and 10 centavos. First Mission: The Missing Red Cap.
+- **New in Folclore, a peaceful way out:** below half HP, a hero can end the fight with Matinta Pereira, the Mapinguari or the Mula sem cabeça with one roll (2 AP, vs 15). In the simulator, fights with them get up to one and a half rounds shorter and a little safer, so their Threat stays the same.
+- For apps: `data/settings` has a file for each new setting, with the same ids. Three enemies in `folclore.json` have a new field, `peacefulEnd`. The other data files did not change.
+
 ## v1.7.0 · 26 December 2026
 
 **A third setting: Wild West** (item 167). The rules did not change.

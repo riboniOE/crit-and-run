@@ -12,7 +12,7 @@ BOOKS=[('Hero-Handbook',"Hero's Handbook",[('Main','Your Hero'),('Page2','How To
        ('Enemies-Handbook','Enemies Handbook',[('Monsters1','Build The Challenges'),('Monsters2','Bestiary')]),
        ('Compendium-Handbook','Compendium Handbook',[('Compendium1','Starter Heroes'),('Compendium2','Veteran Heroes'),('Compendium3','First Mission'),('Compendium4','First Playtest')])]
 # setting: how its pages start in design. Core pages are the same in every setting
-SETTINGS={'Cyberpunk':'Cyber','Wild-West':'West'}
+SETTINGS={'Cyberpunk':'Cyber','Wild-West':'West','Buccaneering':'Pirate','Outer-Space':'Space','Folclore':'Folk'}
 CORE={'Page2','GM1','GM2'}
 def browser(p):
     path=os.environ.get('CHROME') or shutil.which('google-chrome') or shutil.which('chromium') or shutil.which('chrome')

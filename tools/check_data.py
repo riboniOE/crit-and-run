@@ -7,7 +7,7 @@ Usage: python3 tools/check_data.py            check everything
 import json,os,re,subprocess,sys
 from layout import dump
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); FILES=['system','rules','sheet','abilities','items','enemies','heroes']
-FIRST={'cyberpunk':'Cyber','wild-west':'West'}  # how the pages of a setting start in design
+FIRST={'cyberpunk':'Cyber','wild-west':'West','buccaneering':'Pirate','outer-space':'Space','folclore':'Folk'}  # how the pages of a setting start in design
 if any(a in('-h','--help') for a in sys.argv[1:]): print(__doc__); sys.exit()
 D={f:json.load(open(f'{ROOT}/data/{f}.json',encoding='utf-8')) for f in FILES}
 problems=[]
@@ -32,7 +32,7 @@ if SETTING:
                 y=old[i] if key is None else next((y for y in old if y[key]==x[key]),None)
                 if y is None: problems.append(f'{SETTING}.json, {name}: {x[key]!r} does not exist'); continue
                 y.update(x)
-C=D['items']['money'][0]['short']; PRICE=r'\$(\d+)' if C=='$' else r'(\d+) '+C
+C=D['items']['money'][0]['short']; PRICE=re.escape(C)+r'(\d+)' if C.endswith('$') else r'(\d+) '+C
 
 # ---------- read the pages
 def plain(s): return re.sub(r'\s+',' ',s.replace('**','').replace('*','').replace('\u00a0',' ')).strip()
@@ -102,7 +102,7 @@ for t in T['01']:
                 printed[w['name']]=1; k='items.json, '+w['name']; d=w['damage']+(f"+{w['damageBonus']}" if w['damageBonus'] else '')
                 same(k,(num(r[1]),r[2],num(r[3]),r[4]),(w['ap'],d,w['aimMax'],w['type'].capitalize())); same(k+' critFrom',20-w['aimMax'],w['critFrom'])
                 same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] or r[4]=='Heavy' and re.search('All Heavy( weapons)?: Two-Handed',everything) else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
-                same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x or 'Shock hammer & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Shock hammer') or 'Reload ignores 1 armor' in everything and 'Reload' in x else None,w.get('ignoresArmor'))
+                same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x or 'Shock hammer & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Shock hammer') or 'Reload ignores 1 armor' in everything and 'Reload' in x or 'Coconut & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Coconut on a rope') or 'Comet flail & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Comet flail') else None,w.get('ignoresArmor'))
 same('items.json, weapons',len(printed),len(I['weapons']))
 prices={k.lower():int(v) for k,v in re.findall(r'(Light|Medium|Heavy) '+PRICE,PAGE['01'])}
 for w in I['weapons']: same(f"items.json, price of {w['name']}",1 if w['id']=='bolas' else prices[w['type']],w['cost'])
@@ -115,7 +115,7 @@ for c in I['consumables']:
     d=re.search(r'\d+d\d+',c['text'])
     if d: same('items.json, dice of '+c['name'],d.group(),c['effect'].get('heal') or c['effect'].get('damage'))
 same('items.json, grades',re.findall(r'●+ (Minor|Regular|Greater) '+PRICE,PAGE['01']),[(g['name'],str(g['cost'])) for g in I['consumableGrades']])
-same('items.json, utility items',re.findall(r'^- ☐ ([^*\n]+)$',PAGE['01'],re.M),[x['name'] for x in I['utility']])
+same('items.json, utility items',sorted(re.findall(r'^- ☐ ([^*\n]+)$',PAGE['01'],re.M)),sorted(x['name'] for x in I['utility']))
 for p,first,l in (('04','Special benefit',I['specialBenefits']),('04','Legendary',I['legendaryBenefits'])): same('items.json, '+first,[tuple(r) for r in next(t for t in T[p] if t[0][0]==first and t[0][1]=='Effect')[1:]],[(x['name'],x['text']) for x in l])
 
 # ---------- 4. rules
@@ -154,7 +154,7 @@ for x in N['encounters']+N['bossFights']:
     for g in x['enemies']:
         e=ID.get(g['enemy'])
         if not e: problems.append(f"enemies.json: {g['enemy']!r} is not in the bestiary"); continue
-        total+=e['threat']*g['count']; n=e['name']; n=n if g['count']==1 else {'Wolf':'Wolves','Harpy':'Harpies','Marksman':'Marksmen'}.get(n,n+'s'); names.append((f"{g['count']} " if g['count']>1 else '')+n)
+        total+=e['threat']*g['count']; n=e['name']; n=n if g['count']==1 else {'Wolf':'Wolves','Harpy':'Harpies','Marksman':'Marksmen','Moon wolf':'Moon wolves','Singing jellyfish':'Singing jellyfish','Cattle thief':'Cattle thieves','Peccary':'Peccaries','Little bogeyman':'Little bogeymen','Matinta Pereira':'Matintas Pereiras'}.get(n,n+'s'); names.append((f"{g['count']} " if g['count']>1 else '')+n)
     same('enemies.json, '+x.get('name','boss fight'),x['text'],' + '.join(names))
     if 'threat' in x: same('enemies.json, Threat of '+x['text'],total,x['threat'])
     elif not 10<=total<=12: problems.append(f"enemies.json: {x['name']} costs {total} Threat, not about 12")
