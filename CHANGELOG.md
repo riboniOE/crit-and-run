@@ -2,6 +2,15 @@
 
 Item numbers point to the project's backlog.
 
+## v1.8.2 · 26 December 2026
+
+**Burst says how to roll** (item 172), and two unused tags are gone (item 173). Both changes are on the How To Play page.
+
+- **Burst:** hits the whole zone, allies and you too. Make one attack roll and one damage roll for all of them. A miss deals nothing.
+- **Long Range and Scoped:** removed, because no weapon in any setting had them. Heavy ranged weapons still reach Long range, and Aim works as before.
+- No weapon, hero card or other number changed.
+- For apps: `longRange` and `scoped` are no longer in `weaponTags` in `data/items.json`. No weapon used them.
+
 ## v1.8.1 · 26 December 2026
 
 **Five guns have Burst** (item 171), one in each setting except Medieval. They hit everyone in the zone, allies too. The core rules did not change.

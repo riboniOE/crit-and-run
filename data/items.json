@@ -94,11 +94,9 @@
     {"id": "reach", "name": "Reach", "text": "Reaction: attack an enemy that enters your zone", "reaction": {"when": "an enemy enters your zone", "effect": {"attack": "that enemy"}}},
     {"id": "twoHanded", "name": "Two-Handed", "text": "Needs both hands"},
     {"id": "reload", "name": "Reload", "text": "Reload after use (1 AP)", "reloadAp": 1},
-    {"id": "longRange", "name": "Long Range", "text": "Can hit far enemies"},
     {"id": "concealable", "name": "Concealable", "text": "Easy to hide"},
     {"id": "silent", "name": "Silent", "text": "Quiet or nearly silent"},
-    {"id": "burst", "name": "Burst", "text": "Hits the whole zone, allies too", "area": "zone"},
-    {"id": "scoped", "name": "Scoped", "text": "Good for long-distance aiming"}
+    {"id": "burst", "name": "Burst", "text": "Hits the whole zone, allies and you too: one attack roll, one damage roll. A miss deals 0", "area": "zone", "onMiss": "no damage"}
   ],
   "rarities": [
     {"id": "common", "name": "Common", "specialBenefits": 0, "legendaryBenefits": 0, "minHeroLevel": 1, "extraCost": 0},

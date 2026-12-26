@@ -176,8 +176,6 @@ On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Again
 | **Reach** | Reaction: attack an enemy that enters your zone |
 | **Two-Handed** | Needs both hands |
 | **Reload** | Reload after use (1 AP) |
-| **Long Range** | Can hit far enemies |
 | **Concealable** | Easy to hide |
 | **Silent** | Quiet or nearly silent |
-| **Burst** | Hits the whole zone, allies too |
-| **Scoped** | Good for long-distance aiming |
+| **Burst** | Hits the whole zone, allies and you too: one attack roll, one damage roll. A miss deals 0 |
