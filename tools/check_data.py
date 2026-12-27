@@ -237,6 +237,10 @@ if not SETTING:
     for s in SETTINGS:
         f=f'{ROOT}/data/settings/{s}.json'
         if open(f,encoding='utf-8').read()!=dump(json.load(open(f,encoding='utf-8')))+'\n': problems.append(f'{s}.json: run "python3 tools/check_data.py --format" to restore the layout')
+# ---------- 9. the missions, written from the pages by missions.py
+if not SETTING:
+    import missions
+    problems+=missions.compare(); same('system.json, missions',{s:f'missions/{s}.json' for s in missions.PAGES},D['system']['missions'])
 if SETTING: problems=[p for p in problems if 'to restore the layout' not in p]
 if problems: print(f'{SETTING or "Medieval"}: '+f'{len(problems)} problems:\n- '+'\n- '.join(problems)); sys.exit(1)
 print(f"{SETTING or 'Medieval'}: OK. The data matches the pages of v{page}: {texts} texts, {cells} abilities, {len(I['weapons'])} weapons, {len(I['consumables'])} consumables, {len(E)} enemies, and all {len(D['heroes']['heroes'])} heroes calculate to their printed cards.")
