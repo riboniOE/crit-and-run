@@ -7,7 +7,7 @@ Usage: python3 tools/check_data.py            check everything
 import json,os,re,subprocess,sys
 from layout import dump
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); FILES=['system','rules','sheet','abilities','items','enemies','heroes']
-FIRST={'cyberpunk':'Cyber','wild-west':'West','buccaneering':'Pirate','outer-space':'Space','folclore':'Folk'}  # how the pages of a setting start in design
+FIRST={'cyberpunk':'Cyber','wild-west':'West','buccaneering':'Pirate','outer-space':'Space','folclore':'Folk','nightmare':'Night'}  # how the pages of a setting start in design
 if any(a in('-h','--help') for a in sys.argv[1:]): print(__doc__); sys.exit()
 D={f:json.load(open(f'{ROOT}/data/{f}.json',encoding='utf-8')) for f in FILES}
 problems=[]
@@ -24,7 +24,7 @@ if '--format' in sys.argv:
 if SETTING:
     X=json.load(open(f'{ROOT}/data/settings/{SETTING}.json',encoding='utf-8'))
     for f,lists in X.items():
-        if f in('id','name'): continue
+        if f in('id','name','sanity'): continue
         for name,new in lists.items():
             old=D[f][name]; key=next((k for k in('id','roll') if k in new[0]),None)
             if key is None and len(old)!=len(new): problems.append(f'{SETTING}.json, {name}: needs {len(old)} entries, has {len(new)}')
@@ -32,7 +32,7 @@ if SETTING:
                 y=old[i] if key is None else next((y for y in old if y[key]==x[key]),None)
                 if y is None: problems.append(f'{SETTING}.json, {name}: {x[key]!r} does not exist'); continue
                 y.update(x)
-C=D['items']['money'][0]['short']; PRICE=re.escape(C)+r'(\d+)' if C.endswith('$') else r'(\d+) '+C
+C=D['items']['money'][0]['short']; PRICE=re.escape(C)+r'(\d+)' if C[-1] in '$£' else r'(\d+) '+C
 
 # ---------- read the pages
 def plain(s): return re.sub(r'\s+',' ',s.replace('**','').replace('*','').replace('\u00a0',' ')).strip()
@@ -102,7 +102,7 @@ for t in T['01']:
                 printed[w['name']]=1; k='items.json, '+w['name']; d=w['damage']+(f"+{w['damageBonus']}" if w['damageBonus'] else '')
                 same(k,(num(r[1]),r[2],num(r[3]),r[4]),(w['ap'],d,w['aimMax'],w['type'].capitalize())); same(k+' critFrom',20-w['aimMax'],w['critFrom'])
                 same(k+' tags',{t for t in('Concealable','Reach','Silent','Reload','Burst') if t in x}|({'Two-Handed'} if 'All Two-Handed' in r[0] or r[4]=='Heavy' and re.search('All Heavy( weapons)?: Two-Handed',everything) else set()),{next(g['name'] for g in I['weaponTags'] if g['id']==t) for t in w['tags']})
-                same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x or 'Shock hammer & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Shock hammer') or 'Reload ignores 1 armor' in everything and 'Reload' in x or 'Coconut & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Coconut on a rope') or 'Comet flail & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Comet flail') else None,w.get('ignoresArmor'))
+                same(k+' ignores armor',1 if 'rossbow' in w['name'] or 'ignores 1 armor' in x or 'Shock hammer & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Shock hammer') or 'Reload ignores 1 armor' in everything and 'Reload' in x or 'Crowbar & Reload guns ignore 1 armor' in everything and ('Reload' in x or w['name']=='Crowbar') or 'Coconut & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Coconut on a rope') or 'Comet flail & Reload ignore 1 armor' in everything and ('Reload' in x or w['name']=='Comet flail') else None,w.get('ignoresArmor'))
 same('items.json, weapons',len(printed),len(I['weapons']))
 prices={k.lower():int(v) for k,v in re.findall(r'(Light|Medium|Heavy) '+PRICE,PAGE['01'])}
 for w in I['weapons']: same(f"items.json, price of {w['name']}",1 if w['id']=='bolas' else prices[w['type']],w['cost'])
@@ -142,7 +142,9 @@ for i,x in enumerate(N['tiers']):
     for k in ('Defense','Attack','AP','Threat'): same(f'{w}, {k}',num(row[k][i]),x[k.lower()])
     same(w+', Armor',abs(num(row['Armor'][i])),x['armor']); same(w+', initiative',2 if x['name'] in('Elite','Boss') and '+2 for Elites and Bosses' in everything else 0,x['initiative'])
 th=table('05','Hero level'); same('enemies.json, threatPerHero',[[int(r[l]) for r in th[1:]] for l in range(1,6)],[[x[k] for k in('easy','normal','hard','rounds')] for x in N['threatPerHero']])
-foes=[r for r in table('06','Enemy')[1:] if r[1]]; E=by(N['bestiary']); same('enemies.json, bestiary',[r[0] for r in foes],list(E))
+foes=[r for r in table('06','Enemy')[1:] if r[1]]; E=by(N['bestiary']); horrors=[r[0][:-2] for r in foes if r[0].endswith(' H')]; same('enemies.json, Horrors',horrors,[n for n,e in E.items() if e.get('horror')])  # Nightmare marks them with an H
+for r in foes: r[0]=re.sub(' H$','',r[0])
+same('enemies.json, bestiary',[r[0] for r in foes],list(E))
 for r in foes:
     e=E.get(r[0])
     if e: same('enemies.json, '+r[0],(r[1],r[2].lower(),r[3]),(f"{e['tier'].capitalize()} · {e['threat']}",f"{e['weapon']} · {', '.join([e['weaponType'],*e['tags']])}".lower(),e['text']),'Check modifiers and limits too.')

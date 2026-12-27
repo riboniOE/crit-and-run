@@ -12,6 +12,7 @@ You only need this folder to change the game. Players and GMs can ignore it.
 | `pirates.py` | The same for the seven Buccaneering pages and `data/settings/buccaneering.json`. |
 | `outerspace.py` | The same for the seven Outer Space pages and `data/settings/outer-space.json`. |
 | `folclore.py` | The same for the seven Folclore pages and `data/settings/folclore.json`. |
+| `nightmare.py` | The same for the seven Nightmare pages and `data/settings/nightmare.json`. |
 | `layout.py` | The layout of the files in `data`, used by the other scripts. |
 | `heroes.py` | The ten ready-made heroes. It calculates every number from the rules and stops if a hero breaks one. |
 | `compendium.py` | Writes the four Compendium pages in `design`, with the numbers from `heroes.py`. It overwrites changes made by hand in those pages. |
@@ -22,7 +23,7 @@ You only need this folder to change the game. Players and GMs can ignore it.
 ## Add a new version
 
 1. Copy the changed pages from Claude Design to `design`.
-2. If a Medieval page changed, run the script of every other setting (`cyberpunk.py`, `wildwest.py`, `pirates.py`, `outerspace.py` and `folclore.py`), and copy their pages back to Claude Design. If you changed one of those pages by hand, make the same change in its script first.
+2. If a Medieval page changed, run the script of every other setting (`cyberpunk.py`, `wildwest.py`, `pirates.py`, `outerspace.py`, `folclore.py` and `nightmare.py`), and copy their pages back to Claude Design. If you changed one of those pages by hand, make the same change in its script first.
 3. Run `python3 tools/build_pdf.py` and `python3 tools/rules_text.py`.
 4. Add the version to `CHANGELOG.md`, and update the number in `README.md` and `data/system.json`. The videos show no version number. They only need a new version when a rule they show changes.
 5. Run `python3 tools/check_data.py`. It lists every entry in `data` that no longer matches the pages. Fix them until it says OK.
@@ -58,7 +59,8 @@ g++ -O3 -std=c++17 -o fight_sim fight_sim.cpp
 | `foe L=1` | Which enemies are harder or easier than their Threat says |
 | `wpn` | The weapons against each other |
 | `burst` | The guns with Burst against other guns. `ally=1.5` lets heroes also shoot a zone with allies in it, and `self=1` spares the shooter |
+| `sanity` | The Sanity rule of Nightmare, in boss fights and in missions with three fights. `oneshock=1` adds the GM's scare, and `rule=0` loses 1 for every new kind of Horror, the first idea |
 
-Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6. For Wild West and Outer Space, `guns=1` gives their guns to Outlaws, Deputies, Raiders and Station guards, and `bess=1` plays the last fight of their First Missions (with `scene3` or `vet`). For Folclore, `calm=2` lets heroes with a Trained skill use the peaceful way out (`calm=4` for Expert).
+Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6. For Wild West and Outer Space, `guns=1` gives their guns to Outlaws, Deputies, Raiders and Station guards, and `bess=1` plays the last fight of their First Missions (with `scene3` or `vet`). For Folclore, `calm=2` lets heroes with a Trained skill use the peaceful way out (`calm=4` for Expert). For Nightmare, `san=5` turns Sanity on in the other tests.
 
 `second_sim.cpp` is a simpler simulator, written on its own. If both give the same numbers, the results can be trusted.

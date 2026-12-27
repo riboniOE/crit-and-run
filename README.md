@@ -4,9 +4,9 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.8.2** · [What changed](CHANGELOG.md)
+**Current version: v1.9.0** · [What changed](CHANGELOG.md)
 
-**Open a game (PDF, 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf)
+**Open a game (PDF, 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf) · [Nightmare](pdf/Crit-and-Run-Nightmare-All-Books.pdf)
 
 ![The ten pages of the game](pdf/preview.jpg)
 
@@ -37,7 +37,7 @@ You need 3–5 players, a Game Master (GM) and four kinds of dice: d4, d6, d8 an
 | **Enemies Handbook** | [2 pages](pdf/Crit-and-Run-Enemies-Handbook.pdf) | [Build The Challenges](rules/05-build-the-challenges.md) · [Bestiary](rules/06-bestiary.md) |
 | **Compendium Handbook** | [4 pages](pdf/Crit-and-Run-Compendium-Handbook.pdf) | [Starter Heroes](rules/07-starter-heroes.md) · [Veteran Heroes](rules/08-veteran-heroes.md) · [First Mission](rules/09-first-mission.md) · [First Playtest](rules/10-first-playtest.md) |
 
-Pages marked **Core** work in any setting. Everything inside a colored frame with a side tab belongs to one setting: orange for **Medieval**, pink for **Cyberpunk**, green for **Wild West**, turquoise for **Buccaneering**, violet for **Outer Space**, coral for **Folclore**. Some pages have both.
+Pages marked **Core** work in any setting. Everything inside a colored frame with a side tab belongs to one setting: orange for **Medieval**, pink for **Cyberpunk**, green for **Wild West**, turquoise for **Buccaneering**, violet for **Outer Space**, coral for **Folclore**, bone for **Nightmare**. Some pages have both.
 
 ## Cyberpunk
 
@@ -78,6 +78,14 @@ The same rules in a Brazilian town full of legends, with tricksters, tall tales 
 ![The ten pages of the Folclore game](pdf/preview-folclore.jpg)
 
 Read it here: [Your Hero](rules/folclore/01-your-hero.md) · [Build The Challenges](rules/folclore/05-build-the-challenges.md) · [Bestiary](rules/folclore/06-bestiary.md) · [Starter Heroes](rules/folclore/07-starter-heroes.md) · [Veteran Heroes](rules/folclore/08-veteran-heroes.md) · [First Mission](rules/folclore/09-first-mission.md) · [First Playtest](rules/folclore/10-first-playtest.md)
+
+## Nightmare
+
+The same rules in the fog of Victorian London, with monsters, a terrible choir and the Great One. The numbers are the same too, but the Sawed-off hits a whole zone, and every hero has 5 Sanity to lose. It is creepy and funny, never gory. You need only [this PDF](pdf/Crit-and-Run-Nightmare-All-Books.pdf), and the page numbers above are the same.
+
+![The ten pages of the Nightmare game](pdf/preview-nightmare.jpg)
+
+Read it here: [Your Hero](rules/nightmare/01-your-hero.md) · [Build The Challenges](rules/nightmare/05-build-the-challenges.md) · [Bestiary](rules/nightmare/06-bestiary.md) · [Starter Heroes](rules/nightmare/07-starter-heroes.md) · [Veteran Heroes](rules/nightmare/08-veteran-heroes.md) · [First Mission](rules/nightmare/09-first-mission.md) · [First Playtest](rules/nightmare/10-first-playtest.md)
 
 ## What's in this repo
 

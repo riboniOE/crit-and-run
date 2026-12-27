@@ -11,7 +11,7 @@ The rules, the hero sheet, the items and the enemies as JSON files, for apps suc
 | `items.json` | Weapons, armor, consumables, utility items, prices, starting kit and special weapons |
 | `enemies.json` | Tiers, bestiary, Threat, encounters, boss traits and twists |
 | `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
-| `settings` | One file for each other setting, with its names and texts: `cyberpunk.json`, `wild-west.json`, `buccaneering.json`, `outer-space.json` and `folclore.json` |
+| `settings` | One file for each other setting, with its names and texts: `cyberpunk.json`, `wild-west.json`, `buccaneering.json`, `outer-space.json`, `folclore.json` and `nightmare.json` |
 | `example.mjs` | Calculates those ten heroes in JavaScript |
 | `claude-code` | A Claude Code skill that brings new versions into your app |
 
@@ -44,11 +44,12 @@ To load a setting, read the main files first. Then go through its file, such as 
 
 Some settings have something special:
 
-- **Every setting in this folder:** one gun has the tag `burst` and hits everyone in the zone, allies too. It is `throwingAxe` in Cyberpunk, Wild West and Outer Space, `crossbow` in Buccaneering, and `heavyCrossbow` in Folclore. Its entry has its own numbers, and a ready-made hero who carries it has a new `expected`.
+- **Every setting in this folder:** one gun has the tag `burst` and hits everyone in the zone, allies too. It is `throwingAxe` in Cyberpunk, Wild West, Outer Space and Nightmare, `crossbow` in Buccaneering, and `heavyCrossbow` in Folclore. Its entry has its own numbers, and a ready-made hero who carries it has a new `expected`.
 - **Folclore:** `heavyCrossbow` is a Medium weapon that fills one slot, not two. A hero who picks a second weapon there carries too much in the other settings.
 - **Wild West and Outer Space:** the enemies `bandit` and `townGuard` have guns. They attack at Short range, as their `text` says, and `townGuard` loses the tag `reach`.
 - **Folclore:** the enemies `harpy`, `troll` and `minotaur` have a `peacefulEnd`. Below half HP, a hero can pay its `ap` and roll its `skill` against its `difficulty` to end the fight with that enemy. If your app doesn't know this field, show its `text`.
-- **Wild West and Folclore:** write the sign before the number, like $15 and R$15.
+- **Nightmare:** every hero has Sanity. The rule and its numbers are in `sanity`, at the end of `nightmare.json`, which no other setting has. The enemies with `horror: true` are the Horrors in that rule. If your app doesn't know Sanity, show the `text` and give each hero a counter from 5 to 0.
+- **Wild West, Folclore and Nightmare:** write the sign before the number, like $15, R$15 and £15.
 
 ## The hero sheet
 

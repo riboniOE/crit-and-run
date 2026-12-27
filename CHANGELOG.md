@@ -2,6 +2,18 @@
 
 Item numbers point to the project's backlog.
 
+## v1.9.0 · 27 December 2026
+
+**A seventh setting: Nightmare** (item 174). The core rules did not change.
+
+- Seven new pages with a bone-colored frame. Together with the three core pages they make a full book of 10 pages, set in the fog of Victorian London. Creepy first, funny second, never gory.
+- The hero numbers and enemy tiers are the same as in Medieval. Classes, abilities, gear, enemies and heroes have new names and stories. Money is Pounds, 10 bob notes and Florins. The gun with Burst is the Sawed-off.
+- **New in Nightmare, Sanity:** every hero starts a mission with 5. Lose 1 when the first Horror of a scene shows up, and each time an ally drops to 0 HP. Once per mission, the GM can take 1 from everyone. A short rest gives 1 back. At 0 you flee, but the last hero never does, and a friend can bring you back.
+- In the simulator, heroes finish 85% to 98% of the missions with three fights when the GM uses that scare, and 93% to 99% without Sanity.
+- The bosses are Jack the Ripper (an empty coat that rips holes in the night), Dr. Jekyll and Mr. Hyde, the Witch in the Walls and the Great One, which goes back to sleep at 0 HP.
+- A new First Mission, The House That Hums.
+- For apps: `data/settings/nightmare.json` has the names and texts, with the same ids. New there: `sanity`, and `horror` on 19 enemies. The other data files did not change.
+
 ## v1.8.2 · 26 December 2026
 
 **Burst says how to roll** (item 172), and two unused tags are gone (item 173). Both changes are on the How To Play page.
