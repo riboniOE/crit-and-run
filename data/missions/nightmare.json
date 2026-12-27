@@ -1,0 +1,175 @@
+{
+  "id": "firstMission",
+  "setting": "nightmare",
+  "name": "The house that hums",
+  "tagline": "Find The Key, Cross The House, Don't Wake The Great One",
+  "gmOnly": true,
+  "heroLevel": 1,
+  "heroes": {"min": 3, "max": 5},
+  "text": "GM ONLY · Level 1 · 3–5 heroes · three short scenes, one for each mode. Give every player a Starter Hero, keep How To Play on the table, and read the blue boxes aloud.",
+  "readAloud": "London, nine o'clock, fog like soup. Number 13, Marrow Street, has been empty for years. Tonight, like every night this week, it hums a lullaby. And the whole street gets out of bed and walks toward the Thames. The constable offers each of you 50 pounds. ‘I would go myself,’ he says, already halfway down the road.",
+  "truth": {"text": "What's really going on: the Great One, older than the city, sleeps under number 13. A small cult sings to keep it asleep. They are right to do it. But they sing so badly that the lullaby pulls everybody else out of bed. Nobody dares to tell the Maestro."},
+  "path": [
+    {"id": "marrowStreet", "name": "Marrow Street", "text": "scene 1"},
+    {"id": "hall", "name": "Hall", "text": "the dark: round 1", "round": 1},
+    {"id": "movingRooms", "name": "Moving rooms", "text": "the dark: round 2", "round": 2},
+    {"id": "cellarStairs", "name": "Cellar stairs", "text": "round 3, then down you go!", "round": 3}
+  ],
+  "counter": {
+    "id": "counter",
+    "name": "Candles",
+    "start": 5,
+    "text": "Every failed roll costs one.",
+    "die": "1d4",
+    "losses": [
+      {"roll": 1, "text": "the wind, indoors"},
+      {"roll": 2, "text": "a portrait sneezes"},
+      {"roll": 3, "text": "you lit the wrong end"},
+      {"roll": 4, "text": "a small cold hand says “thank you”"}
+    ]
+  },
+  "scenes": {
+    "rolePlay": {
+      "name": "The neighbor",
+      "mode": "rolePlay",
+      "readAloud": "Everybody in Marrow Street is asleep and walking, in nightshirts, toward the river. One very small, very angry old lady looks out. ‘WHAT?’ She takes out one earplug. ‘What?’",
+      "options": [
+        {"text": "Be kind or fix her clock: Social + Persuasion vs 10, Advantage with a tool kit (Edith carries one)", "attribute": "social", "skills": ["persuasion"], "difficulty": 10, "advantageWith": "a tool kit"},
+        {"text": "Find the spare key: Mind + Awareness vs 10", "attribute": "mind", "skills": ["awareness"], "difficulty": 10},
+        {"text": "Borrow it unseen: Reflex + Stealth or Sleight of Hand vs 15", "attribute": "reflex", "skills": ["stealth", "sleightOfHand"], "difficulty": 15},
+        {"text": "Any other fun plan: vs 10. A good time for a Hero Moment.", "difficulty": 10}
+      ],
+      "success": {"text": "Success: she lends them earplugs. Once today, they give Advantage on a roll."},
+      "fail": {"text": "Fail: she slams the door. The cellar hears it."},
+      "notes": ["Mrs. Pennywhistle lives next door and sleeps with earplugs. She has the key to number 13. How do the heroes get it?", "Agree on one plan. One hero rolls, once. They always get the key."]
+    },
+    "dungeonCrawling": {
+      "name": "The house",
+      "mode": "dungeonCrawling",
+      "readAloud": "The front door closes behind you, politely. The hall has five doors. You blink. Six. Under the floor, slow and very big, something goes: thump. Thump.",
+      "startText": "in the hall",
+      "ap": 5,
+      "rounds": 3,
+      "goal": {
+        "text": "To find the cellar: as many successes as heroes, over all rounds, from anyone in the moving rooms, one zone up. 2 AP, any skill that fits, vs 10: follow the heartbeat (Awareness), hold a door in place (Force), ask a portrait (Persuasion), read the wallpaper (Knowledge). Then everyone is there. Still lost after round 3? You fall in.",
+        "successes": "heroes",
+        "from": "anyone in the moving rooms, one zone up",
+        "ap": 2,
+        "difficulty": 10,
+        "ways": [
+          {"text": "follow the heartbeat", "skill": "awareness"},
+          {"text": "hold a door in place", "skill": "force"},
+          {"text": "ask a portrait", "skill": "persuasion"},
+          {"text": "read the wallpaper", "skill": "knowledge"}
+        ]
+      },
+      "example": {"text": "Example turn: Edith changes zones (2 AP) and reads the wallpaper (2 AP). 3 + 2 = 5 vs 10: a fail. The portrait sneezes."},
+      "notes": ["The heartbeat is this mission's scare: every hero loses 1 Sanity. They start in the hall. Each round they get 5 AP and act in any order. When a round ends, the dark moves up one zone."]
+    },
+    "combat": {
+      "name": "The cellar",
+      "mode": "combat",
+      "readAloud": "A cellar as big as a church. Hooded singers stand around a pool of black water. They are terrible. The Maestro turns, still waving the stick. ‘Please! Not now! We are the only thing keeping it ASLEEP!’ In the water, something huge rolls over.",
+      "zones": [
+        {"id": "stairs", "name": "Stairs", "text": "heroes (cover)", "cover": true},
+        {"id": "blackWater", "name": "Black water", "text": "cult, brute, fishlings"},
+        {"id": "organ", "name": "Organ", "text": "lookout"}
+      ],
+      "heroesStart": "stairs",
+      "fighters": [
+        {"id": "leader", "name": "Maestro", "numbersOf": "orcWarrior", "zone": "blackWater", "hp": 20, "defense": 11, "attack": 4, "damage": "1d6", "ap": 5, "weapon": "Music stand", "attackAp": 3, "range": "adjacent", "aimMax": 1, "text": "Below half HP: +1d4 damage"},
+        {"id": "brute", "name": "Fish brute", "numbersOf": "orcWarrior", "zone": "blackWater", "hp": 20, "defense": 11, "attack": 4, "damage": "1d6", "ap": 5, "weapon": "Anchor", "attackAp": 3, "range": "adjacent", "aimMax": 1, "text": "Below half HP: +1d4 damage", "horror": true},
+        {"id": "shooter", "name": "Lookout", "numbersOf": "archer", "zone": "organ", "hp": 20, "defense": 11, "attack": 4, "damage": "1d6", "ap": 5, "weapon": "Rifle", "attackAp": 3, "range": "medium", "aimMax": 2, "text": "1/combat: Aim for free"},
+        {"id": "minion", "name": "Fishling", "numbersOf": "goblin", "zone": "blackWater", "hp": 6, "defense": 10, "attack": 2, "damage": "1d4", "ap": 3, "weapon": "Teeth", "attackAp": 2, "range": "adjacent", "aimMax": 1, "text": "Moves without causing reactions (or Reach)", "horror": true}
+      ],
+      "groups": [
+        {"heroes": 3, "difficulty": "easy", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "shooter", "count": 1}], "text": "Maestro, Lookout"},
+        {"heroes": 3, "difficulty": "normal", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "brute", "count": 1}, {"fighter": "shooter", "count": 1}], "text": "Maestro, Brute, Lookout"},
+        {"heroes": 4, "difficulty": "easy", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 2}], "text": "Maestro, Lookout, 2 Fishlings"},
+        {"heroes": 4, "difficulty": "normal", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "brute", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 3}], "text": "Maestro, Brute, Lookout, 3 Fishlings"},
+        {"heroes": 5, "difficulty": "easy", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 4}], "text": "Maestro, Lookout, 4 Fishlings"},
+        {"heroes": 5, "difficulty": "normal", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "brute", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 6}], "text": "Maestro, Brute, Lookout, 6 Fishlings"}
+      ],
+      "surprise": {
+        "text": "Surprise: if no door was slammed, everyone rolls Reflex + Stealth vs 10. If half succeed, the cult skips its first turn.",
+        "onlyAfter": "success",
+        "attribute": "reflex",
+        "skills": ["stealth"],
+        "difficulty": 10,
+        "needs": "half"
+      },
+      "horrors": {"text": "the brute and the fishlings."},
+      "throw": {
+        "text": "Candles are a weapon: throw one (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.",
+        "ap": 2,
+        "range": "short",
+        "attribute": "reflex",
+        "skills": ["rangedAttack"],
+        "difficulty": 10,
+        "damage": "1d4",
+        "orCondition": "prone",
+        "costsCounter": 1
+      },
+      "tactics": {"text": "How they fight: all attack the closest hero (roll if there are several), but the Maestro prefers whoever hurt them last, each fishling takes a different hero, and the lookout shoots one that nobody is fighting. Spare AP pays for Aim: +1 crit range each."},
+      "peacefulEnd": {
+        "text": "They want quiet, not a fight. Fishlings on their own give up. The last enemy gives up at half HP. Light a candle and sing the lullaby in tune (4 AP), Social + Performance vs 10: the cult weeps, the fight is over. Both plans cost a candle.",
+        "ap": 4,
+        "attribute": "social",
+        "skills": ["performance"],
+        "difficulty": 10,
+        "costsCounter": 1
+      },
+      "notes": ["Fight won? The singing stops, and one enormous eye opens. Everybody at the table hums the lullaby together, now. No roll. It closes."]
+    }
+  },
+  "resultsTitle": "Count The Candles",
+  "results": [
+    {"min": 5, "max": 5, "name": "5 candles", "text": "Mrs. Pennywhistle is impressed. Each hero gets a Warm Milk.", "givesEachHero": "minorPotion"},
+    {"min": 3, "max": 4, "name": "3 or 4", "text": "Enough light to walk home like heroes."},
+    {"min": 1, "max": 2, "name": "1 or 2", "text": "You walk home very close together."},
+    {"min": 0, "max": 0, "name": "0, or thrown in", "text": "You walk home in the dark. Social + Performance vs 10: nobody saw you scared."}
+  ],
+  "reward": {"coins": 50, "text": "£50 for each hero if the street wakes up dry.", "favor": "If the choir learned the tune, they owe you a favor. Not a song, please."},
+  "veterans": {
+    "text": "With Veteran Heroes: roll vs 15 instead of 10, and use the enemy HP for their level. The Maestro fights like a Werewolf (Bestiary), with two Fish brutes and the Lookout nearby: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.",
+    "difficulty": 15,
+    "leaderNumbersOf": "minotaur",
+    "enemies": [
+      {"fighter": "leader", "count": 1},
+      {"fighter": "brute", "count": 2},
+      {"fighter": "shooter", "count": 1}
+    ]
+  },
+  "playtest": {
+    "text": "Read the round below together, play First Mission with the Starter Heroes, and fill in the sheet as you go. A rule that slows you down is exactly what this page is for.",
+    "example": {
+      "name": "Three Starter Heroes vs A Fish Brute And A Cult Lookout · Easy",
+      "text": "Initiative is 1d20 + Mind, highest first: Ivy rolls 15 + 2 = 17. The brute is a Horror, so each hero loses 1 Sanity. Nora's Nobody Gets Left gives allies in her zone +1 Defense.",
+      "zones": [
+        {"id": "stairs", "name": "Stairs", "text": "Nora, Felix, Ivy"},
+        {"id": "cellar", "name": "Cellar", "text": "Brute · Short"},
+        {"id": "organ", "name": "Organ", "text": "Lookout · Medium"}
+      ],
+      "turns": [
+        {"who": "Ivy", "initiative": 17, "apSpent": 5, "text": "Aims twice (2 AP) and reads Words That Burn at the lookout (3 AP, Medium range). She rolls 18: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = 9. The lookout has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, right arm, so Disadvantage with its rifle next turn."},
+        {"who": "Felix", "initiative": 14, "apSpent": 4, "text": "Throws two knives at the brute (2 AP each, Short range). 9 + 4 = 13 vs Defense 11: hit, 1d4 + 2 = 5. Then 12 + 4 = 16: hit again, but a Light weapon adds the +2 only once a turn: 1d4 = 3. The brute has 12 HP left. Felix keeps 1 AP."},
+        {"who": "Brute", "initiative": 11, "apSpent": 5, "text": "Changes zones to the stairs (2 AP) and swings at Felix (3 AP). 12 + 4 = 16 vs 14 (Defense 13, +1 from Nobody Gets Left): a hit. Felix spends the saved AP to Dodge: 15 + 2 = 17, and 17 ≥ 16 cancels it. The anchor hits a grandfather clock."},
+        {"who": "Lookout", "initiative": 8, "apSpent": 3, "text": "Uses its 2 free Aim and shoots Nora (3 AP). The hurt arm means Disadvantage: it rolls 19 and 14 and keeps the 14, so no crit. 14 + 4 = 18 vs 11: hit. 1d6 = 5, minus 2 for the padded vest: 3 damage, 19 HP left. She can't Dodge before her first turn."},
+        {"who": "Nora", "initiative": 5, "apSpent": 5, "text": "Aims twice (2 AP) and swings her saber at the brute, now in her zone (3 AP). 9 + 4 = 13 vs 11: hit, 1d6 + 3 = 7. The brute has 5 HP left. Everyone went, so round 1 is over. Round 2 starts with Ivy; a fight like this lasts about 4 rounds."}
+      ]
+    },
+    "sheet": [
+      {"name": "Minutes until the first hero acts", "expected": "10 or less"},
+      {"name": "Minutes for scenes 1, 2 and 3", "expected": "2–3 hours at most"},
+      {"name": "Candles left", "expected": "3 to 5"},
+      {"name": "Rounds in the fight", "expected": "4 Easy · 5 Normal"},
+      {"name": "Heroes at 0 HP · heroes who fled", "expected": "0, sometimes 1 · 0"},
+      {"name": "Healing items and First Aid used", "expected": "0 to 3"},
+      {"name": "Longest wait for a turn"},
+      {"name": "Rules you had to look up"},
+      {"name": "A rule that stopped play", "expected": "none"}
+    ],
+    "questions": ["What felt harder than it should?", "Which ability or item did you forget?", "What made the table laugh?", "What would you change first?"],
+    "notes": ["10 minutes to learn and 2–3 hours to play are the game's promise; the other numbers come from a computer test with the Starter Heroes."]
+  }
+}

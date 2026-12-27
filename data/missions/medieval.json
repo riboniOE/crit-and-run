@@ -1,0 +1,176 @@
+{
+  "id": "firstMission",
+  "setting": "medieval",
+  "name": "The runaway wedding cake",
+  "tagline": "Save The Cake, Stop The Thieves, Or Make It Look Like Part Of The Show",
+  "gmOnly": true,
+  "heroLevel": 1,
+  "heroes": {"min": 3, "max": 5},
+  "text": "GM ONLY · Level 1 · 3–5 heroes · three short scenes, one for each mode. Give every player a Starter Hero, keep How To Play on the table, and read the blue boxes aloud.",
+  "readAloud": "It's the wedding of the year. The cake is five tiers tall and sits on a cart outside the bakery, at the top of the hill. The baker grabs you by the sleeve: get it down to the square in one piece, and there's 50 Gold for each of you.",
+  "truth": {"text": "What's really going on: Grosh the orc is getting married too, and no baker would take his order. While the town stares at a runaway cake, he and his friends will grab the wedding gifts."},
+  "path": [
+    {"id": "bakery", "name": "Bakery", "text": "scene 1"},
+    {"id": "hillRoad", "name": "Hill road", "text": "cart: round 1", "round": 1},
+    {"id": "market", "name": "Market", "text": "cart: round 2", "round": 2},
+    {"id": "square", "name": "Square", "text": "cart: round 3, then crash!", "round": 3}
+  ],
+  "counter": {
+    "id": "counter",
+    "name": "Cake tiers",
+    "start": 5,
+    "text": "Every failed roll costs one.",
+    "die": "1d4",
+    "losses": [
+      {"roll": 1, "text": "it lands on the mayor"},
+      {"roll": 2, "text": "a dog has never been happier"},
+      {"roll": 3, "text": "the brake lever comes off"},
+      {"roll": 4, "text": "the Baroness attacks a wheel"}
+    ]
+  },
+  "scenes": {
+    "rolePlay": {
+      "name": "The bakery",
+      "mode": "rolePlay",
+      "readAloud": "The gate to the hill road is locked. The key hangs around the neck of a goose. The goose has already decided she doesn't like you.",
+      "options": [
+        {"text": "Flatter her or offer a snack: Social + Persuasion vs 10, Advantage with a ration (Brunna and Tomas carry one)", "attribute": "social", "skills": ["persuasion"], "difficulty": 10, "advantageWith": "a ration"},
+        {"text": "Calm her down: Mind + Survival vs 10", "attribute": "mind", "skills": ["survival"], "difficulty": 10},
+        {"text": "Sneak up or snatch it: Reflex + Stealth or Sleight of Hand vs 15", "attribute": "reflex", "skills": ["stealth", "sleightOfHand"], "difficulty": 15},
+        {"text": "Any other fun plan: vs 10. A good time for a Hero Moment.", "difficulty": 10}
+      ],
+      "success": {"text": "Success: the Baroness likes them. Once today, she gives a hero Advantage on a roll: a bite, a honk, a well-timed wing."},
+      "fail": {"text": "Fail: they get the key anyway, but she follows them, honking."},
+      "notes": ["The Baroness is the baker's goose: proud, loud and not for sale. How do the heroes get the key?", "Agree on one plan. One hero rolls, once."]
+    },
+    "dungeonCrawling": {
+      "name": "The hill",
+      "mode": "dungeonCrawling",
+      "readAloud": "The gate swings open. Snip! A goblin has cut the brake rope. The cart creaks, leans forward, and leaves without you.",
+      "startText": "one zone behind the cart",
+      "ap": 5,
+      "rounds": 3,
+      "goal": {
+        "text": "To stop it: as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Riding / Driving / Piloting), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.",
+        "successes": "heroes",
+        "from": "anyone in the cart's zone",
+        "ap": 2,
+        "difficulty": 10,
+        "ways": [
+          {"text": "brake lever", "skill": "technology"},
+          {"text": "hold it back", "skill": "force"},
+          {"text": "steer", "skill": "drivingPiloting"},
+          {"text": "clear the road", "skill": "leadership"},
+          {"text": "spot the loose wheel", "skill": "awareness"},
+          {"text": "jump aboard", "skill": "acrobatics"}
+        ]
+      },
+      "example": {"text": "Example turn: Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 3 + 4 = 7 vs 10: a fail. The mayor is wearing a tier."},
+      "notes": ["The heroes start one zone behind the cart. Each round they get 5 AP and act in any order. At the end of each round, the cart rolls one zone."]
+    },
+    "combat": {
+      "name": "The square",
+      "mode": "combat",
+      "readAloud": "Every guest is staring at the cake. Nobody is looking at the gift table, where the waiters are filling sacks. The biggest waiter is an orc. He keeps looking at the cake, not at the gifts.",
+      "zones": [
+        {"id": "fountain", "name": "Fountain", "text": "heroes, cart (cover)", "cover": true},
+        {"id": "giftTable", "name": "Gift table", "text": "Grosh, Orc, goblins"},
+        {"id": "balcony", "name": "Balcony", "text": "archer"}
+      ],
+      "heroesStart": "fountain",
+      "fighters": [
+        {"id": "leader", "name": "Grosh", "numbersOf": "orcWarrior", "zone": "giftTable", "hp": 20, "defense": 11, "attack": 4, "damage": "1d6", "ap": 5, "weapon": "Greataxe", "attackAp": 3, "range": "adjacent", "aimMax": 1, "text": "Below half HP: +1d4 damage"},
+        {"id": "brute", "name": "Orc", "numbersOf": "orcWarrior", "zone": "giftTable", "hp": 20, "defense": 11, "attack": 4, "damage": "1d6", "ap": 5, "weapon": "Greataxe", "attackAp": 3, "range": "adjacent", "aimMax": 1, "text": "Below half HP: +1d4 damage"},
+        {"id": "shooter", "name": "Archer", "numbersOf": "archer", "zone": "balcony", "hp": 20, "defense": 11, "attack": 4, "damage": "1d6", "ap": 5, "weapon": "Bow", "attackAp": 3, "range": "medium", "aimMax": 2, "text": "1/combat: Aim for free"},
+        {"id": "minion", "name": "Goblin", "numbersOf": "goblin", "zone": "giftTable", "hp": 6, "defense": 10, "attack": 2, "damage": "1d4", "ap": 3, "weapon": "Dagger", "attackAp": 2, "range": "adjacent", "aimMax": 1, "text": "Moves without causing reactions (or Reach)"}
+      ],
+      "groups": [
+        {"heroes": 3, "difficulty": "easy", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "shooter", "count": 1}], "text": "Grosh, Archer"},
+        {"heroes": 3, "difficulty": "normal", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "brute", "count": 1}, {"fighter": "shooter", "count": 1}], "text": "Grosh, Orc, Archer"},
+        {"heroes": 4, "difficulty": "easy", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 2}], "text": "Grosh, Archer, 2 Goblins"},
+        {"heroes": 4, "difficulty": "normal", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "brute", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 3}], "text": "Grosh, Orc, Archer, 3 Goblins"},
+        {"heroes": 5, "difficulty": "easy", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 4}], "text": "Grosh, Archer, 4 Goblins"},
+        {"heroes": 5, "difficulty": "normal", "enemies": [{"fighter": "leader", "count": 1}, {"fighter": "brute", "count": 1}, {"fighter": "shooter", "count": 1}, {"fighter": "minion", "count": 6}], "text": "Grosh, Orc, Archer, 6 Goblins"}
+      ],
+      "surprise": {
+        "text": "Surprise: if the Baroness isn't honking, the party can sneak up. Everyone rolls Reflex + Stealth vs 10; if at least half succeed, the thieves skip their first turn.",
+        "onlyAfter": "success",
+        "attribute": "reflex",
+        "skills": ["stealth"],
+        "difficulty": 10,
+        "needs": "half"
+      },
+      "throw": {
+        "text": "Cake is a weapon: throw a tier (2 AP, Short range), Reflex + Ranged Attack vs 10: 1d4 damage or Prone.",
+        "ap": 2,
+        "range": "short",
+        "attribute": "reflex",
+        "skills": ["rangedAttack"],
+        "difficulty": 10,
+        "damage": "1d4",
+        "orCondition": "prone",
+        "costsCounter": 1
+      },
+      "tactics": {"text": "How they fight: all attack the closest hero (roll if there are several), but Grosh prefers whoever hurt him last, each goblin takes a different hero, and the archer shoots one that no thief is fighting. Spare AP pays for Aim: +1 crit range each."},
+      "peacefulEnd": {
+        "text": "They want gifts, not blood. Goblins on their own give up. The last thief gives up at half HP. If asked why, even at 0 HP, Grosh tells them. Bring him a tier (2 AP to grab it, 2 to offer it), Social + Persuasion vs 10: the fight is over. Both uses cost that tier.",
+        "ap": 4,
+        "attribute": "social",
+        "skills": ["persuasion"],
+        "difficulty": 10,
+        "costsCounter": 1
+      },
+      "notes": []
+    }
+  },
+  "resultsTitle": "Count The Tiers",
+  "results": [
+    {"min": 5, "max": 5, "name": "5 tiers", "text": "A standing ovation. Each hero gets a slice to keep: it works like a Minor Potion.", "givesEachHero": "minorPotion"},
+    {"min": 3, "max": 4, "name": "3 or 4", "text": "“Rustic,” says the bride, and means it."},
+    {"min": 1, "max": 2, "name": "1 or 2", "text": "The baker cries. The guests ask for seconds."},
+    {"min": 0, "max": 0, "name": "0, or a crash", "text": "What do the heroes serve for dessert? Social + Performance vs 10 convinces everyone it was all part of the show."}
+  ],
+  "reward": {"coins": 50, "text": "50 G for each hero if the cake or the gifts made it.", "favor": "If Grosh took the deal, he owes the heroes a favor."},
+  "veterans": {
+    "text": "With Veteran Heroes: roll vs 15 instead of 10, and use the enemy HP for their level. Grosh is a Minotaur (Bestiary), with two Orcs and the Archer at his side: about 9 rounds for the three level 3 heroes, 14 for the two level 5 heroes.",
+    "difficulty": 15,
+    "leaderNumbersOf": "minotaur",
+    "enemies": [
+      {"fighter": "leader", "count": 1},
+      {"fighter": "brute", "count": 2},
+      {"fighter": "shooter", "count": 1}
+    ]
+  },
+  "playtest": {
+    "text": "Read the round below together, play First Mission with the Starter Heroes, and fill in the sheet as you go. A rule that slows you down is exactly what this page is for.",
+    "example": {
+      "name": "Three Starter Heroes vs An Orc Warrior And An Archer · Easy",
+      "text": "Initiative is 1d20 + Mind, highest first: Mira rolls 15 + 2 = 17. Brunna's Shield Wall gives allies in her zone +1 Defense.",
+      "zones": [
+        {"id": "road", "name": "Road", "text": "Brunna, Nix, Mira"},
+        {"id": "bridge", "name": "Bridge", "text": "Orc · Short"},
+        {"id": "farBank", "name": "Far bank", "text": "Archer · Medium"}
+      ],
+      "turns": [
+        {"who": "Mira", "initiative": 17, "apSpent": 5, "text": "Aims twice (2 AP) and casts Fire Bolt at the archer (3 AP, Medium range). She rolls 18: with 2 Aim, 18–20 is a crit, an automatic hit. Damage 2d6 + 3: 4 + 2 + 3 = 9. The archer has 11 HP left. An aimed crit also rolls 1d6 on Body parts: 2, right arm, so Disadvantage with its bow next turn."},
+        {"who": "Nix", "initiative": 14, "apSpent": 4, "text": "Throws two knives at the orc (2 AP each, Short range). 9 + 4 = 13 vs Defense 11: hit, 1d4 + 2 = 5. Then 12 + 4 = 16: hit again, but a Light weapon adds the +2 only once a turn: 1d4 = 3. The orc has 12 HP left. Nix keeps 1 AP."},
+        {"who": "Orc", "initiative": 11, "apSpent": 5, "text": "Changes zones to the road (2 AP) and swings at Nix (3 AP). 12 + 4 = 16 vs 14 (Defense 13, +1 from Shield Wall): a hit. Nix spends the saved AP to Dodge: 15 + 2 = 17, and 17 ≥ 16 cancels it. The axe hits a road sign."},
+        {"who": "Archer", "initiative": 8, "apSpent": 3, "text": "Uses its 2 free Aim and shoots Brunna (3 AP). The hurt arm means Disadvantage: it rolls 19 and 14 and keeps the 14, so no crit. 14 + 4 = 18 vs 11: hit. 1d6 = 5, minus 2 for chain mail: 3 damage, 19 HP left. She can't Dodge before her first turn."},
+        {"who": "Brunna", "initiative": 5, "apSpent": 5, "text": "Aims twice (2 AP) and swings her sword at the orc, now in her zone (3 AP). 9 + 4 = 13 vs 11: hit, 1d6 + 3 = 7. The orc has 5 HP left. Everyone went, so round 1 is over. Round 2 starts with Mira; a fight like this lasts about 4 rounds."}
+      ]
+    },
+    "sheet": [
+      {"name": "Minutes until the first hero acts", "expected": "10 or less"},
+      {"name": "Minutes for scenes 1, 2 and 3", "expected": "2–3 hours at most"},
+      {"name": "Cake tiers left", "expected": "3 to 5"},
+      {"name": "Rounds in the fight", "expected": "4 Easy · 5 Normal"},
+      {"name": "Heroes who dropped to 0 HP", "expected": "0, sometimes 1"},
+      {"name": "Potions and First Aid used", "expected": "0 to 3"},
+      {"name": "Longest wait for a turn"},
+      {"name": "Rules you had to look up"},
+      {"name": "A rule that stopped play", "expected": "none"}
+    ],
+    "questions": ["What felt harder than it should?", "Which ability or item did you forget?", "What made the table laugh?", "What would you change first?"],
+    "notes": ["10 minutes to learn and 2–3 hours to play are the game's promise; the other numbers come from a computer test with the Starter Heroes."]
+  }
+}

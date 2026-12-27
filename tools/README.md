@@ -7,6 +7,8 @@ You only need this folder to change the game. Players and GMs can ignore it.
 | `build_pdf.py` | Makes the PDFs and the preview pictures from the pages in `design`. It stops if a page no longer fits on A4 or if text is cut off in a box. |
 | `rules_text.py` | Updates the text copy in `rules` from the pages in `design`. |
 | `check_data.py` | Checks that the files in `data` say the same as the pages, and calculates the ten ready-made heroes from them. |
+| `missions.py` | Writes the files in `data/missions` from the First Mission and First Playtest pages of every setting. It stops if a page has something it doesn't know. |
+| `release.py` | Publishes a version on GitHub: the tag, and a release with a zip of `data` and `rules` for apps. |
 | `cyberpunk.py` | Writes the seven Cyberpunk pages and `data/settings/cyberpunk.json` from the Medieval pages and data. It overwrites changes made by hand in them, and stops if a Medieval text it replaces has changed. |
 | `wildwest.py` | The same for the seven Wild West pages and `data/settings/wild-west.json`. |
 | `pirates.py` | The same for the seven Buccaneering pages and `data/settings/buccaneering.json`. |
@@ -24,16 +26,18 @@ You only need this folder to change the game. Players and GMs can ignore it.
 
 1. Copy the changed pages from Claude Design to `design`.
 2. If a Medieval page changed, run the script of every other setting (`cyberpunk.py`, `wildwest.py`, `pirates.py`, `outerspace.py`, `folclore.py` and `nightmare.py`), and copy their pages back to Claude Design. If you changed one of those pages by hand, make the same change in its script first.
-3. Run `python3 tools/build_pdf.py` and `python3 tools/rules_text.py`.
-4. Add the version to `CHANGELOG.md`, and update the number in `README.md` and `data/system.json`. The videos show no version number. They only need a new version when a rule they show changes.
+3. Run `python3 tools/build_pdf.py`, `python3 tools/rules_text.py` and `python3 tools/missions.py`.
+4. Add the version to `CHANGELOG.md` (if it has a part called "Next version", give it the number), and update the number in `README.md` and `data/system.json`. The videos show no version number. They only need a new version when a rule they show changes.
 5. Run `python3 tools/check_data.py`. It lists every entry in `data` that no longer matches the pages. Fix them until it says OK.
 6. Commit with the number at the start of the title, like `v1.5.2: Healing Wave reaches Adjacent allies`.
-7. Add the tag:
+7. When the version is on `main` on GitHub, publish it:
 
 ```
-git tag v1.5.2
-git push origin v1.5.2
+git pull
+python3 tools/release.py
 ```
+
+It checks the data, adds the tag if you didn't, and makes the release. Its text comes from `CHANGELOG.md`. To try it first, add `--dry-run`.
 
 ## Mark setting content
 

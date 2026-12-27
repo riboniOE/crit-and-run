@@ -12,6 +12,7 @@ The rules, the hero sheet, the items and the enemies as JSON files, for apps suc
 | `enemies.json` | Tiers, bestiary, Threat, encounters, boss traits and twists |
 | `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
 | `settings` | One file for each other setting, with its names and texts: `cyberpunk.json`, `wild-west.json`, `buccaneering.json`, `outer-space.json`, `folclore.json` and `nightmare.json` |
+| `missions` | The First Mission and First Playtest of each setting, one file each, such as `medieval.json` and `cyberpunk.json` |
 | `example.mjs` | Calculates those ten heroes in JavaScript |
 | `claude-code` | A Claude Code skill that brings new versions into your app |
 
@@ -52,6 +53,22 @@ Some settings have something special:
 - **Nightmare:** every hero has Sanity. The rule and its numbers are in `sanity`, at the end of `nightmare.json`, which no other setting has. The enemies with `horror: true` are the Horrors in that rule. If your app doesn't know Sanity, show the `text` and give each hero a counter from 5 to 0.
 - **Wild West, Folclore and Nightmare:** write the sign before the number, like $15, R$15 and £15.
 
+## Missions
+
+`missions` in `system.json` lists one full file for each setting, Medieval too. You don't copy it over another file. The files are for the GM only (`gmOnly`): never send them to the players.
+
+- **`path`** has the places of the mission in order. `round` is the round when the danger gets there.
+- **`counter`** is what the heroes can lose, like cake tiers. It starts at `start`, a failed roll in scene 2 costs one, and `results` says how each number ends.
+- **`scenes`** has one scene for each mode: `rolePlay`, `dungeonCrawling` and `combat`. `skills` are ids from `sheet.json`. More than one means the hero chooses.
+- **`goal`** in scene 2 needs as many successes as there are heroes, before `rounds` ends.
+- **`fighters`** have the numbers printed on the page. `numbersOf` is the enemy in `enemies.json` with the same numbers. It isn't always the same creature, so show the fighter's own name and weapon.
+- **`groups`** says how many of each fighter to use, for 3, 4 or 5 heroes and an `easy` or `normal` fight.
+- **`surprise`** is possible only after a `success` in scene 1. **`throw`** and **`peacefulEnd`** each cost one from the counter (`costsCounter`).
+- **`notes`** are the other sentences of the scene. Show them to the GM.
+- **`playtest`** has the example round and the questions of the First Playtest page.
+
+`tools/missions.py` writes these files from the pages.
+
 ## The hero sheet
 
 Draw the sheet from the list of fields in `sheet.json`. Then a new field appears in your app by itself.
@@ -62,7 +79,7 @@ Draw the sheet from the list of fields in `sheet.json`. Then a new field appears
 
 ## Set up in an app
 
-1. Copy the folders `data` and `rules` to `systems/crit-and-run` in the app.
+1. Download the [newest release](https://github.com/riboniOE/crit-and-run/releases/latest/download/crit-and-run-data.zip), and copy its folders `data` and `rules` to `systems/crit-and-run` in the app. If there is no release yet, copy them from this repo.
 2. Copy `data/claude-code/update-crit-and-run` to `.claude/skills/update-crit-and-run` in the app.
 3. Add this to the app's `CLAUDE.md`:
 
@@ -82,6 +99,6 @@ Give each game system its own folder and its own `system.json`, and the tabletop
 
 ## Get a new version
 
-Run `/update-crit-and-run` in Claude Code, inside the app's project. It gets the newest version from GitHub, lists what changed, updates the code that needs it and runs the tests.
+Run `/update-crit-and-run` in Claude Code, inside the app's project. It gets the newest release from GitHub, lists what changed, updates the code that needs it and runs the tests.
 
 The number `format` in `system.json` only goes up when the layout of these files changes.

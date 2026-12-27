@@ -2,6 +2,13 @@
 
 Item numbers point to the project's backlog.
 
+## Next version
+
+**Missions as data, and releases for apps.** No rule and no page changed.
+
+- For apps: `data/missions` has the First Mission and First Playtest of each setting, with the scenes, zones, rolls, fighters and results. `missions` in `data/system.json` lists the files. The other data files did not change, so `format` is still 1.
+- For apps: from now on, each version has a release on GitHub with a zip of `data` and `rules`. `/update-crit-and-run` downloads it.
+
 ## v1.10.0 · 27 December 2026
 
 **No more gaps in the rules** (items 175–189). A review found 15 rules that were missing an explanation, or that nothing in any setting used. All seven settings changed.
