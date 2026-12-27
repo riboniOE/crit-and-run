@@ -32,8 +32,8 @@ The frontier's enemies. Numbers come from each tier's template column, Threat fr
 | **Bounty hunter** | Tough · 8 | Boot knife · Light | Starts Hidden. Its first hit each combat crits |
 | **Ironclad outlaw** | Elite · 8 | Saber · Medium | Boilerplate suit: Armor −3. Counter Punch as a reaction |
 | **Ghost town** |  |  |  |
-| **Skeleton cowpoke** | Minion · 1 | Rusty saber · Medium | Ignores Poisoned and Stunned |
-| **Buried miner** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
+| **Skeleton cowpoke** | Minion · 1 | Rusty saber · Medium | Mindless. Ignores Poisoned and Stunned |
+| **Buried miner** | Weak · 2 | Fists · Light | Mindless. 1/combat at 0 HP: up at 1 HP, unless fire or a crit did it |
 | **Dust ghoul** | Standard · 3 | Claws · Light | Hit: the target gets −1 AP next turn |
 | **Saloon ghost** | Standard · 3 | Touch · Light | Normal weapons deal half damage; magic and lucky ones deal full. A Lucky horseshoe makes a weapon lucky for the scene (2 AP). Ending its haunting banishes it. Moves through walls |
 | **Phantom rider** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
@@ -41,7 +41,7 @@ The frontier's enemies. Numbers come from each tier's template column, Threat fr
 | **Jackalope** | Minion · 1 | Antlers · Light | Moves without causing reactions (or Reach) |
 | **Jackalope elder** | Weak · 2 | Antlers · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Wild prospector** | Standard · 3 | Sledgehammer · Heavy | Below half HP: +1d4 damage |
-| **Singing buzzard** | Standard · 3 | Talons · Light | Flies. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
+| **Singing buzzard** | Standard · 3 | Talons · Light | Flies over difficult terrain. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Giant lumberjack** | Tough · 5 | Tree trunk · Heavy | Its hits knock the target prone |
 | **Walking cactus** | Elite · 8 | Thorny arms · Heavy | Heals 2 HP each round unless it took fire damage |
 | **Steam bull** | Elite · 8 | Iron horns · Heavy | Charge: change zones and attack for 4 AP total |
@@ -66,9 +66,7 @@ The frontier's enemies. Numbers come from each tier's template column, Threat fr
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |
 
-### Loot · optional
-
-Roll once per defeated group.
+### Loot · optional · once per group
 
 **Minion, Weak:** 1d6 Halves
 
@@ -77,3 +75,5 @@ Roll once per defeated group.
 **Tough, Elite:** $2d6 + 1 Regular consumable
 
 **Boss:** $5d6, and a Special weapon on 1–2 on 1d6
+
+**Possessed locomotive:** High Noon, a Legendary Revolver: Reliable + Perfect Strike

@@ -30,8 +30,8 @@ What hides in the fog. Numbers come from each tier's template column, Threat fro
 | **Masked guest H** | Tough · 8 | Letter opener · Light | Not on the list. Starts Hidden. Its first hit each combat crits |
 | **Empty armor H** | Elite · 8 | Sword · Medium | Nobody inside: Armor −3. Fight Back as a reaction |
 | **The restless** |  |  |  |
-| **Porcelain doll H** | Minion · 1 | Big scissors · Medium | Ignores Poisoned and Stunned |
-| **Drowned sailor H** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
+| **Porcelain doll H** | Minion · 1 | Big scissors · Medium | Mindless. Ignores Poisoned and Stunned |
+| **Drowned sailor H** | Weak · 2 | Fists · Light | Mindless. 1/combat at 0 HP: up at 1 HP, unless fire or a crit did it |
 | **Mummy H** | Standard · 3 | Bandages · Light | Hit: the target gets −1 AP next turn |
 | **Weeping bride H** | Standard · 3 | Touch · Light | Normal weapons deal half damage; magic and silver deal full. A Silver charm readies a weapon for the scene (2 AP). Ending her haunting frees her. Moves through walls |
 | **Vampire H** | Elite · 8 | Bite · Medium | Half damage from normal weapons. Heals half the damage it deals |
@@ -39,7 +39,7 @@ What hides in the fog. Numbers come from each tier's template column, Threat fro
 | **Fishling H** | Minion · 1 | Teeth · Light | Moves without causing reactions (or Reach) |
 | **Fish priest H** | Weak · 2 | Hook · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Fish brute H** | Standard · 3 | Anchor · Heavy | Below half HP: +1d4 damage |
-| **Banshee H** | Standard · 3 | Nails · Light | Flies. 1/combat, scream: one hero is Stunned unless they beat 15 with Social + Insight |
+| **Banshee H** | Standard · 3 | Nails · Light | Flies over difficult terrain. 1/combat, scream: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Stitched giant H** | Tough · 5 | Fists · Heavy | Its hits knock the target prone |
 | **Crawling ooze H** | Elite · 8 | Splash · Heavy | Heals 2 HP each round unless it took fire damage |
 | **Werewolf H** | Elite · 8 | Claws · Heavy | Charge: change zones and attack for 4 AP total |
@@ -66,9 +66,7 @@ What hides in the fog. Numbers come from each tier's template column, Threat fro
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |
 
-### Loot · optional
-
-Roll once per defeated group.
+### Loot · optional · once per group
 
 **Minion, Weak:** 1d6 × 10 bob
 
@@ -77,3 +75,5 @@ Roll once per defeated group.
 **Tough, Elite:** £2d6 + 1 Regular consumable
 
 **Boss:** £5d6, and a Special weapon on 1–2 on 1d6
+
+**The Great One:** Lullaby, a Legendary Sword cane: Accurate + Mythic Critical

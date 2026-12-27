@@ -19,7 +19,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Lvl | Survivor · (frontline) | Cat Burglar · (stealth & precision) | Occultist · (magic) | Detective · (support) | Professor · (tech & utility) |
 |---|---|---|---|---|---|
 | **1** | ☐ **Nobody Gets Left.** Allies in your zone: +1 Defense | ☐ **Behind You.** Hidden or ally in target's zone: +1 damage | ☐ **Words That Burn.** 3 AP magic, Medium: 1d6 + 1 + Mind; Aim 2 | ☐ **Don't Split Up.** 2 AP, 1/turn: allies at Short range get +2 next roll | ☐ **I Read About This.** 1/scene: +2 Technology, Medicine or Crafting |
-| **2 +5 HP** | ☐ **Slam the Door.** 1/combat: +1d6 damage on a hit | ☐ **Silent Steps.** 1/combat: move without causing reactions | ☐ **Voices in Your Head.** Speak mind to mind with allies at Short range | ☐ **Wake Up.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
+| **2 +5 HP** | ☐ **Slam the Door.** 1/combat: +1d6 damage on a hit | ☐ **Silent Steps.** 1/combat: move without causing reactions | ☐ **Voices in Your Head.** Speak mind to mind with allies at Short range | ☐ **Wake Up.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Fight Back.** *reaction* A melee attack misses you: strike back | ☐ **Quick Fingers.** Object Interaction costs 1 AP | ☐ **Kind Spirit.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **Run for It.** 1 AP, Short range: an ally changes zones for free | ☐ **Strange Device.** 2 AP, 1/combat: create a small useful device |
 | **4 +5 HP** | ☐ **Through the Wall.** Change zones and attack for 4 AP total | ☐ **Just a Shadow.** *reaction* 1/combat: avoid one attack completely | ☐ **Salt Circle.** 2 AP, 1/combat: this fight, −2 damage per hit | ☐ **Only the Wind.** 2 AP, 1/combat: extra Don't Split Up with Advantage | ☐ **Silver Bullet.** Analyze a target: allies get +1 vs it for a round |
 | **5 +5 HP** | ☐ **Still Breathing.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **Lights Out.** 1/combat: turn a hit into a crit, then double it | ☐ **The Last Page.** 3 AP, 1/session: Words That Burn, all foes in range | ☐ **Move, Move.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **It Was a Trap.** 0 AP, 1/session: a plan gives a major advantage |
@@ -47,13 +47,12 @@ SANITY · Lose 1: the first Horror of a scene, or an ally drops. Short rest: +1.
 | Grappling | ☐ | ☐ | ☐ |
 | Melee Attack | ☐ | ☐ | ☐ |
 | Resistance | ☐ | ☐ | ☐ |
-| Riding | ☐ | ☐ | ☐ |
 
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
 | Dodge | ☐ | ☐ | ☐ |
-| Driving / Piloting | ☐ | ☐ | ☐ |
+| Riding / Driving / Piloting | ☐ | ☐ | ☐ |
 | Ranged Attack | ☐ | ☐ | ☐ |
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
@@ -98,9 +97,9 @@ SANITY · Lose 1: the first Horror of a scene, or an ally drops. Short rest: +1.
 - ☐ **Lamp Oil Bomb.** 3d6 + Burning ●●●
 - ☐ **Lucky Clover.** reroll a fail ●●●
 - ☐ **Nerve Tonic.** heal 2d6 ●●
-- ☐ **Rat Poison.** Poisons on hit ●●
+- ☐ **Rat Poison.** next hit poisons ●●
 - ☐ **Smelling Salts.** wake at 5 HP ●
-- ☐ **Spare Gears.** 2d6 to machines ●●
+- ☐ **Spare Gears.** fixes an object ●●
 - ☐ **Stolen Key.** +2 break-in ●
 - ☐ **Strong Tea.** +2 Mind ●●
 - ☐ **Warm Milk.** heal 1d6 ●

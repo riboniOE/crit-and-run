@@ -19,7 +19,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Lvl | Cowhand · (frontline) | Trickster · (stealth & precision) | Storyteller · (magic) | Dance Caller · (support) | Tinkerer · (tech & utility) |
 |---|---|---|---|---|---|
 | **1** | ☐ **Circle the Herd.** Allies in your zone: +1 Defense | ☐ **Look Over There.** Hidden or ally in target's zone: +1 damage | ☐ **Burning Gossip.** 3 AP magic, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **Grab a Partner.** 2 AP, 1/turn: allies at Short range get +2 next roll | ☐ **I Know a Trick.** 1/scene: +2 Technology, Medicine or Crafting |
-| **2 +5 HP** | ☐ **Bull Kick.** 1/combat: +1d6 damage on a hit | ☐ **Gone Like Wind.** 1/combat: move without causing reactions | ☐ **Between Us.** Speak mind to mind with allies at Short range | ☐ **Up You Get.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
+| **2 +5 HP** | ☐ **Bull Kick.** 1/combat: +1d6 damage on a hit | ☐ **Gone Like Wind.** 1/combat: move without causing reactions | ☐ **Between Us.** Speak mind to mind with allies at Short range | ☐ **Up You Get.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Not Today.** *reaction* A melee attack misses you: strike back | ☐ **Light Fingers.** Object Interaction costs 1 AP | ☐ **Happy Ending.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **Change Partners.** 1 AP, Short range: an ally changes zones for free | ☐ **Gambiarra.** 2 AP, 1/combat: create a small useful device |
 | **4 +5 HP** | ☐ **Loose Bull.** Change zones and attack for 4 AP total | ☐ **Slippery.** *reaction* 1/combat: avoid one attack completely | ☐ **Plot Twist.** 2 AP, 1/combat: this fight, −2 damage per hit | ☐ **One More Song.** 2 AP, 1/combat: extra Partner with Advantage | ☐ **Loose Nail.** Analyze a target: allies get +1 vs it for a round |
 | **5 +5 HP** | ☐ **Stubborn as a Mule.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **Last Laugh.** 1/combat: turn a hit into a crit, then double it | ☐ **Grand Finale.** 3 AP, 1/session: Burning Gossip, all foes in range | ☐ **Faster, Faster.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **Meant to Do That.** 0 AP, 1/session: a plan gives a major advantage |
@@ -45,13 +45,12 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Grappling | ☐ | ☐ | ☐ |
 | Melee Attack | ☐ | ☐ | ☐ |
 | Resistance | ☐ | ☐ | ☐ |
-| Riding | ☐ | ☐ | ☐ |
 
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
 | Dodge | ☐ | ☐ | ☐ |
-| Driving / Piloting | ☐ | ☐ | ☐ |
+| Riding / Driving / Piloting | ☐ | ☐ | ☐ |
 | Ranged Attack | ☐ | ☐ | ☐ |
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
@@ -99,9 +98,9 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Lucky Seed.** reroll a fail ●●●
 - ☐ **Mint Tea.** heal 1d6 ●
 - ☐ **Strong Coffee.** wake at 5 HP ●
-- ☐ **Toad Slime.** Poisons on hit ●●
+- ☐ **Toad Slime.** next hit poisons ●●
 - ☐ **Wet Firewood.** gives cover ●
-- ☐ **Wire and Tape.** 2d6 to machines ●●
+- ☐ **Wire and Tape.** fixes an object ●●
 
 | Melee · Light R$5 · Medium R$15 · Heavy R$50 | AP | DMG | Max Aim | Type |
 |---|---|---|---|---|

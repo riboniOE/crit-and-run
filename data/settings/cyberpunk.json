@@ -109,6 +109,9 @@
       {"id": "tinderbox", "name": "Lighter"},
       {"id": "torch", "name": "Flare"},
       {"id": "waterskin", "name": "Filter flask"}
+    ],
+    "legendaryWeapons": [
+      {"id": "northwind", "name": "Blackout", "weapon": "sword", "special": "swift", "legendary": "overcharged", "text": "Blackout, a Legendary Katana: Swift + Overcharged"}
     ]
   },
   "enemies": {
@@ -136,7 +139,7 @@
       {"id": "goblin", "name": "Street punk", "weapon": "Switchblade"},
       {"id": "goblinShaman", "name": "Street medic", "weapon": "Steel pipe"},
       {"id": "orcWarrior", "name": "Chromed brute", "weapon": "Chainsaw"},
-      {"id": "harpy", "name": "Siren drone", "weapon": "Blades", "text": "Flies. 1/combat, ad jingle: one hero is Stunned unless they beat 15 with Social + Insight"},
+      {"id": "harpy", "name": "Siren drone", "weapon": "Blades", "text": "Flies over difficult terrain. 1/combat, ad jingle: one hero is Stunned unless they beat 15 with Social + Insight"},
       {"id": "ogre", "name": "Vat giant", "weapon": "Fists"},
       {"id": "troll", "name": "Combat synth", "weapon": "Fists"},
       {"id": "minotaur", "name": "Charger mech", "weapon": "Ram"},

@@ -105,6 +105,9 @@
       {"id": "spellbook", "name": "Book of tales"},
       {"id": "tinderbox", "name": "Matches"},
       {"id": "waterskin", "name": "Gourd"}
+    ],
+    "legendaryWeapons": [
+      {"id": "northwind", "name": "Big River", "weapon": "greatsword", "special": "brutal", "legendary": "zoneBreaker", "text": "Big River, a Legendary Canoe paddle: Brutal + Zone Breaker"}
     ]
   },
   "enemies": {
@@ -132,7 +135,7 @@
       {"id": "goblin", "name": "Little bogeyman", "weapon": "Teeth"},
       {"id": "goblinShaman", "name": "Bicho-papão", "weapon": "Claws"},
       {"id": "orcWarrior", "name": "Cabra Cabriola", "weapon": "Horns"},
-      {"id": "harpy", "name": "Matinta Pereira", "text": "Flies. 1/combat, whistle: one hero is Stunned unless they beat 15 with Social + Insight", "peacefulEnd": {"text": "Promise Matinta Pereira a gift (Persuasion)", "skill": "persuasion", "ap": 2, "difficulty": 15, "when": "belowHalfHp"}},
+      {"id": "harpy", "name": "Matinta Pereira", "text": "Flies over difficult terrain. 1/combat, whistle: one hero is Stunned unless they beat 15 with Social + Insight", "peacefulEnd": {"text": "Promise Matinta Pereira a gift (Persuasion)", "skill": "persuasion", "ap": 2, "difficulty": 15, "when": "belowHalfHp"}},
       {"id": "ogre", "name": "Tutu Marambá", "weapon": "Fists"},
       {"id": "troll", "name": "Mapinguari", "peacefulEnd": {"text": "show the Mapinguari a sloth, real or fake (Deception)", "skill": "deception", "ap": 2, "difficulty": 15, "when": "belowHalfHp"}},
       {"id": "minotaur", "name": "Mula sem cabeça", "weapon": "Hooves", "peacefulEnd": {"text": "pull off the bridle of the Mula sem cabeça to end her curse (Grappling)", "skill": "grappling", "ap": 2, "difficulty": 15, "when": "belowHalfHp"}},

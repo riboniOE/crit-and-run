@@ -56,12 +56,12 @@ Pick 2 to be Trained.
 | Action | AP | Used in | What it does |
 |---|---|---|---|
 | **Move** | 0 / 2 | Both | Free in your zone · 2 to the next one |
-| **Object Interaction** | 2 | Both | Simple, no roll: open, grab, press |
+| **Object Interaction** | 2 | Both | No roll: open, grab, press, switch weapon |
 | **Use Skill** | 2 | Both | Risky, needs a roll: hack, climb, treat |
 | **Use Consumable** | 2 | Both | On you, an Adjacent ally, or thrown |
-| **Damage Object** | 3 | Crawl | Break or destroy something |
+| **Damage Object** | 3 | Both | Body + Force vs 10 (sturdy: 15) breaks it |
 | **Attack (L / M / H)** | 2 / 3 / 3 | Combat | Roll vs Defense · as often as AP allows |
-| **Aim** | 1 each | Combat | +1 crit range for your next attack |
+| **Aim** | 1 each | Combat | +1 crit range, next attack this turn |
 | **Analyze** | 2 | Combat | Study a target or problem (below) |
 | **Morale Action** | 1–3 | Combat | Help an ally or pressure a foe (below) |
 | **Reload** | 1 | Combat | Reload a weapon that needs it |
@@ -88,6 +88,10 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Light weapons** add the attribute to damage only on your first hit each turn.
 
+**Unarmed:** Light, 2 AP, 1d2, Max Aim 3. **Switching weapons** is an Object Interaction.
+
+**Many targets:** one attack roll, one damage roll for all. A miss deals 0, bombs half.
+
 **Armor** cuts the damage you take. All reduction caps at −3; a hit deals at least 1. Half damage: armor first, then halve. Halves always round down.
 
 **Armor limits:** Medium −2 Stealth · Heavy −2 Stealth, Acrobatics, Dodge and Athletics, +1 AP to change zones · Shield: no Two-Handed weapons or weapons marked No shield.
@@ -106,7 +110,7 @@ A zone is a key area: a room, a rooftop, cover.
 
 **Burning** 1 damage at the end of each round, starting next round, until put out · **Prone** until you stand (1 AP): no changing zones, melee on you gets Advantage · **Frozen** +1 AP to change zones · **Poisoned** −2 Body · **Stunned** −2 AP next turn.
 
-2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn.
+2 AP and a roll vs 10 ends one: Body + Resistance on yourself, Mind + Medicine on an Adjacent ally. The last three end after your next turn.
 
 **Hidden** can't be targeted; Advantage on your next attack. Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone. It ends if that changes, you attack or make noise.
 
@@ -163,7 +167,7 @@ Healing items and abilities add to this.
 
 On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.
 
-**Bombs** hit everyone in the zone: one attack roll, one damage roll. A miss deals half.
+**Bombs** hit everyone in the zone. A miss deals half.
 
 **Improvised items** (oil, a broken pipe): 2 AP, vs 10, 1d4 damage or a small condition.
 
@@ -176,6 +180,6 @@ On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Again
 | **Reach** | Reaction: attack an enemy that enters your zone |
 | **Two-Handed** | Needs both hands |
 | **Reload** | Reload after use (1 AP) |
-| **Concealable** | Easy to hide |
-| **Silent** | Quiet or nearly silent |
+| **Concealable** | Advantage on rolls to hide it |
+| **Silent** | Miss from hiding: stay Hidden |
 | **Burst** | Hits the whole zone, allies and you too: one attack roll, one damage roll. A miss deals 0 |

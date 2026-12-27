@@ -42,6 +42,7 @@ Enemies follow the hero rules unless their entry says otherwise. Templates and e
 | **Initiative** | Each enemy rolls its own 1d20, +2 for Elites and Bosses, heroes win ties. New ones roll when they arrive. |
 | **Conditions** | A Body penalty (Poisoned, Torso hit) becomes −2 to Attack. Lost Body never lowers max HP, for heroes either. |
 | **Tricky moments** | The rules on Game Tables work for enemies too. They grapple and break free with 1d20 + Attack. |
+| **Flying and fire** | Melee reaches flying enemies in your zone. Fire damage: the level 1 magic attack, fire bombs, Burning. |
 
 ### Threat per hero
 
@@ -69,7 +70,7 @@ Spread enemy attacks: if they all pick on one hero, that hero will drop.
 |   |   |
 |---|---|
 | **Second phase** | Once, the first time it drops to half HP: heal 3d6, change tactics, extra turn (AP refilled) at the end of the round |
-| **Lair action** | At the end of every 2nd round, the scene strikes: a falling beam, fire, rising water (1d4 to one zone) |
+| **Lair action** | At the end of every 2nd round, the scene strikes: a falling beam, fire, rising water (1d4 to one zone). It always hits |
 | **Summon** | 1/combat: 2 Minions arrive next round |
 | **Relentless** | One extra reaction each round |
 | **Thick hide** | −1 damage taken (counts toward the −3 cap) |

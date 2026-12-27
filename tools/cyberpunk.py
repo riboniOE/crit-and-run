@@ -50,7 +50,7 @@ FOES={'Giant rat':('Scrap rat','Scrap rats',None,None),
  'Goblin':('Street punk','Street punks','Switchblade · Light',None),
  'Goblin shaman':('Street medic','Street medics','Steel pipe · Medium',None),
  'Orc warrior':('Chromed brute','Chromed brutes','Chainsaw · Heavy',None),
- 'Harpy':('Siren drone','Siren drones','Blades · Light','Flies. 1/combat, ad jingle: one hero is Stunned unless they beat 15 with Social + Insight'),
+ 'Harpy':('Siren drone','Siren drones','Blades · Light','Flies over difficult terrain. 1/combat, ad jingle: one hero is Stunned unless they beat 15 with Social + Insight'),
  'Ogre':('Vat giant','Vat giants','Fists · Heavy',None),
  'Troll':('Combat synth','Combat synths','Fists · Heavy',None),
  'Minotaur':('Charger mech','Charger mechs','Ram · Heavy',None),
@@ -58,6 +58,7 @@ FOES={'Giant rat':('Scrap rat','Scrap rats',None,None),
  'Necromancer':('Botmaster','','Shock cane · Medium','Traits: Summon (broken synths), Second phase'),
  'Young dragon':('Dragon mech','',None,None),
  'Swamp hag':('Sludge queen','',None,'Traits: Lair action (toxic sludge: one zone is difficult terrain and Prone), Summon (scrap rats)')}
+LEGEND=('Blackout', 'Katana', 'Swift', 'Overcharged')  # the Legendary weapon that the level 5 boss carries: name, weapon, Special benefit, Legendary benefit
 ENC={'Road ambush':'Alley ambush','Wolf pack':'Junkyard dogs','Crypt':'Synth scrapyard','Goblin camp':'Skate park','Cult ritual':'Illegal upload','Spider nest':'Flooded subway','Sellswords':'Repo team',
  'Brute and band':'Night market brawl','Knife in the dark':'Elevator hit','The labyrinth':'Parking maze','Haunted mill':'Dead data center','Harpy roost':'Rooftop billboards'}
 HEROES={'Brunna Oakhand':('Tank Moreno',None),'Nix Larkspur':('Pixel','It was unlocked when I finished with it.'),'Mira Cinder':('Ada Static','Has your password. Is disappointed by it.'),'Tomas Vale':('Vic Encore',None),
@@ -119,7 +120,7 @@ def your_hero():
     for x in li:
         k=re.search(r'<b>(.*?)\.</b>',x).group(1); new.append(x.replace(f'<b>{k}.</b>',f'<b>{CONS[k]}.</b>'))
     new.sort(key=lambda x: re.search(r'<b>(.*?)\.</b>',x).group(1)); gear=gear[:i]+'\n'.join(new)+'\n'+gear[j:]
-    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; columns: 4; column-gap: 14px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.6px">')
+    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 10px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.6px">')
     for k,v in (('Gold','Creds'),('Silver','Halves'),('Bronze','Bits')): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=re.sub(r'(\d+) G\b',r'\1 C',gear); gear=sub(gear,'5 Bronze each','5 Bits each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
@@ -150,6 +151,10 @@ def challenges():
     t=words(t,m); t=t.replace('gap: 6px">\n<div style="background: #E8F1FF;','gap: 4px; font-size: 10px">\n<div style="background: #E8F1FF;')
     save('CyberMonsters1',paint(h+t,False))
 
+def legend(s,foes,l):
+    """the loot box: the setting's own Legendary weapon"""
+    return sub(s,'<b>Young dragon:</b> Northwind, a Legendary Longbow: Piercing + Ghost Step',f"<b>{foes['Young dragon'][0]}:</b> "+legend_text(l))
+def legend_text(l): return f'{l[0]}, a Legendary {l[1]}: {l[2]} + {l[3]}'
 def bestiary():
     s=read('Monsters2')
     s=sub(s,"The medieval pack's enemies. Numbers come from each tier's template column, Threat from the table below. Other settings swap this page.",
@@ -160,7 +165,7 @@ def bestiary():
         a,tier,b,ow,os_=r.groups()
         if w: assert w.split('·')[1].strip()==ow.split('·')[1].strip(),(k,w,ow)
         s=s.replace(r.group(0),f'<tr><th scope="row">{n}</th>{a}{tier}</td>{b}{w or ow}</td><td>{sp or os_}</td></tr>')
-    s=sub(s,'1d6 Silver','1d6 Halves'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Creds'); s=sub(s,'2d6 Gold +','2d6 Creds +'); s=sub(s,'5d6 Gold,','5d6 Creds,')
+    s=sub(s,'1d6 Silver','1d6 Halves'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Creds'); s=sub(s,'2d6 Gold +','2d6 Creds +'); s=sub(s,'5d6 Gold,','5d6 Creds,'); s=legend(s,FOES,LEGEND)
     save('CyberMonsters2',paint(s,True))
 
 def hero_words():
@@ -299,9 +304,11 @@ def write_data(id,abil_text,class_role,money,loot,hero_role=lambda r:r,X=None):
         n,tag=X.HEROES[x['name']]; gun={w['id'] for w in weapons if w['name']==X.BURST}  # the numbers on the card of a hero who carries the Burst gun
         attacks=[{**a,'damageBonus':a['damageBonus']-1,'range':'short'} if a['id'] in gun else a for a in x['expected']['attacks']]
         people.append({**x,'expected':{**x['expected'],'attacks':attacks},'name':n,'title':words(x['title'],hw),'role':hero_role(words(x['role'],hw)),'tagline':tag or x['tagline']})
+    find=lambda l,n: next(x['id'] for x in l if x['name']==n); g=X.LEGEND
+    legends=[{**x,'name':g[0],'weapon':find(weapons,g[1]),'special':find(I['specialBenefits'],g[2]),'legendary':find(I['legendaryBenefits'],g[3]),'text':legend_text(g)} for x in I['legendaryWeapons']]
     out={'id':id,'name':X.NAME,
      'abilities':{'classes':changed(A['classes'],[{**x,'name':X.CLASSES[x['name']],'role':class_role(x['role'])} for x in A['classes']]),'class':changed(A['class'],abil)},
-     'items':{'money':changed(I['money'],[{**x,'name':money[x['name']][0],'short':money[x['name']][1]} for x in I['money']]),'weapons':changed(I['weapons'],weapons),'armor':named(I['armor'],X.ARMOR),'consumables':named(I['consumables'],X.CONS),'utility':named(I['utility'],X.UTIL)},
+     'items':{'money':changed(I['money'],[{**x,'name':money[x['name']][0],'short':money[x['name']][1]} for x in I['money']]),'weapons':changed(I['weapons'],weapons),'armor':named(I['armor'],X.ARMOR),'consumables':named(I['consumables'],X.CONS),'utility':named(I['utility'],X.UTIL),'legendaryWeapons':changed(I['legendaryWeapons'],legends)},
      'enemies':{'bestiary':changed(N['bestiary'],foes),'encounters':changed(N['encounters'],[{**x,'name':X.ENC[x['name']],'text':words(x['text'],m)} for x in N['encounters']]),
       'bossFights':[{'text':words(x['text'],m)} for x in N['bossFights']],'loot':[{'text':loot(x['text'])} for x in N['loot']]},
      'heroes':{'heroes':changed(H['heroes'],people)}}

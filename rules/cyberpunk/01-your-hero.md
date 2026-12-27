@@ -19,7 +19,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Lvl | Enforcer · (frontline) | Infiltrator · (stealth & precision) | Hacker · (hacking = magic) | Handler · (support) | Engineer · (tech & utility) |
 |---|---|---|---|---|---|
 | **1** | ☐ **Human Barricade.** Allies in your zone: +1 Defense | ☐ **Blind Spot.** Hidden, or an ally in the target's zone: +1 damage | ☐ **Overheat.** 3 AP hack, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **Crew Up.** 2 AP, 1/turn: allies at Short range get +2 on their next roll | ☐ **Field Tech.** 1/scene: +2 on Technology, Medicine or Crafting |
-| **2 +5 HP** | ☐ **Power Strike.** 1/combat: +1d6 damage on a hit | ☐ **Optic Camo.** 1/combat: move without causing reactions | ☐ **Neural Link.** Talk mind to mind with allies at Short range | ☐ **Stay With Me.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
+| **2 +5 HP** | ☐ **Power Strike.** 1/combat: +1d6 damage on a hit | ☐ **Optic Camo.** 1/combat: move without causing reactions | ☐ **Neural Link.** Talk mind to mind with allies at Short range | ☐ **Stay With Me.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Reflex Counter.** *reaction* A melee attack misses you: strike back | ☐ **Fast Fingers.** Object Interaction costs 1 AP | ☐ **Nano Repair.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **Reposition.** 1 AP, Short range: an ally changes zones for free | ☐ **Deploy Drone.** 2 AP, 1/combat: create a small useful device |
 | **4 +5 HP** | ☐ **Hydraulic Charge.** Change zones and attack for 4 AP total | ☐ **Boosted Reflexes.** *reaction* 1/combat: avoid one attack completely | ☐ **Firewall.** 2 AP, 1/combat: −2 damage per hit this combat | ☐ **Hype.** 2 AP, 1/combat: an extra Crew Up that gives Advantage | ☐ **Weak Point Scan.** Analyze a target: allies get +1 vs it for a round |
 | **5 +5 HP** | ☐ **Refuse to Flatline.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **Clean Kill.** 1/combat: turn a hit into a crit, then double it | ☐ **System Crash.** 3 AP, 1/session: one Overheat on all foes in range | ☐ **Live Feed.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **Backdoor.** 0 AP, 1/session: reveal a plan, gain a major advantage |
@@ -45,13 +45,12 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Grappling | ☐ | ☐ | ☐ |
 | Melee Attack | ☐ | ☐ | ☐ |
 | Resistance | ☐ | ☐ | ☐ |
-| Riding | ☐ | ☐ | ☐ |
 
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
 | Dodge | ☐ | ☐ | ☐ |
-| Driving / Piloting | ☐ | ☐ | ☐ |
+| Riding / Driving / Piloting | ☐ | ☐ | ☐ |
 | Ranged Attack | ☐ | ☐ | ☐ |
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
@@ -96,10 +95,10 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Overclock Shot.** +4 AP next turn ●●●
 - ☐ **Patch-Up Spray.** heal 1d6 ●
 - ☐ **Reflex Booster.** +2 Reflex ●●
-- ☐ **Repair Foam.** 2d6 to machines ●●
+- ☐ **Repair Foam.** fixes an object ●●
 - ☐ **Smoke Grenade.** gives cover ●
 - ☐ **Thermite Grenade.** 3d6 + Burning ●●●
-- ☐ **Toxin Vial.** Poisons on hit ●●
+- ☐ **Toxin Vial.** next hit poisons ●●
 - ☐ **Trauma Kit.** heal 3d6 ●●●
 - ☐ **Wake-Up Jolt.** wake at 5 HP ●
 

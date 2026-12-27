@@ -47,7 +47,7 @@
     "targets": "you, an Adjacent ally, or thrown up to Short range",
     "againstEnemy": "ranged",
     "text": "On you, an Adjacent ally, or thrown up to Short range. Drawing it is free. Against an enemy, it's a Ranged attack.",
-    "bombs": {"onMiss": "half damage, no condition", "text": "Bombs hit everyone in the zone: one attack roll, one damage roll. A miss deals half."},
+    "bombs": {"onMiss": "half damage, no condition", "text": "Bombs hit everyone in the zone. A miss deals half."},
     "duration": {"text": "Duration: a bonus lasts one roll this scene; zone effects last the scene."}
   },
   "consumables": [
@@ -66,8 +66,8 @@
     {"id": "iceBomb", "name": "Ice Bomb", "grade": "regular", "text": "2d4 + Frozen", "effect": {"damage": "2d4", "conditions": ["frozen"], "area": "zone"}},
     {"id": "lockbreaker", "name": "Lockbreaker", "grade": "minor", "text": "+2 break-in", "effect": {"rollBonus": 2, "on": "break-in"}},
     {"id": "minorPotion", "name": "Minor Potion", "grade": "minor", "text": "heal 1d6", "effect": {"heal": "1d6"}},
-    {"id": "poisonVial", "name": "Poison Vial", "grade": "regular", "text": "Poisons on hit", "effect": {"conditions": ["poisoned"], "on": "hit"}},
-    {"id": "repairKit", "name": "Repair Kit", "grade": "regular", "text": "2d6 to machines", "effect": {"heal": "2d6", "on": "machines"}},
+    {"id": "poisonVial", "name": "Poison Vial", "grade": "regular", "text": "next hit poisons", "effect": {"conditions": ["poisoned"], "on": "your next weapon hit"}},
+    {"id": "repairKit", "name": "Repair Kit", "grade": "regular", "text": "fixes an object", "effect": {"fixes": "a broken object", "roll": false}},
     {"id": "smellingSalts", "name": "Smelling Salts", "grade": "minor", "text": "wake at 5 HP", "effect": {"downed": "wakes at 5 HP"}},
     {"id": "smokeBomb", "name": "Smoke Bomb", "grade": "minor", "text": "gives cover", "effect": {"cover": true, "area": "zone"}},
     {"id": "stimulant", "name": "Stimulant", "grade": "greater", "text": "+4 AP next turn", "effect": {"nextTurnAp": 4}}
@@ -94,8 +94,8 @@
     {"id": "reach", "name": "Reach", "text": "Reaction: attack an enemy that enters your zone", "reaction": {"when": "an enemy enters your zone", "effect": {"attack": "that enemy"}}},
     {"id": "twoHanded", "name": "Two-Handed", "text": "Needs both hands"},
     {"id": "reload", "name": "Reload", "text": "Reload after use (1 AP)", "reloadAp": 1},
-    {"id": "concealable", "name": "Concealable", "text": "Easy to hide"},
-    {"id": "silent", "name": "Silent", "text": "Quiet or nearly silent"},
+    {"id": "concealable", "name": "Concealable", "text": "Advantage on rolls to hide it", "effect": {"rollsToHideIt": "advantage"}},
+    {"id": "silent", "name": "Silent", "text": "Miss from hiding: stay Hidden", "effect": {"missKeeps": "hidden"}},
     {"id": "burst", "name": "Burst", "text": "Hits the whole zone, allies and you too: one attack roll, one damage roll. A miss deals 0", "area": "zone", "onMiss": "no damage"}
   ],
   "rarities": [
@@ -118,6 +118,9 @@
     {"id": "guardian", "name": "Guardian", "text": "Cut damage to you or an Adjacent ally by 1d8", "limit": {"uses": 1, "per": "session"}},
     {"id": "lifedrinker", "name": "Lifedrinker", "text": "Heal the damage you deal", "limit": {"uses": 1, "per": "session"}},
     {"id": "ghostStep", "name": "Ghost Step", "text": "Change zones, no reactions", "limit": {"uses": 1, "per": "session"}}
+  ],
+  "legendaryWeapons": [
+    {"id": "northwind", "name": "Northwind", "weapon": "longbow", "special": "piercing", "legendary": "ghostStep", "carriedBy": "youngDragon", "text": "Northwind, a Legendary Longbow: Piercing + Ghost Step"}
   ],
   "startingKit": {
     "weapons": 2,

@@ -52,7 +52,7 @@ FOES={'Giant rat':('Cellar rat','Cellar rats',None,None),
  'Goblin':('Fishling','Fishlings','Teeth · Light',None),
  'Goblin shaman':('Fish priest','Fish priests','Hook · Medium',None),
  'Orc warrior':('Fish brute','Fish brutes','Anchor · Heavy',None),
- 'Harpy':('Banshee','Banshees','Nails · Light','Flies. 1/combat, scream: one hero is Stunned unless they beat 15 with Social + Insight'),
+ 'Harpy':('Banshee','Banshees','Nails · Light','Flies over difficult terrain. 1/combat, scream: one hero is Stunned unless they beat 15 with Social + Insight'),
  'Ogre':('Stitched giant','Stitched giants','Fists · Heavy',None),
  'Troll':('Crawling ooze','Crawling oozes','Splash · Heavy',None),
  'Minotaur':('Werewolf','Werewolves','Claws · Heavy',None),
@@ -64,6 +64,7 @@ FOES={'Giant rat':('Cellar rat','Cellar rats',None,None),
 HORROR={'Giant snake','Assassin','Knight','Skeleton','Zombie','Ghoul','Ghost','Wraith','Goblin','Goblin shaman','Orc warrior','Harpy','Ogre','Troll','Minotaur','Bandit King','Necromancer','Young dragon','Swamp hag'}
 SANITY=('Every hero starts a mission with 5. Lose 1 when the first Horror (H) of a scene shows up, and each time an ally drops to 0 HP. Once per mission, the GM can take 1 from everyone for a good scare. '
  'A short rest gives 1 back. At 0 you flee the scene, but the last hero there never does. A friend can bring you back with 1 Sanity (2 AP, Social + Persuasion vs 10).')
+LEGEND=('Lullaby', 'Sword cane', 'Accurate', 'Mythic Critical')  # the Legendary weapon that the level 5 boss carries: name, weapon, Special benefit, Legendary benefit
 ENC={'Road ambush':'Fresh graves','Wolf pack':'Hounds in the fog','Crypt':'Museum night','Goblin camp':'Low tide','Cult ritual':'Choir practice','Spider nest':'Under the stairs','Sellswords':'Dinner is served',
  'Brute and band':'The fish market','Knife in the dark':'Masked ball','The labyrinth':'Full moon','Haunted mill':'The doll shop','Harpy roost':'Rooftop wails'}
 HEROES={'Brunna Oakhand':('Nora Grimshaw','Last one out of three haunted houses.'),'Nix Larkspur':('Felix Nightly','The door was open. The safe was shy.'),'Mira Cinder':('Ivy Thorne','Read the last page first. Regrets it.'),
@@ -97,7 +98,7 @@ def your_hero():
     i,j=gear.index('<li>'),gear.index('</ul>'); li=gear[i:j].strip().split('\n'); assert len(li)==20
     name=lambda x: re.search(r'<b>(.*?)\.</b>',x).group(1)
     new=sorted((x.replace(f'<b>{name(x)}.</b>',f'<b>{CONS[name(x)]}.</b>') for x in li),key=name); gear=gear[:i]+'\n'.join(new)+'\n'+gear[j:]
-    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; columns: 4; column-gap: 14px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.6px">')
+    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 10px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.6px">')
     for k,v in COINS.items(): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=pounds(gear); gear=sub(gear,'5 Bronze each','5 florins each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
@@ -145,7 +146,7 @@ def bestiary():
         a,tier,b,ow,os_=r.groups(); kind=lambda x: x.split('·')[1].split(',')[0].strip()
         if w: assert kind(w)==kind(ow),(k,w,ow)
         s=s.replace(r.group(0),f'<tr><th scope="row">{n}{H if k in HORROR else ""}</th>{a}{tier}</td>{b}{w or ow}</td><td>{sp or os_}</td></tr>')
-    s=sub(s,'1d6 Silver','1d6 × 10 bob'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> £1d6'); s=sub(s,'2d6 Gold +','£2d6 +'); s=sub(s,'5d6 Gold,','£5d6,')
+    s=sub(s,'1d6 Silver','1d6 × 10 bob'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> £1d6'); s=sub(s,'2d6 Gold +','£2d6 +'); s=sub(s,'5d6 Gold,','£5d6,'); s=K.legend(s,FOES,LEGEND)
     s=sub(s,'</table>\n</section>',f'</table>\n<p style="margin-top: 5px"><b>Sanity:</b> {SANITY[0].lower()+SANITY[1:]}</p>\n</section>')
     s=sub(s,'padding-top:1.8px;padding-bottom:1.7px','padding-top:.7px;padding-bottom:.7px')
     save('NightMonsters2',paint(s,True))

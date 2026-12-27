@@ -118,6 +118,10 @@ same('items.json, grades',re.findall(r'●+ (Minor|Regular|Greater) '+PRICE,PAGE
 same('items.json, utility items',sorted(re.findall(r'^- ☐ ([^*\n]+)$',PAGE['01'],re.M)),sorted(x['name'] for x in I['utility']))
 for p,first,l in (('04','Special benefit',I['specialBenefits']),('04','Legendary',I['legendaryBenefits'])): same('items.json, '+first,[tuple(r) for r in next(t for t in T[p] if t[0][0]==first and t[0][1]=='Effect')[1:]],[(x['name'],x['text']) for x in l])
 
+for x in I['legendaryWeapons']:
+    n={k:next((y['name'] for y in l if y['id']==x[k]),None) for k,l in (('weapon',I['weapons']),('special',I['specialBenefits']),('legendary',I['legendaryBenefits']),('carriedBy',D['enemies']['bestiary']))}
+    same('items.json, '+x['name'],f"{n['carriedBy']}: {x['name']}, a Legendary {n['weapon']}: {n['special']} + {n['legendary']}" in everything,True,'Its loot line on the Bestiary is different.')
+
 # ---------- 4. rules
 R=D['rules']
 for r in table('02','Action')[1:]:
@@ -142,7 +146,7 @@ for i,x in enumerate(N['tiers']):
     for k in ('Defense','Attack','AP','Threat'): same(f'{w}, {k}',num(row[k][i]),x[k.lower()])
     same(w+', Armor',abs(num(row['Armor'][i])),x['armor']); same(w+', initiative',2 if x['name'] in('Elite','Boss') and '+2 for Elites and Bosses' in everything else 0,x['initiative'])
 th=table('05','Hero level'); same('enemies.json, threatPerHero',[[int(r[l]) for r in th[1:]] for l in range(1,6)],[[x[k] for k in('easy','normal','hard','rounds')] for x in N['threatPerHero']])
-foes=[r for r in table('06','Enemy')[1:] if r[1]]; E=by(N['bestiary']); horrors=[r[0][:-2] for r in foes if r[0].endswith(' H')]; same('enemies.json, Horrors',horrors,[n for n,e in E.items() if e.get('horror')])  # Nightmare marks them with an H
+foes=[r for r in table('06','Enemy')[1:] if r[1]]; E=by(N['bestiary']); horrors=[r[0][:-2] for r in foes if r[0].endswith(' H')]; same('enemies.json, Horrors',horrors,[n for n,e in E.items() if e.get('horror')]); same('enemies.json, mindless',[r[0].removesuffix(' H') for r in foes if r[3].startswith('Mindless')],[n for n,e in E.items() if e.get('mindless')])  # Nightmare marks them with an H
 for r in foes: r[0]=re.sub(' H$','',r[0])
 same('enemies.json, bestiary',[r[0] for r in foes],list(E))
 for r in foes:
@@ -162,8 +166,8 @@ for x in N['encounters']+N['bossFights']:
     elif not 10<=total<=12: problems.append(f"enemies.json: {x['name']} costs {total} Threat, not about 12")
 
 # ---------- 6. every id that is used exists
-ids={'ability':by(A['class']+A['universal'],'id'),'skill':by(S['skills'],'id'),'condition':by(R['conditions'],'id'),'weapon':by(I['weapons'],'id'),'armor':by(I['armor'],'id'),'consumable':by(I['consumables'],'id'),'utility':by(I['utility'],'id'),'tag':by(I['weaponTags'],'id'),'range':by(R['ranges'],'id'),'limit':by(R['limits'],'id'),'trait':by(N['bossTraits'],'id'),'special':by(I['specialBenefits'],'id')}
-KEYS={'conditions':'condition','ignoreConditions':'condition','ignoresConditions':'condition','removes':'condition','skills':'skill','skill':'skill','per':'limit','range':'range','bossTraits':'trait','tags':'tag','repeats':'ability','abilities':'ability'}
+ids={'ability':by(A['class']+A['universal'],'id'),'skill':by(S['skills'],'id'),'condition':by(R['conditions'],'id'),'weapon':by(I['weapons'],'id'),'armor':by(I['armor'],'id'),'consumable':by(I['consumables'],'id'),'utility':by(I['utility'],'id'),'tag':by(I['weaponTags'],'id'),'range':by(R['ranges'],'id'),'limit':by(R['limits'],'id'),'trait':by(N['bossTraits'],'id'),'special':by(I['specialBenefits'],'id'),'abilityRuling':by(A['class'],'id')}
+KEYS={'conditions':'condition','ignoreConditions':'condition','ignoresConditions':'condition','removes':'condition','skills':'skill','skill':'skill','per':'limit','range':'range','bossTraits':'trait','tags':'tag','repeats':'ability','abilities':'ability','ability':'abilityRuling'}
 def refs(o,f):
     if isinstance(o,dict):
         for k,v in o.items():

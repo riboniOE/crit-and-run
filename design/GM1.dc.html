@@ -13,7 +13,7 @@
 @font-face{font-family:'Inter';font-weight:400;src:url(/_blob/df1d1879a9fbe8b9c61d50cc71a79bff) format('truetype')}
 @font-face{font-family:'Inter';font-weight:700;src:url(/_blob/c80828124716e796988e28a1a09d271d) format('truetype')}
 body{margin:0;background:#fff}
-.qq{font-family:'Inter',sans-serif;color:#01132D;font-size:10.5px;line-height:1.36}
+.qq{font-family:'Inter',sans-serif;color:#01132D;font-size:10.5px;line-height:1.33}
 .qq h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:.03em;text-transform:uppercase;color:#01132D;margin:0 0 4px;padding-bottom:2px;border-bottom:2px solid #007AFA}
 .qq p{margin:0}
 .qq ul{margin:0;padding-left:13px}
@@ -29,12 +29,14 @@ body{margin:0;background:#fff}
 .t td b{font-weight:700}
 .cb{display:inline-block;width:8px;height:8px;border:1.3px solid #01132D;border-radius:2px;vertical-align:-1px;margin-right:3px;background:#fff}
 .sk td,.sk th{padding-top:1px;padding-bottom:1px}
+.t td,.t tbody th{padding-top:1.7px;padding-bottom:1.6px}
+.sk td,.sk tbody th{padding-top:1px;padding-bottom:1px}
 </style>
 </helmet>
-<div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 16px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
+<div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 10px 40px 20px; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.9.0</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.10.0</span><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #ffffff; background: #01132D; border: 1.2px solid #01132D; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">Core</span></div>
 <p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1">Game Master's Handbook · Run The Game</p>
 </header>
 
@@ -100,7 +102,7 @@ body{margin:0;background:#fff}
 <tr><td>Open an unlocked door</td><td>Pick a locked door</td></tr>
 <tr><td>Press a button, pull a lever</td><td>Hack a console</td></tr>
 <tr><td>Grab or hand over an item</td><td>Disarm a trap</td></tr>
-<tr><td>Draw or store an object</td><td>Repair a damaged machine</td></tr>
+<tr><td>Draw, store or switch a weapon</td><td>Repair a machine without a kit</td></tr>
 </tbody>
 </table>
 <p style="margin-top: 5px">If a Use Skill action would harm, disable or control an enemy, raise the difficulty or treat it as an attack.</p>
@@ -111,7 +113,7 @@ body{margin:0;background:#fff}
 <div style="display: flex; flex-direction: column; gap: 10px">
 <section>
 <h2 class="n"><span>Critical failures</span><span class="nt">Natural 1</span></h2>
-<table class="t lv">
+<table class="t lv sk">
 <tbody>
 <tr><th scope="row" style="width: 30%">Melee</th><td>Falls prone: 1 AP to stand up</td></tr>
 <tr><th scope="row">Ranged</th><td>Jams or tangles: 2 AP to clear and reload</td></tr>
@@ -133,6 +135,11 @@ body{margin:0;background:#fff}
 <p style="background: #E8F1FF; padding: 5px 7px">Protect a fragile NPC</p>
 <p style="background: #E8F1FF; padding: 5px 7px">Disable shields before enemies can be hurt</p>
 </div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 5px">
+<h2 class="n"><span>Gadgets and plans</span><span class="nt">What The Abilities Can Do</span></h2>
+<p><b>Level 3 gadget:</b> it works like any utility item, for this scene. <b>Level 5 plan:</b> one roll succeeds, or all heroes get Advantage on their next roll.</p>
 </section>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">

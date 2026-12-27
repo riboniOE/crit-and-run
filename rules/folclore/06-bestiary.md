@@ -30,8 +30,8 @@ The town's enemies. Numbers come from each tier's template column, Threat from t
 | **Trapper** | Tough · 8 | Machete · Light | Starts Hidden. Its first hit each combat crits |
 | **Tin Colonel** | Elite · 8 | Cane cutter · Medium | Iron-pot suit: Armor −3. Not Today as a reaction |
 | **Night frights** |  |  |  |
-| **Dancing skeleton** | Minion · 1 | Spare bone · Medium | Ignores Poisoned and Stunned |
-| **Corpo-seco** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
+| **Dancing skeleton** | Minion · 1 | Spare bone · Medium | Mindless. Ignores Poisoned and Stunned |
+| **Corpo-seco** | Weak · 2 | Fists · Light | Mindless. 1/combat at 0 HP: up at 1 HP, unless fire or a crit did it |
 | **Pisadeira** | Standard · 3 | Claws · Light | Sits on your chest. Hit: the target gets −1 AP next turn |
 | **Bradador** | Standard · 3 | Touch · Light | Screams. Normal weapons deal half damage; magic and garlic deal full. A Garlic braid readies a weapon for the scene (2 AP). Ending its haunting banishes it. Moves through walls |
 | **Alamoa** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
@@ -39,7 +39,7 @@ The town's enemies. Numbers come from each tier's template column, Threat from t
 | **Little bogeyman** | Minion · 1 | Teeth · Light | Moves without causing reactions (or Reach) |
 | **Bicho-papão** | Weak · 2 | Claws · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Cabra Cabriola** | Standard · 3 | Horns · Heavy | Below half HP: +1d4 damage |
-| **Matinta Pereira** | Standard · 3 | Talons · Light | Flies. 1/combat, whistle: one hero is Stunned unless they beat 15 with Social + Insight |
+| **Matinta Pereira** | Standard · 3 | Talons · Light | Flies over difficult terrain. 1/combat, whistle: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Tutu Marambá** | Tough · 5 | Fists · Heavy | Its hits knock the target prone |
 | **Mapinguari** | Elite · 8 | Claws · Heavy | Heals 2 HP each round unless it took fire damage |
 | **Mula sem cabeça** | Elite · 8 | Hooves · Heavy | Charge: change zones and attack for 4 AP total |
@@ -66,9 +66,7 @@ The town's enemies. Numbers come from each tier's template column, Threat from t
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |
 
-### Loot · optional
-
-Roll once per defeated group.
+### Loot · optional · once per group
 
 **Minion, Weak:** 1d6 × 50 centavos
 
@@ -77,3 +75,5 @@ Roll once per defeated group.
 **Tough, Elite:** R$2d6 + 1 Regular consumable
 
 **Boss:** R$5d6, and a Special weapon on 1–2 on 1d6
+
+**Boitatá:** Big River, a Legendary Canoe paddle: Brutal + Zone Breaker

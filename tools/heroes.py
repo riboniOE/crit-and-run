@@ -1,6 +1,6 @@
 """The ready-made heroes. Every number is calculated from the rules, and a hero that breaks a rule stops the script.
 Usage: python3 tools/heroes.py   (prints all ten heroes)"""
-SK={'Body':['Athletics','Force','Grappling','Melee Attack','Resistance','Riding'],'Reflex':['Acrobatics','Dodge','Driving / Piloting','Ranged Attack','Sleight of Hand','Stealth'],
+SK={'Body':['Athletics','Force','Grappling','Melee Attack','Resistance'],'Reflex':['Acrobatics','Dodge','Riding / Driving / Piloting','Ranged Attack','Sleight of Hand','Stealth'],
     'Mind':['Awareness','Crafting','Knowledge','Medicine','Survival','Technology'],'Social':['Deception','Insight','Leadership','Performance','Persuasion','Streetwise']}
 OF={s:a for a,l in SK.items() for s in l}
 CLASS={1:['Shield Wall','Backstab','Fire Bolt','Rally','Field Expert'],2:['Brutal Strike','Shadow Step','Telepathy','Inspire','Quick Fix'],3:['Counter Attack','Quick Hands','Healing Wave','Tactical Command','Deploy Gadget'],

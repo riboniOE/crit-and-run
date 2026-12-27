@@ -1,9 +1,10 @@
 """Writes the four Compendium pages in design/. All hero numbers come from heroes.py, which follows the rules.
 Careful: it overwrites changes made by hand in those pages.
 Usage: python3 tools/compendium.py"""
-import html,os
+import html,os,re
 from heroes import B,CONS,W
 OUT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/design'
+LABEL=re.search(r'>(v\d[\d.]*)</span>',open(OUT+'/Main.dc.html',encoding='utf-8').read()).group(1)  # the version, from Your Hero
 E=lambda s: html.escape(s,quote=False)
 SG="font-family: 'Space Grotesk', sans-serif"
 STYLE='''@font-face{font-family:'Space Grotesk';font-weight:700;src:url(/_blob/fcc80497af6a0223fe794e59eb7fbb81) format('truetype')}
@@ -54,7 +55,7 @@ def page(title,head,body,flag='Medieval'):
 <div class="qq" style="width: 794px; height: 1123px; box-sizing: border-box; padding: 10px 40px 22px; line-height: 1.33; display: flex; flex-direction: column; gap: 5px; background: #ffffff">
 
 <header style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 4px solid #01132D; padding-bottom: 6px">
-<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">v1.6.0</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
+<div style="display: flex; align-items: flex-end; gap: 6px"><h1 style="margin: 0; line-height: 0"><img src="/_blob/cdfeee439625c12cb66e6954d2b65fde" alt="Crit &amp; Run" style="height: 28px; width: auto; display: block"></h1><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; color: #50678A; border: 1.2px solid #50678A; border-radius: 3px; padding: 1px 4px; line-height: 1.2">{LABEL}</span><span style="{SG}; font-weight: 700; font-size: 10px; letter-spacing: .05em; {fl}; border-radius: 3px; padding: 1px 5px; line-height: 1.2; text-transform: uppercase">{flag}</span></div>
 <p style="{SG}; font-size: 22px; font-weight: 700; color: #007AFA; line-height: 1"><b>Compendium Handbook ·</b>&nbsp;{title}</p>
 </header>
 
@@ -84,7 +85,7 @@ sg=lambda n: f'+{n}' if n>0 else ('0' if n==0 else f'−{-n}')
 # ability text: same words as Your Hero, numbers filled in. box=True: limited use, gets a tick box
 AB={'Shield Wall':'allies in your zone get +1 Defense','Backstab':'+1 damage when Hidden or an ally is in the target\'s zone','Fire Bolt':'your magic attack, in the table','Rally':'2 AP, 1/turn: allies at Short range get +2 on their next roll',
  'Field Expert':'1/scene: +2 on Technology, Medicine or Crafting','Brutal Strike':'1/combat: +1d6 damage on a hit','Shadow Step':'1/combat: move without causing reactions','Telepathy':'speak mind to mind with allies at Short range',
- 'Quick Fix':'2 AP, Adjacent: repair or heal 1d4 (1/target/scene)','Counter Attack':'reaction: a melee attack misses you, strike back','Healing Wave':'2 AP, Adjacent: 2 HP to you or an ally, 1/round per party','Tactical Command':'1 AP, Short range: an ally changes zones for free',
+ 'Quick Fix':'2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene)','Counter Attack':'reaction: a melee attack misses you, strike back','Healing Wave':'2 AP, Adjacent: 2 HP to you or an ally, 1/round per party','Tactical Command':'1 AP, Short range: an ally changes zones for free',
  'Unstoppable Charge':'change zones and attack for 4 AP total','Last Stand':'1/combat: at 0 HP, take a turn and stay at 1 HP','Arcane Shield':'2 AP, 1/combat: −2 damage per hit this combat','Elemental Storm':'3 AP, 1/session: one Fire Bolt on all foes in range',
  'Fast Move':'1/turn: change zones for 1 AP','Toughness':'1/combat: halve the damage from one hit','Sharp Mind':'+2 on Awareness rolls'}
 LIMIT={'Field Expert','Brutal Strike','Shadow Step','Last Stand','Arcane Shield','Elemental Storm','Toughness'}
@@ -214,7 +215,7 @@ def mission():
 '''
     s2=READ('“The gate swings open. Snip! A goblin has cut the brake rope. The cart creaks, leans forward, and leaves without you.”')+f'''
 <p>The heroes start one zone behind the cart. Each round they get 5 AP and act in any order. At the end of each round, <b>the cart rolls one zone</b>.</p>
-<p><b>To stop it:</b> as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.</p>
+<p><b>To stop it:</b> as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Riding / Driving / Piloting), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.</p>
 <p style="display: flex; align-items: center; gap: 7px"><b>Cake tiers</b><span style="display: inline-flex; gap: 4px">{BIG*5}</span><span>Every failed roll costs one. Roll 1d4:</span></p>
 <p><b>1</b> it lands on the mayor · <b>2</b> a dog has never been happier · <b>3</b> the brake lever comes off · <b>4</b> the Baroness attacks a wheel</p>
 <p style="color: #50678A"><b>Example turn:</b> Gerda changes zones (2 AP) and works the lever (2 AP). She rolls 3 + 4 = 7 vs 10: a fail. The mayor is wearing a tier.</p>'''

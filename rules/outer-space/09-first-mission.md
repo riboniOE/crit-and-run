@@ -39,7 +39,7 @@ Parking office scene 1 · → · Dock ship: round 1 · → · Open space ship: r
 
 The heroes start in the cargo bay. Each round they get 5 AP and act in any order. With no gravity, changing zones costs 3 AP (difficult terrain). After each round, **the ship drifts one zone**.
 
-**To save the ship:** as many successes as heroes, over all rounds, from anyone on the bridge, one zone up. 2 AP, any skill that fits, vs 10: start the engine (Technology), steer (Driving / Piloting), pull the stuck lever (Force), direct the crew (Leadership), spot the loose wire (Awareness). Then fly it back. Still drifting after round 3? It gets toasted.
+**To save the ship:** as many successes as heroes, over all rounds, from anyone on the bridge, one zone up. 2 AP, any skill that fits, vs 10: start the engine (Technology), steer (Riding / Driving / Piloting), pull the stuck lever (Force), direct the crew (Leadership), spot the loose wire (Awareness). Then fly it back. Still drifting after round 3? It gets toasted.
 
 **Ship parts** · ☐☐☐☐☐ · A fail costs one. Roll 1d4:
 

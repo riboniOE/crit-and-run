@@ -104,6 +104,9 @@
       {"id": "rationDay", "name": "Hardtack (Day)"},
       {"id": "spellbook", "name": "Tide book"},
       {"id": "waterskin", "name": "Water flask"}
+    ],
+    "legendaryWeapons": [
+      {"id": "northwind", "name": "Red Tide", "weapon": "sword", "special": "brutal", "legendary": "lifedrinker", "text": "Red Tide, a Legendary Cutlass: Brutal + Lifedrinker"}
     ]
   },
   "enemies": {

@@ -2,6 +2,36 @@
 
 Item numbers point to the project's backlog.
 
+## v1.10.0 · 27 December 2026
+
+**No more gaps in the rules** (items 175–189). A review found 15 rules that were missing an explanation, or that nothing in any setting used. All seven settings changed.
+
+**For players**
+
+- **Ending a condition** (176): 2 AP and a roll vs 10. Use Body + Resistance on yourself, or Mind + Medicine on an Adjacent ally.
+- **Skills** (175): Resistance now has that job. Riding joined Driving / Piloting in one Reflex skill, Riding / Driving / Piloting, so Body has five skills. Streetwise finds secret sellers (Social + Streetwise vs 10).
+- **Switching weapons** (188) is an Object Interaction: 2 AP, or 1 AP with Quick Hands.
+- **Damage Object** (177): Body + Force vs 10, or 15 if it's sturdy. A success breaks it. It also works in combat.
+- **Repairs** (178): a Repair Kit fixes an object with no roll, and Quick Fix can fix one too. Objects have no HP.
+- **Many targets** (179): one attack roll and one damage roll for all of them. A miss deals 0, bombs half. This is new for Elemental Storm and for enemies who attack a zone.
+- **Concealable and Silent** (181): Concealable gives Advantage on rolls to hide the weapon. With a Silent weapon, you stay Hidden if you miss from hiding.
+- **Unarmed** (186): Light, 2 AP, 1d2 damage, Max Aim 3.
+- **Aim** (187) counts for your next attack this turn, not later.
+- **Poison Vial** (185): your next weapon hit poisons.
+
+**For the GM**
+
+- **Legendary weapons** (180): every setting has one now, carried by its level 5 boss. Medieval: Northwind, a Longbow · Cyberpunk: Blackout, a Katana · Wild West: High Noon, a Revolver · Buccaneering: Red Tide, a Cutlass · Outer Space: Daybreak, a Laser sword · Folclore: Big River, a Canoe paddle · Nightmare: Lullaby, a Sword cane.
+- **Mindless** (182): Skeletons, Zombies and their versions in the other settings never give up at half HP.
+- **Flying** (183): the Harpy and its versions fly over difficult terrain, like the Giant bat. Melee reaches flying enemies in your zone.
+- **Fire damage** (184) is the level 1 magic attack, fire bombs and Burning.
+- **Lair actions** (179) always hit.
+- **Gadgets and plans** (189): a gadget works like any utility item for the scene. With a plan, one roll succeeds, or all heroes get Advantage on their next roll.
+
+In the simulator, fights are as hard as before: the chance that a hero drops moves by less than 1 point at every level.
+
+For apps: the skill `riding` is gone from `data/sheet.json`. If a saved hero has it, move the training to `drivingPiloting`. New: `legendaryWeapons` in `items.json`, `mindless` on two enemies, `unarmed` and `manyTargets` under `attack`, `switchWeapon` under `otherActions` and `abilityRulings` under `gm` in `rules.json`. `removeCondition` now has a roll for yourself and one for an ally.
+
 ## v1.9.0 · 27 December 2026
 
 **A seventh setting: Nightmare** (item 174). The core rules did not change.

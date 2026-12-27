@@ -60,6 +60,7 @@ FOES={'Giant rat':('Ship rat','Ship rats',None,None),
  'Necromancer':('Ghost ship captain','',"Ship's bell · Medium",'Traits: Summon (skeleton sailors), Second phase'),
  'Young dragon':('Sea dragon','',None,None),
  'Swamp hag':('Kraken','','Tentacles · Medium','Traits: Lair action (big wave: one zone is difficult terrain and Prone), Summon (ship rats)')}
+LEGEND=('Red Tide', 'Cutlass', 'Brutal', 'Lifedrinker')  # the Legendary weapon that the level 5 boss carries: name, weapon, Special benefit, Legendary benefit
 ENC={'Road ambush':'Boarding party','Wolf pack':'Monkey business','Crypt':'The sunken wreck','Goblin camp':'Gremlins in the hold','Cult ritual':'Calling the kraken','Spider nest':'Jungle trail','Sellswords':'Rival crew',
  'Brute and band':'Lunch on the island','Knife in the dark':'Price on your head','The labyrinth':'Narwhal cave','Haunted mill':'Fog at midnight','Harpy roost':'Siren rocks'}
 HEROES={'Brunna Oakhand':('Iron Marge','Boards first. Checks which ship later.'),'Nix Larkspur':('Finn Quickwater','It was in my pocket when I got here.'),'Mira Cinder':('Coral Nightingale','Predicts the weather. Then causes it.'),
@@ -83,7 +84,7 @@ def your_hero():
     i,j=gear.index('<li>'),gear.index('</ul>'); li=gear[i:j].strip().split('\n'); assert len(li)==20
     name=lambda x: re.search(r'<b>(.*?)\.</b>',x).group(1)
     new=sorted((x.replace(f'<b>{name(x)}.</b>',f'<b>{CONS[name(x)]}.</b>') for x in li),key=name); gear=gear[:i]+'\n'.join(new)+'\n'+gear[j:]
-    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; columns: 4; column-gap: 14px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.4px">')
+    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 10px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.4px">')
     for k,v in COINS.items(): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     k=gear.index('>Money<')-60; gear=gear[:k].replace('font-size: 10.5px; text-transform: uppercase; letter-spacing: .03em; margin-top: 0','font-size: 9.8px; text-transform: uppercase; letter-spacing: .02em; margin-top: 0')+gear[k:].replace('gap: 12px"><span>Money','gap: 9px"><span>Money',1).replace('width: 28px; height: 14px','width: 26px; height: 14px')
     gear=coins(gear); gear=sub(gear,'5 Bronze each','5 Coppers each')
@@ -126,7 +127,7 @@ def bestiary():
         a,tier,b,ow,os_=r.groups(); kind=lambda x: x.split('·')[1].split(',')[0].strip()
         if w: assert kind(w)==kind(ow),(k,w,ow)
         s=s.replace(r.group(0),f'<tr><th scope="row">{n}</th>{a}{tier}</td>{b}{w or ow}</td><td>{sp or os_}</td></tr>')
-    s=sub(s,'1d6 Silver','1d6 Pieces'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Doubloons'); s=sub(s,'2d6 Gold +','2d6 Doubloons +'); s=sub(s,'5d6 Gold,','5d6 Doubloons,')
+    s=sub(s,'1d6 Silver','1d6 Pieces'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Doubloons'); s=sub(s,'2d6 Gold +','2d6 Doubloons +'); s=sub(s,'5d6 Gold,','5d6 Doubloons,'); s=K.legend(s,FOES,LEGEND)
     save('PirateMonsters2',paint(s,True))
 
 def hero_words():

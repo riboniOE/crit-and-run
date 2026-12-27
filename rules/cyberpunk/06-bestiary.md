@@ -30,8 +30,8 @@ The city's enemies. Numbers come from each tier's template column, Threat from t
 | **Corp assassin** | Tough · 8 | Switchblade · Light | Starts Hidden. Its first hit each combat crits |
 | **Exo trooper** | Elite · 8 | Katana · Medium | Exosuit: Armor −3. Reflex Counter as a reaction |
 | **Synths & glitches** |  |  |  |
-| **Broken synth** | Minion · 1 | Work tools · Medium | Ignores Poisoned and Stunned |
-| **Reboot synth** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
+| **Broken synth** | Minion · 1 | Work tools · Medium | Mindless. Ignores Poisoned and Stunned |
+| **Reboot synth** | Weak · 2 | Fists · Light | Mindless. 1/combat at 0 HP: up at 1 HP, unless fire or a crit did it |
 | **Power leech** | Standard · 3 | Cables · Light | Hit: the target gets −1 AP next turn |
 | **Living hologram** | Standard · 3 | Static · Light | Normal weapons deal half damage; hacks and EMP deal full. An EMP tuner charges a weapon for the scene (2 AP). Switching off its projector ends it. Moves through walls |
 | **Nano swarm** | Elite · 8 | Cloud · Medium | Half damage from normal weapons. Heals half the damage it deals |
@@ -39,7 +39,7 @@ The city's enemies. Numbers come from each tier's template column, Threat from t
 | **Street punk** | Minion · 1 | Switchblade · Light | Moves without causing reactions (or Reach) |
 | **Street medic** | Weak · 2 | Steel pipe · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Chromed brute** | Standard · 3 | Chainsaw · Heavy | Below half HP: +1d4 damage |
-| **Siren drone** | Standard · 3 | Blades · Light | Flies. 1/combat, ad jingle: one hero is Stunned unless they beat 15 with Social + Insight |
+| **Siren drone** | Standard · 3 | Blades · Light | Flies over difficult terrain. 1/combat, ad jingle: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Vat giant** | Tough · 5 | Fists · Heavy | Its hits knock the target prone |
 | **Combat synth** | Elite · 8 | Fists · Heavy | Heals 2 HP each round unless it took fire damage |
 | **Charger mech** | Elite · 8 | Ram · Heavy | Charge: change zones and attack for 4 AP total |
@@ -64,9 +64,7 @@ The city's enemies. Numbers come from each tier's template column, Threat from t
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |
 
-### Loot · optional
-
-Roll once per defeated group.
+### Loot · optional · once per group
 
 **Minion, Weak:** 1d6 Halves
 
@@ -75,3 +73,5 @@ Roll once per defeated group.
 **Tough, Elite:** 2d6 Creds + 1 Regular consumable
 
 **Boss:** 5d6 Creds, and a Special weapon on 1–2 on 1d6
+
+**Dragon mech:** Blackout, a Legendary Katana: Swift + Overcharged

@@ -59,8 +59,10 @@ g++ -O3 -std=c++17 -o fight_sim fight_sim.cpp
 | `foe L=1` | Which enemies are harder or easier than their Threat says |
 | `wpn` | The weapons against each other |
 | `burst` | The guns with Burst against other guns. `ally=1.5` lets heroes also shoot a zone with allies in it, and `self=1` spares the shooter |
+| `silent` | A hero who hides after each attack, with and without a Silent weapon |
+| `storm` | Elemental Storm and the Hedge mage with one roll for all targets, and with a roll for each |
 | `sanity` | The Sanity rule of Nightmare, in boss fights and in missions with three fights. `oneshock=1` adds the GM's scare, and `rule=0` loses 1 for every new kind of Horror, the first idea |
 
-Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6. For Wild West and Outer Space, `guns=1` gives their guns to Outlaws, Deputies, Raiders and Station guards, and `bess=1` plays the last fight of their First Missions (with `scene3` or `vet`). For Folclore, `calm=2` lets heroes with a Trained skill use the peaceful way out (`calm=4` for Expert). For Nightmare, `san=5` turns Sanity on in the other tests.
+Options go at the end: `N=20000` is the number of fights, `aid=6` lets heroes use First Aid when they have AP to spare, and `kind=1` plays with one Initiative roll per kind of enemy, the rule until v1.5.6. For Wild West and Outer Space, `guns=1` gives their guns to Outlaws, Deputies, Raiders and Station guards, and `bess=1` plays the last fight of their First Missions (with `scene3` or `vet`). For Folclore, `calm=2` lets heroes with a Trained skill use the peaceful way out (`calm=4` for Expert). For Nightmare, `san=5` turns Sanity on in the other tests. To play the rules until v1.9.0: `oneroll=0` rolls for each target of a zone attack, `endcond=0` ends conditions with the best attribute, and `silent=0` turns Silent off.
 
 `second_sim.cpp` is a simpler simulator, written on its own. If both give the same numbers, the results can be trusted.

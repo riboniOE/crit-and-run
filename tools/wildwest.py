@@ -58,6 +58,7 @@ FOES={'Giant rat':('Prairie rat','Prairie rats',None,None),
  'Necromancer':('Crooked undertaker','','Shovel · Medium','Traits: Summon (skeleton cowpokes), Second phase'),
  'Young dragon':('Possessed locomotive','','Cowcatcher · Heavy','Traits: Lair action (boiler fire: 1d6 + Burning to a zone), Thick hide'),
  'Swamp hag':('Tar pit witch','',None,'Traits: Lair action (sticky tar: one zone is difficult terrain and Prone), Summon (prairie rats)')}
+LEGEND=('High Noon', 'Revolver', 'Reliable', 'Perfect Strike')  # the Legendary weapon that the level 5 boss carries: name, weapon, Special benefit, Legendary benefit
 ENC={'Road ambush':'Stagecoach ambush','Wolf pack':'Coyote pack','Crypt':'The ghost town','Goblin camp':'Jackalope burrow','Cult ritual':'Barn on fire','Spider nest':'Tarantula canyon','Sellswords':'Land grab',
  'Brute and band':'Lumber camp','Knife in the dark':'Dead or alive','The labyrinth':'Runaway steam bull','Haunted mill':'Midnight riders','Harpy roost':'Buzzard cliff'}
 HEROES={'Brunna Oakhand':('Big Dolores','Ended four bar fights. Started five.'),'Nix Larkspur':('Dusty Malone',"Fastest draw in town. It's a small town."),'Mira Cinder':('Madame Zuzu','Nothing up my sleeve. Check the hat.'),
@@ -81,7 +82,7 @@ def your_hero():
     i,j=gear.index('<li>'),gear.index('</ul>'); li=gear[i:j].strip().split('\n'); assert len(li)==20
     name=lambda x: re.search(r'<b>(.*?)\.</b>',x).group(1)
     new=sorted((x.replace(f'<b>{name(x)}.</b>',f'<b>{CONS[name(x)]}.</b>') for x in li),key=name); gear=gear[:i]+'\n'.join(new)+'\n'+gear[j:]
-    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; columns: 4; column-gap: 14px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap">')
+    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 10px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap">')
     for k,v in COINS.items(): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=dollars(gear); gear=sub(gear,'5 Bronze each','5 Dimes each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
@@ -124,7 +125,7 @@ def bestiary():
         a,tier,b,ow,os_=r.groups(); kind=lambda x: x.split('·')[1].split(',')[0].strip()
         if w: assert kind(w)==kind(ow),(k,w,ow)
         s=s.replace(r.group(0),f'<tr><th scope="row">{n}</th>{a}{tier}</td>{b}{w or ow}</td><td>{sp or os_}</td></tr>')
-    s=sub(s,'1d6 Silver','1d6 Halves'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> $1d6'); s=sub(s,'2d6 Gold +','$2d6 +'); s=sub(s,'5d6 Gold,','$5d6,')
+    s=sub(s,'1d6 Silver','1d6 Halves'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> $1d6'); s=sub(s,'2d6 Gold +','$2d6 +'); s=sub(s,'5d6 Gold,','$5d6,'); s=K.legend(s,FOES,LEGEND)
     save('WestMonsters2',paint(s,True))
 
 def hero_words():

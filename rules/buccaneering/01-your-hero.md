@@ -19,7 +19,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Lvl | Buccaneer · (frontline) | Scoundrel · (stealth & precision) | Stormcaller · (magic) | Captain · (support) | Shipwright · (tech & utility) |
 |---|---|---|---|---|---|
 | **1** | ☐ **Hold the Deck.** Allies in your zone: +1 Defense | ☐ **Dirty Trick.** Hidden, or an ally in the target's zone: +1 damage | ☐ **Ghost Fire.** 3 AP magic, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **All Hands.** 2 AP, 1/turn: allies at Short range get +2 next roll | ☐ **Old Sea Dog.** 1/scene: +2 Technology, Medicine or Crafting |
-| **2 +5 HP** | ☐ **Broadside.** 1/combat: +1d6 damage on a hit | ☐ **Rope Swing.** 1/combat: move without causing reactions | ☐ **Shell Phone.** Speak mind to mind with allies at Short range | ☐ **Not Dead Yet.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
+| **2 +5 HP** | ☐ **Broadside.** 1/combat: +1d6 damage on a hit | ☐ **Rope Swing.** 1/combat: move without causing reactions | ☐ **Shell Phone.** Speak mind to mind with allies at Short range | ☐ **Not Dead Yet.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Right Back at Ye.** *reaction* A melee attack misses you: strike back | ☐ **Sticky Fingers.** Object Interaction costs 1 AP | ☐ **Healing Tide.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **Hard to Port.** 1 AP, Short range: an ally changes zones for free | ☐ **Barrel of Tricks.** 2 AP, 1/combat: create a small useful device |
 | **4 +5 HP** | ☐ **Boarding Rush.** Change zones and attack for 4 AP total | ☐ **Slippery Eel.** *reaction* 1/combat: avoid one attack completely | ☐ **Fog Cloak.** 2 AP, 1/combat: this fight, −2 damage per hit | ☐ **Sea Shanty.** 2 AP, 1/combat: extra All Hands, with Advantage | ☐ **Spot the Leak.** Analyze a target: allies get +1 vs it for a round |
 | **5 +5 HP** | ☐ **Unsinkable.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **X Marks the Spot.** 1/combat: turn a hit into a crit, then double it | ☐ **Perfect Storm.** 3 AP, 1/session: one Ghost Fire on all foes in range | ☐ **Full Sail.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **Meant to Do That.** 0 AP, 1/session: reveal a plan, big advantage |
@@ -45,13 +45,12 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Grappling | ☐ | ☐ | ☐ |
 | Melee Attack | ☐ | ☐ | ☐ |
 | Resistance | ☐ | ☐ | ☐ |
-| Riding | ☐ | ☐ | ☐ |
 
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
 | Dodge | ☐ | ☐ | ☐ |
-| Driving / Piloting | ☐ | ☐ | ☐ |
+| Riding / Driving / Piloting | ☐ | ☐ | ☐ |
 | Ranged Attack | ☐ | ☐ | ☐ |
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
@@ -96,11 +95,11 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Mermaid's Tears.** heal 3d6 ●●●
 - ☐ **Parrot Feather.** reroll a fail ●●●
 - ☐ **Powder Keg.** 3d6 + Burning ●●●
-- ☐ **Puffer Poison.** Poisons on hit ●●
+- ☐ **Puffer Poison.** next hit poisons ●●
 - ☐ **Seaweed Wrap.** ends Burning ●
 - ☐ **Signal Flare.** Stunned ●●
 - ☐ **Surgeon's Tonic.** heal 2d6 ●●
-- ☐ **Tar and Planks.** 2d6 to machines ●●
+- ☐ **Tar and Planks.** fixes an object ●●
 - ☐ **Turtle Soup.** +2 Body ●●
 
 | Melee · Light 5 D · Medium 15 D · Heavy 50 D | AP | DMG | Max Aim | Type |

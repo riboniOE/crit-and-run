@@ -111,6 +111,9 @@
       {"id": "tinderbox", "name": "Lighter"},
       {"id": "torch", "name": "Flare"},
       {"id": "waterskin", "name": "Flask"}
+    ],
+    "legendaryWeapons": [
+      {"id": "northwind", "name": "Daybreak", "weapon": "sword", "legendary": "guardian", "text": "Daybreak, a Legendary Laser sword: Piercing + Guardian"}
     ]
   },
   "enemies": {

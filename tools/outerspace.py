@@ -58,6 +58,7 @@ FOES={'Giant rat':('Cargo rat','Cargo rats',None,None),
  'Necromancer':('Ghost ship captain','','Gravity staff · Medium','Traits: Summon (space skeletons), Second phase'),
  'Young dragon':('Star dragon','',None,None),
  'Swamp hag':('Slime Empress','','Slime whip · Medium','Traits: Lair action (sticky slime: one zone is difficult terrain and Prone), Summon (cargo rats)')}
+LEGEND=('Daybreak', 'Laser sword', 'Piercing', 'Guardian')  # the Legendary weapon that the level 5 boss carries: name, weapon, Special benefit, Legendary benefit
 ENC={'Road ambush':'Dock ambush','Wolf pack':'Howling moon','Crypt':'The silent ship','Goblin camp':'Engine gremlins','Cult ritual':'Comet night','Spider nest':'Crystal cave','Sellswords':'Hired trouble',
  'Brute and band':'Quarry planet','Knife in the dark':'One of you is fake','The labyrinth':'Maze asteroid','Haunted mill':'Void station','Harpy roost':'Jellyfish reef'}
 HEROES={'Brunna Oakhand':('Orla Ironmoon','Brought a shield to a laser fight. Won.'),'Nix Larkspur':('Zip Calder','It was missing when I got here.'),'Mira Cinder':('Luma Vey','Knows what you think. Would rather not.'),
@@ -82,7 +83,7 @@ def your_hero():
     i,j=gear.index('<li>'),gear.index('</ul>'); li=gear[i:j].strip().split('\n'); assert len(li)==20
     name=lambda x: re.search(r'<b>(.*?)\.</b>',x).group(1)
     new=sorted((x.replace(f'<b>{name(x)}.</b>',f'<b>{CONS[name(x)]}.</b>') for x in li),key=name); gear=gear[:i]+'\n'.join(new)+'\n'+gear[j:]
-    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; columns: 4; column-gap: 14px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.6px">')
+    gear=sub(gear,'<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 10px">','<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; justify-content: space-between; white-space: nowrap; font-size: 9.6px">')
     for k,v in COINS.items(): gear=sub(gear,f'gap: 4px">{k}<span',f'gap: 4px">{v}<span')
     gear=stars(gear); gear=sub(gear,'5 Bronze each','5 Comets each')
     i,j=gear.index('<div style="display: flex; flex-direction: column; gap: 6px">'),gear.index('<td colspan="5"')
@@ -127,7 +128,7 @@ def bestiary():
         a,tier,b,ow,os_=r.groups(); kind=lambda x: x.split('·')[1].split(',')[0].strip()
         if w: assert kind(w)==kind(ow),(k,w,ow)
         s=s.replace(r.group(0),f'<tr><th scope="row">{n}</th>{a}{tier}</td>{b}{w or ow}</td><td>{sp or os_}</td></tr>')
-    s=sub(s,'1d6 Silver','1d6 Moons'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Stars'); s=sub(s,'2d6 Gold +','2d6 Stars +'); s=sub(s,'5d6 Gold,','5d6 Stars,')
+    s=sub(s,'1d6 Silver','1d6 Moons'); s=sub(s,'<b>Standard:</b> 1d6 Gold','<b>Standard:</b> 1d6 Stars'); s=sub(s,'2d6 Gold +','2d6 Stars +'); s=sub(s,'5d6 Gold,','5d6 Stars,'); s=K.legend(s,FOES,LEGEND)
     save('SpaceMonsters2',paint(s,True))
 
 def hero_words():
@@ -172,7 +173,7 @@ def mission():
 '''
     s2=READ('“The key turns. The lights come on. The gravity goes off. Then the parking clamps open, and the old ship starts to drift, tail first, toward the sun.”')+f'''
 <p>The heroes start in the cargo bay. Each round they get 5 AP and act in any order. With no gravity, changing zones costs 3 AP (difficult terrain). After each round, <b>the ship drifts one zone</b>.</p>
-<p><b>To save the ship:</b> as many successes as heroes, over all rounds, from anyone on the bridge, one zone up. 2 AP, any skill that fits, vs 10: start the engine (Technology), steer (Driving / Piloting), pull the stuck lever (Force), direct the crew (Leadership), spot the loose wire (Awareness). Then fly it back. Still drifting after round 3? It gets toasted.</p>
+<p><b>To save the ship:</b> as many successes as heroes, over all rounds, from anyone on the bridge, one zone up. 2 AP, any skill that fits, vs 10: start the engine (Technology), steer (Riding / Driving / Piloting), pull the stuck lever (Force), direct the crew (Leadership), spot the loose wire (Awareness). Then fly it back. Still drifting after round 3? It gets toasted.</p>
 <p style="display: flex; align-items: center; gap: 7px"><b style="white-space: nowrap">Ship parts</b><span style="display: inline-flex; gap: 4px">{BIG*5}</span><span>A fail costs one. Roll 1d4:</span></p>
 <p><b>1</b> a wing says goodbye · <b>2</b> the horn comes off, still honking · <b>3</b> a door leaves without you · <b>4</b> the coffee machine escapes</p>
 <p style="color: #50678A"><b>Example turn:</b> Pim floats to the bridge (3 AP) and starts the engine (2 AP). A roll of 3 + 4 = 7 vs 10: a fail. Goodbye, wing.</p>'''

@@ -54,7 +54,7 @@ Already counted: Health Boost, Attribute Growth
 
 **Circle the Herd:** allies in your zone get +1 Defense
 
-**Quick Fix:** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene)
+**Quick Fix:** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene)
 
 **Happy Ending:** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party
 

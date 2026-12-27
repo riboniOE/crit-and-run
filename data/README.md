@@ -44,6 +44,7 @@ To load a setting, read the main files first. Then go through its file, such as 
 
 Some settings have something special:
 
+- **Every setting:** the boss `youngDragon` carries the setting's own Legendary weapon. It is in `legendaryWeapons` in `items.json`, always with the id `northwind`, but with another name, weapon and benefits.
 - **Every setting in this folder:** one gun has the tag `burst` and hits everyone in the zone, allies too. It is `throwingAxe` in Cyberpunk, Wild West, Outer Space and Nightmare, `crossbow` in Buccaneering, and `heavyCrossbow` in Folclore. Its entry has its own numbers, and a ready-made hero who carries it has a new `expected`.
 - **Folclore:** `heavyCrossbow` is a Medium weapon that fills one slot, not two. A hero who picks a second weapon there carries too much in the other settings.
 - **Wild West and Outer Space:** the enemies `bandit` and `townGuard` have guns. They attack at Short range, as their `text` says, and `townGuard` loses the tag `reach`.

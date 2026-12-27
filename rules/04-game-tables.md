@@ -64,7 +64,7 @@ Only weapons have a rarity, and they stay Light, Medium or Heavy. Most heroes us
 | **Special** | 1 Special | 3–5 | +500 coins |
 | **Legendary** | 1 Special + 1 Legendary | 5 | +5000 coins, rarely sold |
 
-No benefit drops an AP cost below 1. Legendary weapons are unique and named, like Northwind.
+No benefit drops an AP cost below 1. Legendary weapons are unique and named. Each setting has one, and its level 5 boss carries it (Bestiary).
 
 | Legendary | Effect |
 |---|---|
@@ -107,3 +107,5 @@ Prices are on Your Hero. A mission pays each hero about 50 coins × their level.
 **Talk a wary guard down:** Social + Persuasion *vs 15*
 
 **Lie to a suspicious official:** Social + Deception *vs their Insight*
+
+**Find a secret seller:** Social + Streetwise *vs 10*

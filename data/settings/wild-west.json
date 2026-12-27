@@ -104,6 +104,9 @@
       {"id": "spellbook", "name": "Trick deck"},
       {"id": "tinderbox", "name": "Matches"},
       {"id": "waterskin", "name": "Canteen"}
+    ],
+    "legendaryWeapons": [
+      {"id": "northwind", "name": "High Noon", "weapon": "javelin", "special": "reliable", "legendary": "perfectStrike", "text": "High Noon, a Legendary Revolver: Reliable + Perfect Strike"}
     ]
   },
   "enemies": {

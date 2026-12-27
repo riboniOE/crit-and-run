@@ -19,7 +19,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Lvl | Star Knight · (frontline) | Smuggler · (stealth & precision) | Psychic · (mind magic) | Captain · (support) | Mechanic · (tech & utility) |
 |---|---|---|---|---|---|
 | **1** | ☐ **Energy Wall.** Allies in your zone: +1 Defense | ☐ **Cheap Shot.** Hidden, or an ally in the target's zone: +1 damage | ☐ **Solar Flare.** 3 AP magic, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **All Hands.** 2 AP, 1/turn: allies at Short range get +2 next roll | ☐ **Read the Manual.** 1/scene: +2 Technology, Medicine or Crafting |
-| **2 +5 HP** | ☐ **Meteor Strike.** 1/combat: +1d6 damage on a hit | ☐ **Vanish.** 1/combat: move without causing reactions | ☐ **Mind Link.** Speak mind to mind with allies at Short range | ☐ **That's an Order.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
+| **2 +5 HP** | ☐ **Meteor Strike.** 1/combat: +1d6 damage on a hit | ☐ **Vanish.** 1/combat: move without causing reactions | ☐ **Mind Link.** Speak mind to mind with allies at Short range | ☐ **That's an Order.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Return to Sender.** *reaction* A melee attack misses you: strike back | ☐ **Sticky Fingers.** Object Interaction costs 1 AP | ☐ **Healing Hum.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **New Course.** 1 AP, Short range: an ally changes zones for free | ☐ **Handy Gizmo.** 2 AP, 1/combat: create a small useful device |
 | **4 +5 HP** | ☐ **Rocket Charge.** Change zones and attack for 4 AP total | ☐ **Lucky Dodge.** *reaction* 1/combat: avoid one attack completely | ☐ **Mind Shield.** 2 AP, 1/combat: this fight, −2 damage per hit | ☐ **Captain's Speech.** 2 AP, 1/combat: extra All Hands with Advantage | ☐ **Find the Flaw.** Analyze a target: allies get +1 vs it for a round |
 | **5 +5 HP** | ☐ **Not Today.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **One in a Million.** 1/combat: turn a hit into a crit, then double it | ☐ **Supernova.** 3 AP, 1/session: one Solar Flare on all foes in range | ☐ **Full Power.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **Plan Z.** 0 AP, 1/session: reveal a plan, gain a major advantage |
@@ -45,13 +45,12 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Grappling | ☐ | ☐ | ☐ |
 | Melee Attack | ☐ | ☐ | ☐ |
 | Resistance | ☐ | ☐ | ☐ |
-| Riding | ☐ | ☐ | ☐ |
 
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
 | Dodge | ☐ | ☐ | ☐ |
-| Driving / Piloting | ☐ | ☐ | ☐ |
+| Riding / Driving / Piloting | ☐ | ☐ | ☐ |
 | Ranged Attack | ☐ | ☐ | ☐ |
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
@@ -87,7 +86,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Brain Candy.** +2 Mind ●●
 - ☐ **Comet Bomb.** 2d4 + Frozen ●●
 - ☐ **Door Popper.** +2 break-in ●
-- ☐ **Duct Tape.** 2d6 to machines ●●
+- ☐ **Duct Tape.** fixes an object ●●
 - ☐ **Fog Canister.** gives cover ●
 - ☐ **Frost Gel.** ends Burning ●
 - ☐ **Healing Foam.** heal 2d6 ●●
@@ -98,7 +97,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Party Punch.** +2 Social ●
 - ☐ **Plasma Grenade.** 3d6 + Burning ●●●
 - ☐ **Pocket Sun.** Stunned ●●
-- ☐ **Slug Slime.** Poisons on hit ●●
+- ☐ **Slug Slime.** next hit poisons ●●
 - ☐ **Smart Bandage.** heal 1d6 ●
 - ☐ **Triple Espresso.** +4 AP next turn ●●●
 - ☐ **Zip Juice.** +2 Reflex ●●

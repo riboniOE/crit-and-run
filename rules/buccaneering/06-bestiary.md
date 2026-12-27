@@ -30,8 +30,8 @@ The enemies of the seven seas. Numbers come from each tier's template column, Th
 | **Pirate hunter** | Tough · 8 | Dirk · Light | Starts Hidden. Its first hit each combat crits |
 | **Iron diver** | Elite · 8 | Cutlass · Medium | Diving suit: Armor −3. Right Back at Ye as a reaction |
 | **Drowned crew** |  |  |  |
-| **Skeleton sailor** | Minion · 1 | Rusty cutlass · Medium | Ignores Poisoned and Stunned |
-| **Drowned sailor** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
+| **Skeleton sailor** | Minion · 1 | Rusty cutlass · Medium | Mindless. Ignores Poisoned and Stunned |
+| **Drowned sailor** | Weak · 2 | Fists · Light | Mindless. 1/combat at 0 HP: up at 1 HP, unless fire or a crit did it |
 | **Barnacle ghoul** | Standard · 3 | Claws · Light | Hit: the target gets −1 AP next turn |
 | **Ship's ghost** | Standard · 3 | Touch · Light | Normal weapons deal half damage; magic and blessed ones deal full. A Blessed compass blesses a weapon for the scene (2 AP). Ending its haunting banishes it. Moves through walls |
 | **Living fog** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
@@ -39,7 +39,7 @@ The enemies of the seven seas. Numbers come from each tier's template column, Th
 | **Ship gremlin** | Minion · 1 | Fork · Light | Moves without causing reactions (or Reach) |
 | **Gremlin cook** | Weak · 2 | Ladle · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Shark pirate** | Standard · 3 | Anchor · Heavy | Below half HP: +1d4 damage |
-| **Siren** | Standard · 3 | Talons · Light | Flies. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
+| **Siren** | Standard · 3 | Talons · Light | Flies over difficult terrain. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Island giant** | Tough · 5 | Palm tree · Heavy | Its hits knock the target prone |
 | **Seaweed giant** | Elite · 8 | Wet fists · Heavy | Heals 2 HP each round unless it took fire damage |
 | **Narwhal knight** | Elite · 8 | Horn · Heavy | Charge: change zones and attack for 4 AP total |
@@ -64,9 +64,7 @@ The enemies of the seven seas. Numbers come from each tier's template column, Th
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |
 
-### Loot · optional
-
-Roll once per defeated group.
+### Loot · optional · once per group
 
 **Minion, Weak:** 1d6 Pieces
 
@@ -75,3 +73,5 @@ Roll once per defeated group.
 **Tough, Elite:** 2d6 Doubloons + 1 Regular consumable
 
 **Boss:** 5d6 Doubloons, and a Special weapon on 1–2 on 1d6
+
+**Sea dragon:** Red Tide, a Legendary Cutlass: Brutal + Lifedrinker

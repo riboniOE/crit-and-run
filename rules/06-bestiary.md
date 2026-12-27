@@ -28,8 +28,8 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template c
 | **Assassin** | Tough · 8 | Dagger · Light | Starts Hidden. Its first hit each combat crits |
 | **Knight** | Elite · 8 | Sword · Medium | Plate: Armor −3. Counter Attack as a reaction |
 | **Undead** |  |  |  |
-| **Skeleton** | Minion · 1 | Sword · Medium | Ignores Poisoned and Stunned |
-| **Zombie** | Weak · 2 | Fists · Light | 1/combat at 0 HP: stands up with 1 HP, unless fire or a crit dropped it |
+| **Skeleton** | Minion · 1 | Sword · Medium | Mindless. Ignores Poisoned and Stunned |
+| **Zombie** | Weak · 2 | Fists · Light | Mindless. 1/combat at 0 HP: up at 1 HP, unless fire or a crit did it |
 | **Ghoul** | Standard · 3 | Claws · Light | Hit: the target gets −1 AP next turn |
 | **Ghost** | Standard · 3 | Touch · Light | Normal weapons deal half damage; magic and blessed ones deal full. A Holy symbol blesses a weapon for the scene (2 AP). Ending its haunting banishes it. Moves through walls |
 | **Wraith** | Elite · 8 | Touch · Medium | Half damage from normal weapons. Heals half the damage it deals |
@@ -37,7 +37,7 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template c
 | **Goblin** | Minion · 1 | Dagger · Light | Moves without causing reactions (or Reach) |
 | **Goblin shaman** | Weak · 2 | Staff · Medium | 1/combat, 2 AP: an ally heals 2d6 |
 | **Orc warrior** | Standard · 3 | Greataxe · Heavy | Below half HP: +1d4 damage |
-| **Harpy** | Standard · 3 | Talons · Light | Flies. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
+| **Harpy** | Standard · 3 | Talons · Light | Flies over difficult terrain. 1/combat, song: one hero is Stunned unless they beat 15 with Social + Insight |
 | **Ogre** | Tough · 5 | Club · Heavy | Its hits knock the target prone |
 | **Troll** | Elite · 8 | Claws · Heavy | Heals 2 HP each round unless it took fire damage |
 | **Minotaur** | Elite · 8 | Greataxe · Heavy | Charge: change zones and attack for 4 AP total |
@@ -62,9 +62,7 @@ GM ONLY · The medieval pack's enemies. Numbers come from each tier's template c
 | **7** | **Cowardly** | Flees at half HP (−1 Threat) |
 | **8** | **Leader** | Allies in its zone get +1 to hit |
 
-### Loot · optional
-
-Roll once per defeated group.
+### Loot · optional · once per group
 
 **Minion, Weak:** 1d6 Silver
 
@@ -73,3 +71,5 @@ Roll once per defeated group.
 **Tough, Elite:** 2d6 Gold + 1 Regular consumable
 
 **Boss:** 5d6 Gold, and a Special weapon on 1–2 on 1d6
+
+**Young dragon:** Northwind, a Legendary Longbow: Piercing + Ghost Step

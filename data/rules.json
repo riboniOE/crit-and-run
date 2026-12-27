@@ -28,12 +28,12 @@
   "bonuses": {"text": "Different abilities add up; the same one from two heroes doesn't."},
   "actions": [
     {"id": "move", "name": "Move", "modes": ["dungeonCrawling", "combat"], "text": "Free in your zone · 2 to the next one", "ap": {"sameZone": 0, "changeZone": 2}},
-    {"id": "objectInteraction", "name": "Object Interaction", "modes": ["dungeonCrawling", "combat"], "text": "Simple, no roll: open, grab, press", "ap": 2, "roll": false},
+    {"id": "objectInteraction", "name": "Object Interaction", "modes": ["dungeonCrawling", "combat"], "text": "No roll: open, grab, press, switch weapon", "ap": 2, "roll": false},
     {"id": "useSkill", "name": "Use Skill", "modes": ["dungeonCrawling", "combat"], "text": "Risky, needs a roll: hack, climb, treat", "ap": 2, "roll": "skill"},
     {"id": "useConsumable", "name": "Use Consumable", "modes": ["dungeonCrawling", "combat"], "text": "On you, an Adjacent ally, or thrown", "ap": 2},
-    {"id": "damageObject", "name": "Damage Object", "modes": ["dungeonCrawling"], "text": "Break or destroy something", "ap": 3},
+    {"id": "damageObject", "name": "Damage Object", "modes": ["dungeonCrawling", "combat"], "text": "Body + Force vs 10 (sturdy: 15) breaks it", "ap": 3, "roll": "1d20 + body + skills.force", "difficulty": {"default": 10, "sturdy": 15}},
     {"id": "attack", "name": "Attack", "modes": ["combat"], "text": "Roll vs Defense · as often as AP allows", "ap": {"light": 2, "medium": 3, "heavy": 3}, "roll": "attack"},
-    {"id": "aim", "name": "Aim", "modes": ["combat"], "text": "+1 crit range for your next attack", "ap": 1, "repeat": true},
+    {"id": "aim", "name": "Aim", "modes": ["combat"], "text": "+1 crit range, next attack this turn", "ap": 1, "repeat": true},
     {"id": "analyze", "name": "Analyze", "modes": ["combat"], "text": "Study a target or problem (below)", "ap": 2, "roll": "analyze"},
     {"id": "moraleAction", "name": "Morale Action", "modes": ["combat"], "text": "Help an ally or pressure a foe (below)", "ap": {"min": 1, "max": 3}, "roll": "morale"},
     {"id": "reload", "name": "Reload", "modes": ["combat"], "text": "Reload a weapon that needs it", "ap": 1}
@@ -41,7 +41,8 @@
   "otherActions": [
     {"id": "standUp", "name": "Stand up", "ap": 1, "removes": "prone", "text": "until you stand (1 AP)"},
     {"id": "clearJam", "name": "Clear a jammed weapon", "ap": 2, "alsoReloads": true, "text": "the weapon jams (2 AP to clear and reload)"},
-    {"id": "removeCondition", "name": "Remove a condition", "ap": 2, "roll": "skill", "text": "2 AP + a roll ends one on you or an Adjacent ally."},
+    {"id": "switchWeapon", "name": "Switch weapons", "ap": 2, "countsAs": "objectInteraction", "text": "Switching weapons is an Object Interaction."},
+    {"id": "removeCondition", "name": "Remove a condition", "ap": 2, "roll": {"self": "1d20 + body + skills.resistance", "ally": "1d20 + mind + skills.medicine"}, "text": "2 AP and a roll vs 10 ends one: Body + Resistance on yourself, Mind + Medicine on an Adjacent ally.", "difficulty": 10, "range": "adjacent"},
     {"id": "firstAid", "name": "First Aid", "ap": 2, "roll": "1d20 + firstAid", "difficulty": 10, "range": "adjacent", "effect": {"downed": "wakes at 1 HP", "otherwise": {"heal": "1d4"}}, "text": "Adjacent ally, Mind + Medicine vs 10. A downed hero wakes at 1 HP, otherwise heal 1d4."},
     {"id": "hide", "name": "Hide", "ap": 2, "roll": "1d20 + reflex + skills.stealth", "difficulty": 10, "needs": "cover or darkness, and no enemy in your zone", "gives": "hidden", "text": "Stealth vs 10 (2 AP), with cover or darkness and no enemy in your zone."},
     {"id": "grapple", "name": "Grapple", "ap": 3, "roll": "1d20 + body + skills.grappling", "against": "defense", "needsFreeHand": false, "text": "3 AP, 1d20 + Body + Grappling vs Defense, no free hand needed. On a hit the target can't change zones and has Disadvantage to attack anyone else. Breaking free: 2 AP and an opposed roll."},
@@ -72,7 +73,14 @@
     "ranged": {"roll": "1d20 + reflex + skills.rangedAttack", "damage": "weapon + reflex"},
     "magic": {"roll": "1d20 + mind + skills.knowledge", "damage": "as the ability says"},
     "lightWeapons": {"text": "Light weapons add the attribute to damage only on your first hit each turn."},
-    "aim": {"apEach": 1, "max": "the weapon's aimMax", "critFromByAim": {"0": 20, "1": 19, "2": 18, "3": 17}, "appliesTo": "your next attack"},
+    "unarmed": {"type": "light", "ap": 2, "damage": "1d2", "damageBonus": 0, "attribute": "body", "skill": "meleeAttack", "aimMax": 3, "critFrom": 17, "range": "adjacent", "text": "Unarmed: Light, 2 AP, 1d2, Max Aim 3."},
+    "manyTargets": {
+      "attackRolls": 1,
+      "damageRolls": 1,
+      "onMiss": {"default": "no damage", "bombs": "half damage"},
+      "text": "Many targets: one attack roll, one damage roll for all. A miss deals 0, bombs half."
+    },
+    "aim": {"apEach": 1, "max": "the weapon's aimMax", "critFromByAim": {"0": 20, "1": 19, "2": 18, "3": 17}, "appliesTo": "your next attack this turn"},
     "critical": {"when": "natural 20, or a d20 inside your Aim range", "alwaysHits": true, "damageDice": "all rolled twice, extra dice from abilities too", "bodyPart": "only if you aimed", "text": "automatic hit, roll all damage dice twice; if you Aimed, roll Body Parts."},
     "naturalOne": {"alwaysMisses": true, "melee": "you fall prone", "ranged": "the weapon jams (2 AP to clear and reload)", "magic": "a side effect (GM's call)", "text": "always a miss. Melee: you fall prone · ranged: the weapon jams (2 AP to clear and reload) · magic: a side effect (GM's call)."}
   },
@@ -86,7 +94,7 @@
     {"id": "prone", "name": "Prone", "effect": {"meleeAgainstYou": "advantage", "cannotChangeZones": true}, "ends": "when you stand up (1 AP)", "text": "until you stand (1 AP): no changing zones, melee on you gets Advantage"},
     {"id": "hidden", "name": "Hidden", "effect": {"targetable": false, "nextAttack": "advantage"}, "ends": "when you lose the cover or darkness, an enemy enters your zone, you attack or you make noise", "text": "can't be targeted; Advantage on your next attack."}
   ],
-  "conditionsEnd": {"text": "2 AP + a roll ends one on you or an Adjacent ally. The last three end after your next turn."},
+  "conditionsEnd": {"text": "2 AP and a roll vs 10 ends one: Body + Resistance on yourself, Mind + Medicine on an Adjacent ally. The last three end after your next turn."},
   "zeroHp": {
     "state": "unconscious and stable",
     "diesWhen": ["hit while down", "damage over time while down, at the end of the next round"],
@@ -173,6 +181,10 @@
       {"question": "What if it fails?", "text": "Name the risk before the roll. A fail costs time, makes noise, breaks a tool, or succeeds with a complication. Retry only with a new approach."},
       {"question": "Which skill?", "text": "The player describes the approach and picks one. Veto only if it clearly doesn't fit."},
       {"question": "How long does it last?", "text": "Conditions and body part effects end after the target's next turn. Burning, Prone, Hidden and scene bonuses last longer (How To Play)."}
+    ],
+    "abilityRulings": [
+      {"ability": "deployGadget", "text": "it works like any utility item, for this scene."},
+      {"ability": "masterPlan", "text": "one roll succeeds, or all heroes get Advantage on their next roll."}
     ]
   },
   "optionalRules": [

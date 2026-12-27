@@ -37,7 +37,7 @@ The **Baroness** is the baker's goose: proud, loud and not for sale. How do the 
 
 The heroes start one zone behind the cart. Each round they get 5 AP and act in any order. At the end of each round, **the cart rolls one zone**.
 
-**To stop it:** as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Driving), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.
+**To stop it:** as many successes as heroes, over all rounds, from anyone in the cart's zone. 2 AP, any skill that fits, vs 10: brake lever (Technology), hold it back (Force), steer (Riding / Driving / Piloting), clear the road (Leadership), spot the loose wheel (Awareness), or jump aboard (Acrobatics) and also ride along for free. Once it stops, you roll it safely to the square.
 
 **Cake tiers** · ☐☐☐☐☐ · Every failed roll costs one. Roll 1d4:
 

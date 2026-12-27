@@ -19,7 +19,7 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Lvl | Brawler · (frontline) | Gunslinger · (stealth & precision) | Conjurer · (magic) | Sheriff · (support) | Inventor · (tech & utility) |
 |---|---|---|---|---|---|
 | **1** | ☐ **Stand Behind Me.** Allies in your zone: +1 Defense | ☐ **Easy Target.** Hidden, or an ally in the target's zone: +1 damage | ☐ **Flaming Ace.** 3 AP magic, Medium range: 1d6 + 1 + Mind; Aim 2 | ☐ **Posse Up.** 2 AP, 1/turn: allies at Short range get +2 next roll | ☐ **Jack of All Trades.** 1/scene: +2 Technology, Medicine or Crafting |
-| **2 +5 HP** | ☐ **Haymaker.** 1/combat: +1d6 damage on a hit | ☐ **Slip Away.** 1/combat: move without causing reactions | ☐ **Mind Reading.** Speak mind to mind with allies at Short range | ☐ **On Your Feet.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: repair or heal 1d4 (1/target/scene) |
+| **2 +5 HP** | ☐ **Haymaker.** 1/combat: +1d6 damage on a hit | ☐ **Slip Away.** 1/combat: move without causing reactions | ☐ **Mind Reading.** Speak mind to mind with allies at Short range | ☐ **On Your Feet.** 2 AP, 1/combat: an ally at Short range heals 1d4 | ☐ **Quick Fix.** 2 AP, Adjacent: fix an item or heal 1d4 (1/target/scene) |
 | **3 +5 HP** | ☐ **Counter Punch.** *reaction* A melee attack misses you: strike back | ☐ **Quick Draw.** Object Interaction costs 1 AP | ☐ **Miracle Cure.** 2 AP, Adjacent: 2 HP to you or an ally, 1/round per party | ☐ **Move It.** 1 AP, Short range: an ally changes zones for free | ☐ **Contraption.** 2 AP, 1/combat: create a small useful device |
 | **4 +5 HP** | ☐ **Stampede.** Change zones and attack for 4 AP total | ☐ **Near Miss.** *reaction* 1/combat: avoid one attack completely | ☐ **Smoke and Mirrors.** 2 AP, 1/combat: this fight, −2 damage per hit | ☐ **Big Speech.** 2 AP, 1/combat: extra Posse Up that gives Advantage | ☐ **Loose Screw.** Analyze a target: allies get +1 vs it for a round |
 | **5 +5 HP** | ☐ **Still Standing.** 1/combat: at 0 HP, take a turn and stay at 1 HP | ☐ **Dead Shot.** 1/combat: turn a hit into a crit, then double it | ☐ **Full House.** 3 AP, 1/session: one Flaming Ace on all foes in range | ☐ **Giddy Up.** 1 AP, 1/turn, Short range: an ally gets +1 AP next turn | ☐ **Told You So.** 0 AP, 1/session: reveal a plan, gain a major advantage |
@@ -45,13 +45,12 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 | Grappling | ☐ | ☐ | ☐ |
 | Melee Attack | ☐ | ☐ | ☐ |
 | Resistance | ☐ | ☐ | ☐ |
-| Riding | ☐ | ☐ | ☐ |
 
 | Reflex | T | E | M |
 |---|---|---|---|
 | Acrobatics | ☐ | ☐ | ☐ |
 | Dodge | ☐ | ☐ | ☐ |
-| Driving / Piloting | ☐ | ☐ | ☐ |
+| Riding / Driving / Piloting | ☐ | ☐ | ☐ |
 | Ranged Attack | ☐ | ☐ | ☐ |
 | Sleight of Hand | ☐ | ☐ | ☐ |
 | Stealth | ☐ | ☐ | ☐ |
@@ -95,13 +94,13 @@ ACTION POINTS (AP) · ○○○○○ · / round · CONDITIONS · ☐ Burning ·
 - ☐ **Pot of Beans.** +2 Body ●●
 - ☐ **Quickhand Oil.** +2 Reflex ●●
 - ☐ **Rabbit's Foot.** reroll a fail ●●●
-- ☐ **Rattler Venom.** Poisons on hit ●●
+- ☐ **Rattler Venom.** next hit poisons ●●
 - ☐ **Sarsaparilla.** +2 Social ●
 - ☐ **Skeleton Key.** +2 break-in ●
 - ☐ **Smelling Salts.** wake at 5 HP ●
 - ☐ **Smoke Pot.** gives cover ●
 - ☐ **Snakebite Kit.** ends Poisoned ●●
-- ☐ **Spare Parts.** 2d6 to machines ●●
+- ☐ **Spare Parts.** fixes an object ●●
 
 | Melee · Light $5 · Medium $15 · Heavy $50 | AP | DMG | Max Aim | Type |
 |---|---|---|---|---|

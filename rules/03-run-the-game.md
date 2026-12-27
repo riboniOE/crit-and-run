@@ -52,7 +52,7 @@ Example: a bar fight seen from the hero (H), with the range you need for each zo
 | Open an unlocked door | Pick a locked door |
 | Press a button, pull a lever | Hack a console |
 | Grab or hand over an item | Disarm a trap |
-| Draw or store an object | Repair a damaged machine |
+| Draw, store or switch a weapon | Repair a machine without a kit |
 
 If a Use Skill action would harm, disable or control an enemy, raise the difficulty or treat it as an attack.
 
@@ -76,6 +76,12 @@ If a Use Skill action would harm, disable or control an enemy, raise the difficu
 Turns get repetitive when the only goal is to kill everything. Give each fight something else to do:
 
 Hold a door for 3 rounds (6 from level 3) · Rescue someone two zones away · Stop a ritual or a device · Escape a collapsing room · Protect a fragile NPC · Disable shields before enemies can be hurt
+
+## Gadgets and plans
+
+*What The Abilities Can Do*
+
+**Level 3 gadget:** it works like any utility item, for this scene. **Level 5 plan:** one roll succeeds, or all heroes get Advantage on their next roll.
 
 ## Rulings that come up
 

@@ -107,6 +107,9 @@
       {"id": "tinderbox", "name": "Matches"},
       {"id": "torch", "name": "Candle"},
       {"id": "waterskin", "name": "Flask"}
+    ],
+    "legendaryWeapons": [
+      {"id": "northwind", "name": "Lullaby", "weapon": "rapier", "special": "accurate", "legendary": "mythicCritical", "text": "Lullaby, a Legendary Sword cane: Accurate + Mythic Critical"}
     ]
   },
   "enemies": {
@@ -134,7 +137,7 @@
       {"id": "goblin", "name": "Fishling", "weapon": "Teeth", "horror": true},
       {"id": "goblinShaman", "name": "Fish priest", "weapon": "Hook", "horror": true},
       {"id": "orcWarrior", "name": "Fish brute", "weapon": "Anchor", "horror": true},
-      {"id": "harpy", "name": "Banshee", "weapon": "Nails", "text": "Flies. 1/combat, scream: one hero is Stunned unless they beat 15 with Social + Insight", "horror": true},
+      {"id": "harpy", "name": "Banshee", "weapon": "Nails", "text": "Flies over difficult terrain. 1/combat, scream: one hero is Stunned unless they beat 15 with Social + Insight", "horror": true},
       {"id": "ogre", "name": "Stitched giant", "weapon": "Fists", "horror": true},
       {"id": "troll", "name": "Crawling ooze", "weapon": "Splash", "horror": true},
       {"id": "minotaur", "name": "Werewolf", "weapon": "Claws", "horror": true},
