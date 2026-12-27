@@ -13,10 +13,11 @@ The rules, the hero sheet, the items and the enemies as JSON files, for apps suc
 | `heroes.json` | The ten ready-made heroes, with the numbers their printed cards show |
 | `settings` | One file for each other setting, with its names and texts: `cyberpunk.json`, `wild-west.json`, `buccaneering.json`, `outer-space.json`, `folclore.json` and `nightmare.json` |
 | `missions` | The First Mission and First Playtest of each setting, one file each, such as `medieval.json` and `cyberpunk.json` |
+| `sections` | A list of every section of the rules for each setting: its id, its lines, and if it is for players or only for the GM |
 | `example.mjs` | Calculates those ten heroes in JavaScript |
 | `claude-code` | A Claude Code skill that brings new versions into your app |
 
-The full rules are in the [rules](../rules) folder, one text file per page.
+The full rules are in the [rules](../rules) folder, one text file per page. `sections` says where each part of them is.
 
 ## How to read the files
 
@@ -55,7 +56,7 @@ Some settings have something special:
 
 ## Missions
 
-`missions` in `system.json` lists one full file for each setting, Medieval too. You don't copy it over another file. The files are for the GM only (`gmOnly`): never send them to the players.
+`missions` in `system.json` lists one full file for each setting, Medieval too. You don't copy it over another file. The files are for the GM only (`gmOnly`): never send them to the players. Only `playtest` can be shown to everyone, because its page is not marked GM ONLY.
 
 - **`path`** has the places of the mission in order. `round` is the round when the danger gets there.
 - **`counter`** is what the heroes can lose, like cake tiers. It starts at `start`, a failed roll in scene 2 costs one, and `results` says how each number ends.
@@ -68,6 +69,20 @@ Some settings have something special:
 - **`playtest`** has the example round and the questions of the First Playtest page.
 
 `tools/missions.py` writes these files from the pages.
+
+## Sections of the rules
+
+Use `sections` to show the full rules in your app. `sections` in `system.json` lists one file for each setting, with all ten pages of its book.
+
+- **`audience`** is `players` (everyone can read it) or `gm` (only the GM). Never send a `gm` section to the players.
+- **`file`, `from` and `to`** say where the text is: the first and the last line, counted from 1. Line numbers change with new versions, so always use the list and the `rules` folder of the same version.
+- **`id`** never changes, and it is the same in every setting. Save ids, not names or line numbers.
+- **`parent`** marks a smaller part inside another section. For the whole book, show only the sections without `parent`: they already have the smaller parts in them.
+- **`pages`** has the ten pages. `intro` is the text before the first section, such as the title.
+
+The marks come from the pages. A page with GM ONLY is for the GM, except for a section that says For Players Too. All other pages are for everyone.
+
+`tools/sections.py` writes these files from the pages.
 
 ## The hero sheet
 

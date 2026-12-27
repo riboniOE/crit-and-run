@@ -10,5 +10,6 @@
   "dice": ["d2", "d4", "d6", "d8", "d12", "d20"],
   "files": {"rules": "rules.json", "sheet": "sheet.json", "abilities": "abilities.json", "items": "items.json", "enemies": "enemies.json", "heroes": "heroes.json"},
   "missions": {"medieval": "missions/medieval.json", "cyberpunk": "missions/cyberpunk.json", "wild-west": "missions/wild-west.json", "buccaneering": "missions/buccaneering.json", "outer-space": "missions/outer-space.json", "folclore": "missions/folclore.json", "nightmare": "missions/nightmare.json"},
+  "sections": {"medieval": "sections/medieval.json", "cyberpunk": "sections/cyberpunk.json", "wild-west": "sections/wild-west.json", "buccaneering": "sections/buccaneering.json", "outer-space": "sections/outer-space.json", "folclore": "sections/folclore.json", "nightmare": "sections/nightmare.json"},
   "repository": "https://github.com/riboniOE/crit-and-run"
 }
