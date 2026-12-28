@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the PDFs in pdf/ from the pages in design/, plus a preview picture for each setting. It stops if a page no longer fits on A4, or if text is cut off in a box.
+"""Makes the PDFs in pdf/ from the pages in design/, plus a preview picture for each setting. Each All Books PDF starts with its cover from covers/. It stops if a page no longer fits on A4, or if text is cut off in a box.
 Usage: python3 tools/build_pdf.py [output folder]"""
 import os,re,shutil,sys,tempfile
 from playwright.sync_api import sync_playwright
@@ -28,9 +28,13 @@ def main(out,setting=None):
     first=SETTINGS.get(setting,''); books=[(f,t,[(n if n in CORE else first+n,x) for n,x in l]) for f,t,l in BOOKS]; name_all=f'Crit-and-Run-{setting or "Medieval"}-All-Books'
     os.makedirs(out,exist_ok=True); tmp=tempfile.mkdtemp()
     version=re.search(r'>(v\d[\d.]*)</span>',open(f'{DESIGN}/Main.dc.html',encoding='utf-8').read()).group(1)
-    everything=PdfWriter(); n=0; shots=[]
+    everything=PdfWriter(); n=1; shots=[] # page 0 is the cover
     with sync_playwright() as p:
         b=browser(p); pg=b.new_page(viewport={'width':794,'height':1123},offline=True) # offline, so every page uses the fonts in design/assets
+        cover=f'{ROOT}/covers/{(setting or "Medieval").lower()}-portrait.jpg'; assert os.path.exists(cover),f'{cover} is missing'
+        h=f'{tmp}/cover.html'; open(h,'w').write(f'<style>@page{{size:794px 1123px;margin:0}}body{{margin:0}}img{{display:block;width:794px;height:1123px}}</style><img src="file://{cover}">')
+        pg.goto('file://'+h); pg.pdf(path=f'{tmp}/cover.pdf',width='794px',height='1123px',print_background=True,page_ranges='1')
+        everything.append(f'{tmp}/cover.pdf',import_outline=False); everything.add_outline_item('Cover',0)
         for file,title,pages in books:
             book=PdfWriter()
             for name,_ in pages:
@@ -48,12 +52,13 @@ def main(out,setting=None):
             n+=len(pages); label=file.replace('-',' ')
             book.add_metadata({'/Title':f'Crit and Run {version} - {label}'})
             if not setting: book.write(f'{out}/Crit-and-Run-{file}.pdf')
+        everything.set_page_label(0,0,prefix='Cover'); everything.set_page_label(1,n-1,style='/D',start=1) # so page 7 is still page 7
         everything.compress_identical_objects(); everything.add_metadata({'/Title':f'Crit and Run {version} - {(setting or "Medieval").replace("-"," ")} - All Books'}); everything.write(f'{out}/{name_all}.pdf')
         pg.set_viewport_size({'width':1990,'height':1140}); h=f'{tmp}/preview.html'
         open(h,'w').write('<body style="margin:0;padding:14px;background:#C9D6EA;display:grid;grid-template-columns:repeat(5,1fr);gap:14px">'+''.join(f'<img src="file://{s}" style="width:100%;display:block">' for s in shots))
         pg.goto('file://'+h); pg.wait_for_timeout(500); pg.screenshot(path=f"{out}/preview{'-'+setting.lower() if setting else ''}.jpg",type='jpeg',quality=82,full_page=True); b.close()
     assert len(PdfReader(f'{out}/{name_all}.pdf').pages)==n
-    shutil.rmtree(tmp); print(f'{version}: {n} pages, {"one PDF" if setting else "five PDFs"} and a preview for {setting or "Medieval"} in {out}')
+    shutil.rmtree(tmp); print(f'{version}: a cover and {n-1} pages, {"one PDF" if setting else "five PDFs"} and a preview for {setting or "Medieval"} in {out}')
 if __name__=='__main__' and any(x.startswith('-') for x in sys.argv[1:]): print(__doc__); sys.exit()
 if __name__=='__main__':
     for s in (None,*SETTINGS): main(os.path.abspath(sys.argv[1]) if len(sys.argv)>1 else ROOT+'/pdf',s)
