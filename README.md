@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.10.0** · [What changed](CHANGELOG.md)
+**Current version: v1.10.1** · [What changed](CHANGELOG.md)
 
 **Open a game (PDF, a cover and 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf) · [Nightmare](pdf/Crit-and-Run-Nightmare-All-Books.pdf)
 
@@ -32,12 +32,14 @@ You need 3–5 players, a Game Master (GM) and four kinds of dice: d4, d6, d8 an
 
 ## The books
 
+These are the Medieval books. Every other setting has the same four, linked in its part below. The Game Master's Handbook is the same in every setting.
+
 | Book | PDF | Read it here |
 |---|---|---|
-| **Hero's Handbook** | [2 pages](pdf/Crit-and-Run-Hero-Handbook.pdf) | [Your Hero](rules/01-your-hero.md) · [How To Play](rules/02-how-to-play.md) |
-| **Game Master's Handbook** | [2 pages](pdf/Crit-and-Run-Game-Master-Handbook.pdf) | [Run The Game](rules/03-run-the-game.md) · [Game Tables](rules/04-game-tables.md) |
-| **Enemies Handbook** | [2 pages](pdf/Crit-and-Run-Enemies-Handbook.pdf) | [Build The Challenges](rules/05-build-the-challenges.md) · [Bestiary](rules/06-bestiary.md) |
-| **Compendium Handbook** | [4 pages](pdf/Crit-and-Run-Compendium-Handbook.pdf) | [Starter Heroes](rules/07-starter-heroes.md) · [Veteran Heroes](rules/08-veteran-heroes.md) · [First Mission](rules/09-first-mission.md) · [First Playtest](rules/10-first-playtest.md) |
+| **Hero's Handbook** | [2 pages](pdf/Crit-and-Run-Medieval-Hero-Handbook.pdf) | [Your Hero](rules/01-your-hero.md) · [How To Play](rules/02-how-to-play.md) |
+| **Game Master's Handbook** | [2 pages](pdf/Crit-and-Run-Medieval-Game-Master-Handbook.pdf) | [Run The Game](rules/03-run-the-game.md) · [Game Tables](rules/04-game-tables.md) |
+| **Enemies Handbook** | [2 pages](pdf/Crit-and-Run-Medieval-Enemies-Handbook.pdf) | [Build The Challenges](rules/05-build-the-challenges.md) · [Bestiary](rules/06-bestiary.md) |
+| **Compendium Handbook** | [4 pages](pdf/Crit-and-Run-Medieval-Compendium-Handbook.pdf) | [Starter Heroes](rules/07-starter-heroes.md) · [Veteran Heroes](rules/08-veteran-heroes.md) · [First Mission](rules/09-first-mission.md) · [First Playtest](rules/10-first-playtest.md) |
 
 Pages marked **Core** work in any setting. Everything inside a colored frame with a side tab belongs to one setting: orange for **Medieval**, pink for **Cyberpunk**, green for **Wild West**, turquoise for **Buccaneering**, violet for **Outer Space**, coral for **Folclore**, bone for **Nightmare**. Some pages have both.
 
@@ -49,6 +51,8 @@ The same rules in a big city, with hackers, robots and synths. The numbers are t
 
 ![The ten pages of the Cyberpunk game](pdf/preview-cyberpunk.jpg)
 
+The separate books (PDF): [Hero's](pdf/Crit-and-Run-Cyberpunk-Hero-Handbook.pdf) · [Game Master's](pdf/Crit-and-Run-Cyberpunk-Game-Master-Handbook.pdf) · [Enemies](pdf/Crit-and-Run-Cyberpunk-Enemies-Handbook.pdf) · [Compendium](pdf/Crit-and-Run-Cyberpunk-Compendium-Handbook.pdf)
+
 Read it here: [Your Hero](rules/cyberpunk/01-your-hero.md) · [Build The Challenges](rules/cyberpunk/05-build-the-challenges.md) · [Bestiary](rules/cyberpunk/06-bestiary.md) · [Starter Heroes](rules/cyberpunk/07-starter-heroes.md) · [Veteran Heroes](rules/cyberpunk/08-veteran-heroes.md) · [First Mission](rules/cyberpunk/09-first-mission.md) · [First Playtest](rules/cyberpunk/10-first-playtest.md)
 
 ## Wild West
@@ -58,6 +62,8 @@ Read it here: [Your Hero](rules/cyberpunk/01-your-hero.md) · [Build The Challen
 The same rules on a frontier where every tall tale is true, with gunslingers, stage magicians and jackalopes. The numbers are the same too, but Outlaws and Deputies carry revolvers, and the Coach gun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Wild-West-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Wild West game](pdf/preview-wild-west.jpg)
+
+The separate books (PDF): [Hero's](pdf/Crit-and-Run-Wild-West-Hero-Handbook.pdf) · [Game Master's](pdf/Crit-and-Run-Wild-West-Game-Master-Handbook.pdf) · [Enemies](pdf/Crit-and-Run-Wild-West-Enemies-Handbook.pdf) · [Compendium](pdf/Crit-and-Run-Wild-West-Compendium-Handbook.pdf)
 
 Read it here: [Your Hero](rules/wild-west/01-your-hero.md) · [Build The Challenges](rules/wild-west/05-build-the-challenges.md) · [Bestiary](rules/wild-west/06-bestiary.md) · [Starter Heroes](rules/wild-west/07-starter-heroes.md) · [Veteran Heroes](rules/wild-west/08-veteran-heroes.md) · [First Mission](rules/wild-west/09-first-mission.md) · [First Playtest](rules/wild-west/10-first-playtest.md)
 
@@ -69,6 +75,8 @@ The same rules at sea, with sirens, a ghost ship and a very rude parrot. The num
 
 ![The ten pages of the Buccaneering game](pdf/preview-buccaneering.jpg)
 
+The separate books (PDF): [Hero's](pdf/Crit-and-Run-Buccaneering-Hero-Handbook.pdf) · [Game Master's](pdf/Crit-and-Run-Buccaneering-Game-Master-Handbook.pdf) · [Enemies](pdf/Crit-and-Run-Buccaneering-Enemies-Handbook.pdf) · [Compendium](pdf/Crit-and-Run-Buccaneering-Compendium-Handbook.pdf)
+
 Read it here: [Your Hero](rules/buccaneering/01-your-hero.md) · [Build The Challenges](rules/buccaneering/05-build-the-challenges.md) · [Bestiary](rules/buccaneering/06-bestiary.md) · [Starter Heroes](rules/buccaneering/07-starter-heroes.md) · [Veteran Heroes](rules/buccaneering/08-veteran-heroes.md) · [First Mission](rules/buccaneering/09-first-mission.md) · [First Playtest](rules/buccaneering/10-first-playtest.md)
 
 ## Outer Space
@@ -78,6 +86,8 @@ Read it here: [Your Hero](rules/buccaneering/01-your-hero.md) · [Build The Chal
 The same rules among the stars, with laser swords, mind magic and an old ship. The numbers are the same too, but Raiders and Station guards carry ray guns, and the Scatter gun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Outer-Space-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Outer Space game](pdf/preview-outer-space.jpg)
+
+The separate books (PDF): [Hero's](pdf/Crit-and-Run-Outer-Space-Hero-Handbook.pdf) · [Game Master's](pdf/Crit-and-Run-Outer-Space-Game-Master-Handbook.pdf) · [Enemies](pdf/Crit-and-Run-Outer-Space-Enemies-Handbook.pdf) · [Compendium](pdf/Crit-and-Run-Outer-Space-Compendium-Handbook.pdf)
 
 Read it here: [Your Hero](rules/outer-space/01-your-hero.md) · [Build The Challenges](rules/outer-space/05-build-the-challenges.md) · [Bestiary](rules/outer-space/06-bestiary.md) · [Starter Heroes](rules/outer-space/07-starter-heroes.md) · [Veteran Heroes](rules/outer-space/08-veteran-heroes.md) · [First Mission](rules/outer-space/09-first-mission.md) · [First Playtest](rules/outer-space/10-first-playtest.md)
 
@@ -89,6 +99,8 @@ The same rules in a Brazilian town full of legends, with tricksters, tall tales 
 
 ![The ten pages of the Folclore game](pdf/preview-folclore.jpg)
 
+The separate books (PDF): [Hero's](pdf/Crit-and-Run-Folclore-Hero-Handbook.pdf) · [Game Master's](pdf/Crit-and-Run-Folclore-Game-Master-Handbook.pdf) · [Enemies](pdf/Crit-and-Run-Folclore-Enemies-Handbook.pdf) · [Compendium](pdf/Crit-and-Run-Folclore-Compendium-Handbook.pdf)
+
 Read it here: [Your Hero](rules/folclore/01-your-hero.md) · [Build The Challenges](rules/folclore/05-build-the-challenges.md) · [Bestiary](rules/folclore/06-bestiary.md) · [Starter Heroes](rules/folclore/07-starter-heroes.md) · [Veteran Heroes](rules/folclore/08-veteran-heroes.md) · [First Mission](rules/folclore/09-first-mission.md) · [First Playtest](rules/folclore/10-first-playtest.md)
 
 ## Nightmare
@@ -98,6 +110,8 @@ Read it here: [Your Hero](rules/folclore/01-your-hero.md) · [Build The Challeng
 The same rules in the fog of Victorian London, with monsters, a terrible choir and the Great One. The numbers are the same too, but the Sawed-off hits a whole zone, and every hero has 5 Sanity to lose. It is creepy and funny, never gory. You need only [this PDF](pdf/Crit-and-Run-Nightmare-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Nightmare game](pdf/preview-nightmare.jpg)
+
+The separate books (PDF): [Hero's](pdf/Crit-and-Run-Nightmare-Hero-Handbook.pdf) · [Game Master's](pdf/Crit-and-Run-Nightmare-Game-Master-Handbook.pdf) · [Enemies](pdf/Crit-and-Run-Nightmare-Enemies-Handbook.pdf) · [Compendium](pdf/Crit-and-Run-Nightmare-Compendium-Handbook.pdf)
 
 Read it here: [Your Hero](rules/nightmare/01-your-hero.md) · [Build The Challenges](rules/nightmare/05-build-the-challenges.md) · [Bestiary](rules/nightmare/06-bestiary.md) · [Starter Heroes](rules/nightmare/07-starter-heroes.md) · [Veteran Heroes](rules/nightmare/08-veteran-heroes.md) · [First Mission](rules/nightmare/09-first-mission.md) · [First Playtest](rules/nightmare/10-first-playtest.md)
 

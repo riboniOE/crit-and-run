@@ -4,7 +4,7 @@ You only need this folder to change the game. Players and GMs can ignore it.
 
 | File | What it does |
 |---|---|
-| `build_pdf.py` | Makes the PDFs and the preview pictures from the pages in `design`. It puts `covers/<setting>-portrait.jpg` in front of each All Books PDF, so a new setting needs one. It stops if a page no longer fits on A4 or if text is cut off in a box. |
+| `build_pdf.py` | Makes the PDFs and the preview pictures from the pages in `design`: for every setting, one All Books PDF and the four separate books. It puts `covers/<setting>-portrait.jpg` in front of each All Books PDF, so a new setting needs one. It stops if a page no longer fits on A4 or if text is cut off in a box. |
 | `rules_text.py` | Updates the text copy in `rules` from the pages in `design`. |
 | `check_data.py` | Checks that the files in `data` say the same as the pages, and calculates the ten ready-made heroes from them. |
 | `missions.py` | Writes the files in `data/missions` from the First Mission and First Playtest pages of every setting. It stops if a page has something it doesn't know. |

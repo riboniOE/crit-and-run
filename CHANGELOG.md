@@ -2,11 +2,12 @@
 
 Item numbers point to the project's backlog.
 
-## Next version
+## v1.10.1 · 28 December 2026
 
-**Covers, missions as data, a list of the rules sections, and releases for apps.** No rule and no page changed.
+**Covers, separate books for every setting, missions as data, a list of the rules sections, and releases for apps.** No rule changed. On the pages, only the version number did.
 
-- Every setting has a cover. It is the first page of its All Books PDF, and page numbers don't count it.
+- Every setting has a cover (item 190). It is the first page of its All Books PDF, and page numbers don't count it.
+- Every setting has its four books as separate PDFs too (item 191): Hero's, Game Master's, Enemies and Compendium. They have no cover, so the books of 2 pages print on one sheet. The Medieval ones have the setting in their file name now, like the others.
 - For apps: `data/missions` has the First Mission and First Playtest of each setting, with the scenes, zones, rolls, fighters and results. `missions` in `data/system.json` lists the files. The other data files did not change, so `format` is still 1.
 - For apps: `data/sections` lists every section of the rules for each setting, with an id that never changes, its lines in `rules`, and `audience`: `players` or `gm`. `sections` in `data/system.json` lists the files.
 - For apps: from now on, each version has a release on GitHub with a zip of `data` and `rules`. `/update-crit-and-run` downloads it.
