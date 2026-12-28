@@ -8,6 +8,20 @@ A tabletop RPG for people who have never played one: learn it in 10 minutes, pla
 
 **Open a game (PDF, 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf) · [Nightmare](pdf/Crit-and-Run-Nightmare-All-Books.pdf)
 
+<p align="center">
+<a href="pdf/Crit-and-Run-Medieval-All-Books.pdf"><img src="covers/medieval-portrait.jpg" alt="Medieval cover" width="195"></a>
+<a href="pdf/Crit-and-Run-Cyberpunk-All-Books.pdf"><img src="covers/cyberpunk-portrait.jpg" alt="Cyberpunk cover" width="195"></a>
+<a href="pdf/Crit-and-Run-Wild-West-All-Books.pdf"><img src="covers/wild-west-portrait.jpg" alt="Wild West cover" width="195"></a>
+<a href="pdf/Crit-and-Run-Buccaneering-All-Books.pdf"><img src="covers/buccaneering-portrait.jpg" alt="Buccaneering cover" width="195"></a>
+</p>
+<p align="center">
+<a href="pdf/Crit-and-Run-Outer-Space-All-Books.pdf"><img src="covers/outer-space-portrait.jpg" alt="Outer Space cover" width="195"></a>
+<a href="pdf/Crit-and-Run-Folclore-All-Books.pdf"><img src="covers/folclore-portrait.jpg" alt="Folclore cover" width="195"></a>
+<a href="pdf/Crit-and-Run-Nightmare-All-Books.pdf"><img src="covers/nightmare-portrait.jpg" alt="Nightmare cover" width="195"></a>
+</p>
+
+Click a cover to open its game.
+
 ![The ten pages of the game](pdf/preview.jpg)
 
 ## Watch the tutorials
@@ -41,6 +55,8 @@ Pages marked **Core** work in any setting. Everything inside a colored frame wit
 
 ## Cyberpunk
 
+![The five Starter Heroes of Cyberpunk and a boss](covers/cyberpunk.jpg)
+
 The same rules in a big city, with hackers, robots and synths. The numbers are the same too, but the Shotgun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf): it has the three core pages too, and the page numbers above are the same.
 
 ![The ten pages of the Cyberpunk game](pdf/preview-cyberpunk.jpg)
@@ -48,6 +64,8 @@ The same rules in a big city, with hackers, robots and synths. The numbers are t
 Read it here: [Your Hero](rules/cyberpunk/01-your-hero.md) · [Build The Challenges](rules/cyberpunk/05-build-the-challenges.md) · [Bestiary](rules/cyberpunk/06-bestiary.md) · [Starter Heroes](rules/cyberpunk/07-starter-heroes.md) · [Veteran Heroes](rules/cyberpunk/08-veteran-heroes.md) · [First Mission](rules/cyberpunk/09-first-mission.md) · [First Playtest](rules/cyberpunk/10-first-playtest.md)
 
 ## Wild West
+
+![The five Starter Heroes of Wild West and a boss](covers/wild-west.jpg)
 
 The same rules on a frontier where every tall tale is true, with gunslingers, stage magicians and jackalopes. The numbers are the same too, but Outlaws and Deputies carry revolvers, and the Coach gun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Wild-West-All-Books.pdf), and the page numbers above are the same.
 
@@ -57,6 +75,8 @@ Read it here: [Your Hero](rules/wild-west/01-your-hero.md) · [Build The Challen
 
 ## Buccaneering
 
+![The five Starter Heroes of Buccaneering and a boss](covers/buccaneering.jpg)
+
 The same rules at sea, with sirens, a ghost ship and a very rude parrot. The numbers are the same too, but the Blunderbuss hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Buccaneering-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Buccaneering game](pdf/preview-buccaneering.jpg)
@@ -64,6 +84,8 @@ The same rules at sea, with sirens, a ghost ship and a very rude parrot. The num
 Read it here: [Your Hero](rules/buccaneering/01-your-hero.md) · [Build The Challenges](rules/buccaneering/05-build-the-challenges.md) · [Bestiary](rules/buccaneering/06-bestiary.md) · [Starter Heroes](rules/buccaneering/07-starter-heroes.md) · [Veteran Heroes](rules/buccaneering/08-veteran-heroes.md) · [First Mission](rules/buccaneering/09-first-mission.md) · [First Playtest](rules/buccaneering/10-first-playtest.md)
 
 ## Outer Space
+
+![The five Starter Heroes of Outer Space and a boss](covers/outer-space.jpg)
 
 The same rules among the stars, with laser swords, mind magic and an old ship. The numbers are the same too, but Raiders and Station guards carry ray guns, and the Scatter gun hits a whole zone. You need only [this PDF](pdf/Crit-and-Run-Outer-Space-All-Books.pdf), and the page numbers above are the same.
 
@@ -73,6 +95,8 @@ Read it here: [Your Hero](rules/outer-space/01-your-hero.md) · [Build The Chall
 
 ## Folclore
 
+![The five Starter Heroes of Folclore and a boss](covers/folclore.jpg)
+
 The same rules in a Brazilian town full of legends, with tricksters, tall tales and Saci. The numbers are the same too, but the Rocket tube hits a whole zone. Three of its enemies have a peaceful way out of the fight. You need only [this PDF](pdf/Crit-and-Run-Folclore-All-Books.pdf), and the page numbers above are the same.
 
 ![The ten pages of the Folclore game](pdf/preview-folclore.jpg)
@@ -80,6 +104,8 @@ The same rules in a Brazilian town full of legends, with tricksters, tall tales 
 Read it here: [Your Hero](rules/folclore/01-your-hero.md) · [Build The Challenges](rules/folclore/05-build-the-challenges.md) · [Bestiary](rules/folclore/06-bestiary.md) · [Starter Heroes](rules/folclore/07-starter-heroes.md) · [Veteran Heroes](rules/folclore/08-veteran-heroes.md) · [First Mission](rules/folclore/09-first-mission.md) · [First Playtest](rules/folclore/10-first-playtest.md)
 
 ## Nightmare
+
+![The five Starter Heroes of Nightmare and a boss](covers/nightmare.jpg)
 
 The same rules in the fog of Victorian London, with monsters, a terrible choir and the Great One. The numbers are the same too, but the Sawed-off hits a whole zone, and every hero has 5 Sanity to lose. It is creepy and funny, never gory. You need only [this PDF](pdf/Crit-and-Run-Nightmare-All-Books.pdf), and the page numbers above are the same.
 
@@ -92,6 +118,7 @@ Read it here: [Your Hero](rules/nightmare/01-your-hero.md) · [Build The Challen
 | Folder | What it is |
 |---|---|
 | [pdf](pdf) | The books, ready to print. Always the current version. |
+| [covers](covers) | A picture for each setting, with and without its name. |
 | [video](video) | The two tutorial videos, for players and for Game Masters. |
 | [rules](rules) | A text copy of every page. It shows exactly which sentence changed between two versions. |
 | [design](design) | The pages themselves, made in Claude Design. |
