@@ -4,7 +4,7 @@
 
 A tabletop RPG for people who have never played one: learn it in 10 minutes, play a mission in 2–3 hours.
 
-**Current version: v1.11.0** · [What changed](CHANGELOG.md)
+**Current version: v1.11.1** · [What changed](CHANGELOG.md)
 
 **Open a game (PDF, a cover and 10 pages each):** [Medieval](pdf/Crit-and-Run-Medieval-All-Books.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-All-Books.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-All-Books.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-All-Books.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-All-Books.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-All-Books.pdf) · [Nightmare](pdf/Crit-and-Run-Nightmare-All-Books.pdf)
 
@@ -50,6 +50,10 @@ A screen of four A4 pages that stands between the GM and the players. The GM's s
 ![The players' side of the Medieval GM Screen](covers/medieval-gm-screen.jpg)
 
 Print pages 1 to 8 double-sided on thick A4 paper, and tape the four sheets together. Page 9 shows how.
+
+**For a print shop (PDF, CMYK):** [Medieval](pdf/Crit-and-Run-Medieval-GM-Screen-Print-Shop-CMYK.pdf) · [Cyberpunk](pdf/Crit-and-Run-Cyberpunk-GM-Screen-Print-Shop-CMYK.pdf) · [Wild West](pdf/Crit-and-Run-Wild-West-GM-Screen-Print-Shop-CMYK.pdf) · [Buccaneering](pdf/Crit-and-Run-Buccaneering-GM-Screen-Print-Shop-CMYK.pdf) · [Outer Space](pdf/Crit-and-Run-Outer-Space-GM-Screen-Print-Shop-CMYK.pdf) · [Folclore](pdf/Crit-and-Run-Folclore-GM-Screen-Print-Shop-CMYK.pdf) · [Nightmare](pdf/Crit-and-Run-Nightmare-GM-Screen-Print-Shop-CMYK.pdf)
+
+These have each side in one piece: page 1 is the players' side, page 2 the GM's side. Each is 840 × 297 mm plus 3 mm of bleed, with small fold marks every 210 mm. Ask for a double-sided print that turns on the short edge, and for a printed proof first. The colors are made for coated paper (FOGRA39).
 
 ## Core and setting pages
 
@@ -131,8 +135,8 @@ Read it here: [Your Hero](rules/nightmare/01-your-hero.md) · [Build The Challen
 
 | Folder | What it is |
 |---|---|
-| [pdf](pdf) | The books and the GM Screens, ready to print. Always the current version. |
-| [covers](covers) | The cover of each setting, wide and for print, and the picture on its GM Screen. |
+| [pdf](pdf) | The books and the GM Screens, ready to print at home or at a print shop. Always the current version. |
+| [covers](covers) | The cover of each setting, wide and for print, and the picture on its GM Screen, for home and for a print shop. |
 | [video](video) | The two tutorial videos, for players and for Game Masters. |
 | [rules](rules) | A text copy of every page. It shows exactly which sentence changed between two versions. |
 | [design](design) | The pages themselves, made in Claude Design. |

@@ -2,6 +2,14 @@
 
 Item numbers point to the project's backlog.
 
+## v1.11.1 · 29 December 2026
+
+**GM Screens for a print shop** (item 193). No rule changed. On the pages, only the version number did.
+
+- Every setting has a second GM Screen PDF, made for a print shop. Each side is one piece of 840 × 297 mm, so there is nothing to tape.
+- It has 3 mm of bleed, small fold marks, a sharper picture and CMYK colors for coated paper (FOGRA39).
+- The PDFs to print at home are still there.
+
 ## v1.11.0 · 29 December 2026
 
 **A GM Screen for every setting** (item 192). No rule changed. On the pages, only the version number did.
