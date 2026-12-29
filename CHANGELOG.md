@@ -2,6 +2,15 @@
 
 Item numbers point to the project's backlog.
 
+## v1.11.0 · 29 December 2026
+
+**A GM Screen for every setting** (item 192). No rule changed. On the pages, only the version number did.
+
+- Each GM Screen is a PDF with four A4 pages for the GM: Rolls & Rulings, Combat, Enemies, Fights & Rewards. They hold what a GM looks up in play. The enemies, encounters, loot and prices are the setting's own.
+- The players' side is one wide picture across the four pages, with the setting's heroes and boss.
+- Print it double-sided and tape the sheets together. The last page shows how.
+- The Nightmare screen has the Sanity rule, and the Folclore screen has the peaceful ways out of a fight.
+
 ## v1.10.1 · 28 December 2026
 
 **Covers, separate books for every setting, missions as data, a list of the rules sections, and releases for apps.** No rule changed. On the pages, only the version number did.
